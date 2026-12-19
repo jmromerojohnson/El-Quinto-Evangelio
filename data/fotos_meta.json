@@ -1629,6 +1629,28 @@
   {
    "f": "fotos/san-jose/01.jpg",
    "m": "fotos/san-jose/01-m.jpg",
+   "titulo": "Nazareth. Israel-05313 - St. Joseph's Church (34390229295).jpg",
+   "autor": "Dennis G. Jarvis",
+   "licencia": "CC BY-SA 2.0",
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Nazareth._Israel-05313_-_St._Joseph%27s_Church_(34390229295).jpg",
+   "w": 1280,
+   "h": 1920
+  },
+  {
+   "f": "fotos/san-jose/02.jpg",
+   "m": "fotos/san-jose/02-m.jpg",
+   "titulo": "Holy Land 2016 P0277 Church of St. Joseph in Nazareth main altar.jpg",
+   "autor": "Fallaner",
+   "licencia": "CC BY-SA 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Holy_Land_2016_P0277_Church_of_St._Joseph_in_Nazareth_main_altar.jpg",
+   "w": 1280,
+   "h": 853
+  },
+  {
+   "f": "fotos/san-jose/03.jpg",
+   "m": "fotos/san-jose/03-m.jpg",
    "titulo": "Saint joseph church.jpg",
    "autor": "Elaimon",
    "licencia": "CC BY-SA 4.0",
@@ -1638,8 +1660,8 @@
    "h": 960
   },
   {
-   "f": "fotos/san-jose/02.jpg",
-   "m": "fotos/san-jose/02-m.jpg",
+   "f": "fotos/san-jose/04.jpg",
+   "m": "fotos/san-jose/04-m.jpg",
    "titulo": "Holy Land 2016 P0289 Church of St. Joseph in Nazareth statue Saint Joseph and Jezus.jpg",
    "autor": "Fallaner",
    "licencia": "CC BY-SA 4.0",
@@ -1647,6 +1669,17 @@
    "fuente": "https://commons.wikimedia.org/wiki/File:Holy_Land_2016_P0289_Church_of_St._Joseph_in_Nazareth_statue_Saint_Joseph_and_Jezus.jpg",
    "w": 1280,
    "h": 1920
+  },
+  {
+   "f": "fotos/san-jose/05.jpg",
+   "m": "fotos/san-jose/05-m.jpg",
+   "titulo": "Holy Land 2016 P0283 Church of St. Joseph in Nazareth pipe organ.jpg",
+   "autor": "Fallaner",
+   "licencia": "CC BY-SA 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Holy_Land_2016_P0283_Church_of_St._Joseph_in_Nazareth_pipe_organ.jpg",
+   "w": 1280,
+   "h": 853
   }
  ],
  "cana": [
