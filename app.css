@@ -198,6 +198,7 @@ details[open] summary::after{content:"–"}
 .note h3{font-size:22px}
 .note .d{font-size:13px;color:var(--mute);margin:2px 0 8px}
 .note p{margin:0;white-space:pre-wrap}
+.rt{overflow-wrap:anywhere}.rt ul,.rt ol,.ed ul,.ed ol{margin:4px 0;padding-left:22px}.rt div,.rt p{margin:0}
 
 /* ---------- Lightbox ---------- */
 .lb{position:fixed;inset:0;z-index:50;background:#000;color:#fff}
@@ -232,3 +233,17 @@ details[open] summary::after{content:"–"}
   padding:10px 16px;border-radius:999px;border:0;background:var(--acc);color:#fff;font-size:14px;font-weight:600;box-shadow:0 6px 20px rgba(0,0,0,.18);white-space:nowrap}
 .syncpill svg{width:18px;height:18px;fill:none;stroke:#fff;stroke-width:2;stroke-linejoin:round}
 .syncpill[hidden]{display:none}
+
+/* ---------- Editor de notas y fecha de visita ---------- */
+.btn[hidden]{display:none}
+.vdate{gap:6px;padding:0 12px 0 14px;cursor:pointer}
+.vdate input{border:0;background:transparent;font:600 15px var(--sans);padding:0;min-height:44px;color:inherit;max-width:150px}
+.vdate input::-webkit-calendar-picker-indicator{display:none}
+.rte{border:1px solid var(--line);border-radius:14px;background:var(--card);overflow:hidden}
+.rte:focus-within{border-color:color-mix(in srgb,var(--acc) 55%,var(--line))}
+.tb{display:flex;gap:4px;padding:6px;border-bottom:1px solid var(--line);background:var(--soft)}
+.tb button{width:40px;height:36px;border:0;border-radius:9px;background:transparent;display:grid;place-items:center;font:600 17px var(--serif)}
+.tb button svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round}
+.tb button[aria-pressed="true"]{background:var(--card);color:var(--acc);box-shadow:0 0 0 1px var(--line)}
+.ed{min-height:170px;padding:14px 16px;font:17px/1.55 var(--sans);outline:none;overflow-wrap:anywhere}
+.ed:empty::before{content:attr(data-ph);color:var(--mute);pointer-events:none}

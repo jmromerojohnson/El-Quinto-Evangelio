@@ -193,6 +193,8 @@ const I = {
   tip: '<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></svg>',
   down: '<svg viewBox="0 0 24 24"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>',
   cloud: '<svg viewBox="0 0 24 24"><path d="M7 18.5h10.5a4 4 0 0 0 .6-7.95A6 6 0 0 0 6.4 9.6 4.5 4.5 0 0 0 7 18.5z"/></svg>',
+  list: '<svg viewBox="0 0 24 24"><path d="M10 6.5h10M10 12h10M10 17.5h10"/><circle cx="5" cy="6.5" r="1.2"/><circle cx="5" cy="12" r="1.2"/><circle cx="5" cy="17.5" r="1.2"/></svg>',
+  cal: '<svg viewBox="0 0 24 24"><rect x="4" y="5.5" width="16" height="14.5" rx="2"/><path d="M4 10h16M8.5 3.5v4M15.5 3.5v4"/></svg>',
   copy: '<svg viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h3"/></svg>',
   cross: '<svg class="cross" viewBox="0 0 100 100" aria-hidden="true"><path d="M46 27h8v19h19v8H54v19h-8V54H27v-8h19z"/><path d="M38 23h24v8H38zM38 69h24v8H38zM23 38h8v24h-8zM69 38h8v24h-8z"/><path d="M22 17h4v14h-4zM17 22h14v4H17zM74 17h4v14h-4zM69 22h14v4H69zM22 69h4v14h-4zM17 74h14v4H17zM74 69h4v14h-4zM69 74h14v4H69z"/></svg>'
 };
@@ -322,7 +324,8 @@ function renderPlace(id) {
       <h1>${esc(p.nombre)}</h1>
       <p class="loc">${esc(p.ubicacion)}</p>
       <div class="actions">
-        <button class="btn visit ${visited[id] ? "on" : ""}" id="visit">${I.check}<span>${visited[id] ? "Visitado el " + esc(fmtDate(visited[id])) : "Marcar como visitado"}</span></button>
+        <button class="btn visit ${visited[id] ? "on" : ""}" id="visit">${I.check}<span>${visited[id] ? "Visitado" : "Marcar como visitado"}</span></button>
+        <label class="btn vdate" id="vdl" ${visited[id] ? "" : "hidden"}>${I.cal}<input type="date" id="vdate" value="${esc(visited[id] || "")}" aria-label="Fecha de la visita"></label>
         <a class="btn" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(p.nombre + ", " + p.ubicacion)}" target="_blank" rel="noopener">${I.map}<span>Cómo llegar</span></a>
       </div>
     </header>
@@ -341,7 +344,14 @@ function renderPlace(id) {
     ` : `<div class="soon"><h2>Texto en preparación</h2><p style="margin:0">Pronto: qué pasó acá, historia, qué no perderse y una oración para este lugar.</p></div>`}
     </div><aside class="aside">
       <section class="block notes"><h2>Mis notas</h2>
-        <textarea id="note" placeholder="Lo que viste, lo que rezaste, una idea para la columna…" aria-label="Mis notas sobre ${esc(p.nombre)}">${esc(note)}</textarea>
+        <div class="rte">
+          <div class="tb" role="toolbar" aria-label="Formato del texto">
+            <button type="button" data-c="bold" aria-label="Negrita" aria-pressed="false"><b>N</b></button>
+            <button type="button" data-c="underline" aria-label="Subrayado" aria-pressed="false"><u>S</u></button>
+            <button type="button" data-c="insertUnorderedList" aria-label="Viñetas" aria-pressed="false">${I.list}</button>
+          </div>
+          <div id="note" class="ed" contenteditable="true" role="textbox" aria-multiline="true" data-ph="Lo que viste, lo que rezaste, una idea para la columna…" aria-label="Mis notas sobre ${esc(p.nombre)}">${noteHTML(notes[id])}</div>
+        </div>
         <div class="st" id="nst">${notes[id]?.t?.trim() && notes[id].u ? "Guardado el " + esc(fmtDate(notes[id].u)) : noteHint()}</div>
       </section>
       <section class="block">
@@ -377,18 +387,35 @@ function renderPlace(id) {
     visitedU[id] = new Date().toISOString();
     store.set("visited", visited); store.set("visitedU", visitedU); markDirty();
     const b = e.currentTarget; b.classList.toggle("on", !!visited[id]);
-    b.querySelector("span").textContent = visited[id] ? "Visitado el " + fmtDate(visited[id]) : "Marcar como visitado";
-    if (visited[id]) toast("¡Un lugar más en el camino!");
+    b.querySelector("span").textContent = visited[id] ? "Visitado" : "Marcar como visitado";
+    $("#vdl").hidden = !visited[id]; $("#vdate").value = visited[id] || "";
+    if (visited[id]) toast("¡Un lugar más en el camino! Podés cambiar la fecha.");
+  };
+  $("#vdate").onclick = e => { try { e.target.showPicker(); } catch {} };
+  $("#vdate").onchange = e => {
+    const v = e.target.value; if (!v) { e.target.value = visited[id] || ""; return; }
+    visited[id] = v; visitedU[id] = new Date().toISOString();
+    store.set("visited", visited); store.set("visitedU", visitedU); markDirty();
+    toast("Fecha de la visita: " + fmtDate(v));
   };
 
   // Notas
   const ta = $("#note");
+  try { document.execCommand("styleWithCSS", false, false); } catch {}
+  const tbState = () => document.querySelectorAll(".tb button").forEach(b => { let on = false; try { on = document.queryCommandState(b.dataset.c); } catch {} b.setAttribute("aria-pressed", on); });
+  document.querySelectorAll(".tb button").forEach(b => {
+    b.onmousedown = e => e.preventDefault();
+    b.onclick = () => { ta.focus(); document.execCommand(b.dataset.c, false, null); tbState(); ta.oninput(); };
+  });
+  ta.onkeyup = ta.onmouseup = ta.onfocus = tbState;
+  ta.onpaste = e => { e.preventDefault(); document.execCommand("insertText", false, (e.clipboardData || window.clipboardData).getData("text/plain")); };
   ta.oninput = () => {
     clearTimeout(ta.h);
     $("#nst").textContent = "Escribiendo…";
     ta.h = setTimeout(() => {
-      const t = ta.value;
-      notes[id] = { t: t.trim() ? t : "", u: new Date().toISOString() };
+      const h = cleanHTML(ta.innerHTML), t = htmlToText(h);
+      if (!t.trim() && ta.innerHTML) ta.innerHTML = "";
+      notes[id] = t.trim() ? { t, h, u: new Date().toISOString() } : { t: "", u: new Date().toISOString() };
       store.set("notes", notes); markDirty();
       $("#nst").textContent = t.trim() ? (syncOn() ? "Guardado · se sincroniza con tu Drive" : "Guardado") : noteHint();
     }, 500);
@@ -396,6 +423,30 @@ function renderPlace(id) {
 }
 
 /* ---------- Notas ---------- */
+const ALLOW = new Set(["B", "STRONG", "U", "I", "EM", "UL", "OL", "LI", "BR", "DIV", "P"]);
+function cleanHTML(html) {
+  const t = document.createElement("template"); t.innerHTML = html || "";
+  const walk = n => [...n.childNodes].forEach(c => {
+    if (c.nodeType === 1) { walk(c); if (ALLOW.has(c.tagName)) [...c.attributes].forEach(a => c.removeAttribute(a.name)); else c.replaceWith(...c.childNodes); }
+    else if (c.nodeType !== 3) c.remove();
+  });
+  walk(t.content); return t.innerHTML;
+}
+function htmlToText(h) {
+  const t = document.createElement("template"); t.innerHTML = h || ""; let out = "";
+  const walk = n => { for (const c of n.childNodes) {
+    if (c.nodeType === 3) { out += c.nodeValue; continue; }
+    if (c.nodeType !== 1) continue;
+    if (c.tagName === "BR") { out += "\n"; continue; }
+    const block = /^(DIV|P|LI|UL|OL)$/.test(c.tagName);
+    if (block && out && !out.endsWith("\n")) out += "\n";
+    if (c.tagName === "LI") out += "• ";
+    walk(c);
+    if (block && !out.endsWith("\n")) out += "\n";
+  } };
+  walk(t.content); return out.replace(/\n{3,}/g, "\n\n").trim();
+}
+const noteHTML = n => n?.h ? cleanHTML(n.h) : esc(n?.t || "").replace(/\n/g, "<br>");
 const noteHint = () => syncOn() ? "Se guarda solo y se sincroniza con tu Drive." : "Se guarda solo, en este teléfono.";
 function allNotesText() {
   return ORDER.filter(id => notes[id]?.t?.trim()).map(id => `${BY[id].nombre.toUpperCase()}\n${visited[id] ? "Visitado el " + fmtDate(visited[id]) + "\n" : ""}\n${notes[id].t.trim()}\n`).join("\n———\n\n");
@@ -410,7 +461,7 @@ function renderNotes() {
         <button class="btn" id="tx">${I.down}<span>Descargar .txt</span></button></div>
       <div class="nlist">${ids.map(id => `<article class="note"><a href="#${id}"><h3>${esc(BY[id].nombre)} ›</h3></a>
         <div class="d">${notes[id].u ? "Última edición: " + esc(fmtDate(notes[id].u)) : ""}${visited[id] ? " · Visitado el " + esc(fmtDate(visited[id])) : ""}</div>
-        <p>${esc(notes[id].t)}</p></article>`).join("")}</div>`
+        <div class="rt">${noteHTML(notes[id])}</div></article>`).join("")}</div>`
     : `<p class="empty">Todavía no hay notas.<br>Entrá a cualquier lugar y escribí en "Mis notas": queda guardado acá.</p>`}
   </div>`;
   bindSyncBox();
