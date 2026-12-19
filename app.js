@@ -672,11 +672,8 @@ function renderLog() {
   const { dated, undated } = logEntries();
   const list = dated.concat(o.undated ? undated : []);
   const first = dated[0] && visited[dated[0]], last = dated.length && visited[dated[dated.length - 1]];
-  const heroMeta = Object.values(FOTOS).flat().find(f => f.f === HERO);
-  const credits = [];
   const entry = id => {
     const p = BY[id], v = [].concat(p.versiculo || [])[0], ph = placePhotos(id).slice(0, 6), g = !ph.length && o.guide ? cover(id) : null;
-    if (g) credits.push(`${p.nombre}: ${g.autor}${g.licencia ? " (" + g.licencia + ")" : ""}, Wikimedia Commons`);
     const long = (notes[id]?.h ? htmlToText(notes[id].h) : notes[id]?.t || "").length > 700 || ph.length > 3;
     return `<article class="lg-e${long ? " long" : ""}">
       ${visited[id] ? `<div class="lg-d"><b>Día ${dayNum(visited[id], first)}</b> · ${esc(longDate(visited[id]))}</div>` : ""}
@@ -716,7 +713,6 @@ function renderLog() {
       <section class="lg-end">
         <p class="lg-q">«Estoy contentísimo de haber hecho este viaje; lo considero una caricia del Señor».</p>
         <p class="lg-qa">Beato Álvaro del Portillo, al volver de Tierra Santa, marzo de 1994</p>
-        <div class="lg-cr"><b>Créditos de las fotos de la guía</b><br>Portada: ${esc(heroMeta ? `${heroMeta.autor}${heroMeta.licencia ? " (" + heroMeta.licencia + ")" : ""}, Wikimedia Commons` : "Wikimedia Commons")}${credits.map(c => "<br>" + esc(c)).join("")}</div>
       </section>
     </div>`;
   view.querySelectorAll("img[data-full]").forEach(im => photoURL(im.dataset.full, "f").then(u => { if (u) im.src = u; else im.remove(); }));
