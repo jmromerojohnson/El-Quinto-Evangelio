@@ -1,9 +1,9 @@
 /* Service worker: la app funciona sin internet */
-const SHELL = "qe-shell-v1";
+const SHELL = "qe-shell-v2";
 const FOTOS = "qe-fotos";
 const SHELL_FILES = [
   "./", "index.html", "app.css", "app.js", "manifest.webmanifest",
-  "data/lugares.json", "data/fotos_meta.json",
+  "data/lugares.json", "data/fotos_meta.json", "data/fotos_propias.json",
   "icons/icon-192.png", "icons/icon-512.png", "icons/apple-touch-icon.png",
   "fonts/cormorant-garamond-latin-500-normal.woff2", "fonts/cormorant-garamond-latin-600-normal.woff2",
   "fonts/cormorant-garamond-latin-500-italic.woff2", "fonts/cormorant-garamond-latin-600-italic.woff2",

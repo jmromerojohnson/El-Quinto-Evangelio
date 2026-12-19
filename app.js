@@ -38,8 +38,9 @@ const I = {
 /* ---------- Datos ---------- */
 let DATA, FOTOS, BY = {}, ORDER = [];
 async function load() {
-  const [l, f] = await Promise.all([fetch("data/lugares.json").then(r => r.json()), fetch("data/fotos_meta.json").then(r => r.json())]);
+  const [l, f, own] = await Promise.all([fetch("data/lugares.json").then(r => r.json()), fetch("data/fotos_meta.json").then(r => r.json()), fetch("data/fotos_propias.json").then(r => r.ok ? r.json() : {}).catch(() => ({}))]);
   DATA = l; FOTOS = f;
+  Object.entries(own).forEach(([id, list]) => { FOTOS[id] = list.concat(FOTOS[id] || []); });
   DATA.lugares.forEach(p => { BY[p.id] = p; ORDER.push(p.id); });
 }
 const region = id => DATA.regiones.find(r => r.id === id)?.nombre || "";
@@ -182,7 +183,7 @@ function renderPlace(id) {
       </section>
       <section class="block">
         ${p.fuentes ? `<details><summary>Fuentes</summary><ul class="srcs">${p.fuentes.map(s => `<li><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.t)}</a></li>`).join("")}</ul></details>` : ""}
-        <details><summary>Créditos de las fotos</summary><ul class="credits">${fs.map((f, k) => `<li>${k + 1}. <a href="${esc(f.fuente)}" target="_blank" rel="noopener">${esc(f.autor)}</a>${f.licencia ? " · " + (f.licencia_url ? `<a href="${esc(f.licencia_url)}" target="_blank" rel="noopener">${esc(f.licencia)}</a>` : esc(f.licencia)) : ""} · Wikimedia Commons</li>`).join("")}</ul></details>
+        <details><summary>Créditos de las fotos</summary><ul class="credits">${fs.map((f, k) => f.propia ? `<li>${k + 1}. ${esc(f.autor)}</li>` : `<li>${k + 1}. <a href="${esc(f.fuente)}" target="_blank" rel="noopener">${esc(f.autor)}</a>${f.licencia ? " · " + (f.licencia_url ? `<a href="${esc(f.licencia_url)}" target="_blank" rel="noopener">${esc(f.licencia)}</a>` : esc(f.licencia)) : ""} · Wikimedia Commons</li>`).join("")}</ul></details>
       </section>
     </aside></div>
     <nav class="pn" aria-label="Otros lugares">
@@ -268,7 +269,7 @@ function openLB(fs, k, name) {
 }
 function capLB() {
   const k = Math.round(lbT.scrollLeft / lbT.clientWidth), f = lbFs[k]; if (!f) return;
-  $("#lbCap").innerHTML = `<b>${k + 1} / ${lbFs.length}</b> · ${esc(lbName)}<br>Foto: <a href="${esc(f.fuente)}" target="_blank" rel="noopener">${esc(f.autor)}</a>${f.licencia ? " · " + esc(f.licencia) : ""}`;
+  $("#lbCap").innerHTML = `<b>${k + 1} / ${lbFs.length}</b> · ${esc(lbName)}<br>${f.propia ? esc(f.autor) : `Foto: <a href="${esc(f.fuente)}" target="_blank" rel="noopener">${esc(f.autor)}</a>${f.licencia ? " · " + esc(f.licencia) : ""}`}`;
 }
 function closeLB() { lb.hidden = true; document.body.style.overflow = ""; lastFocus?.focus?.(); }
 lbT.addEventListener("scroll", () => { clearTimeout(lbT.h); lbT.h = setTimeout(capLB, 60); }, { passive: true });
