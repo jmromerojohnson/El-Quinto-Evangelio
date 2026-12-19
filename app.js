@@ -172,7 +172,7 @@ function syncUI() {
   const nb = $("#syncNow"); if (nb) nb.disabled = sync.busy;
   const pill = $("#syncPill"); if (!pill) return;
   const last = store.get("glast", null);
-  const stale = !last || Date.now() - new Date(last).getTime() > 6 * 3600e3;
+  const stale = !last || Date.now() - new Date(last).getTime() > 15 * 60e3;
   pill.hidden = !(syncOn() && !syncTok() && !sync.busy && navigator.onLine && current !== "notas" && (store.get("gdirty", false) || stale));
 }
 function syncBox() {
