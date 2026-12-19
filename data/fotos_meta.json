@@ -3,6 +3,17 @@
   {
    "f": "fotos/santo-sepulcro/01.jpg",
    "m": "fotos/santo-sepulcro/01-m.jpg",
+   "titulo": "Church of the Holy Sepulchre, Jerusalem 2018 04.jpg",
+   "autor": "Montanabw",
+   "licencia": "CC BY-SA 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Church_of_the_Holy_Sepulchre,_Jerusalem_2018_04.jpg",
+   "w": 1280,
+   "h": 1707
+  },
+  {
+   "f": "fotos/santo-sepulcro/02.jpg",
+   "m": "fotos/santo-sepulcro/02-m.jpg",
    "titulo": "Jerusalem Holy Sepulchre BW 22.JPG",
    "autor": "Berthold Werner",
    "licencia": "CC BY-SA 3.0",
@@ -12,8 +23,8 @@
    "h": 1920
   },
   {
-   "f": "fotos/santo-sepulcro/02.jpg",
-   "m": "fotos/santo-sepulcro/02-m.jpg",
+   "f": "fotos/santo-sepulcro/03.jpg",
+   "m": "fotos/santo-sepulcro/03-m.jpg",
    "titulo": "Jerusalem Holy Sepulchre BW 19.JPG",
    "autor": "Berthold Werner",
    "licencia": "CC BY-SA 3.0",
@@ -21,17 +32,6 @@
    "fuente": "https://commons.wikimedia.org/wiki/File:Jerusalem_Holy_Sepulchre_BW_19.JPG",
    "w": 1280,
    "h": 1080
-  },
-  {
-   "f": "fotos/santo-sepulcro/03.jpg",
-   "m": "fotos/santo-sepulcro/03-m.jpg",
-   "titulo": "Church of the Holy Sepulchre, Jerusalem 2018 04.jpg",
-   "autor": "Montanabw",
-   "licencia": "CC BY-SA 4.0",
-   "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
-   "fuente": "https://commons.wikimedia.org/wiki/File:Church_of_the_Holy_Sepulchre,_Jerusalem_2018_04.jpg",
-   "w": 1280,
-   "h": 1707
   },
   {
    "f": "fotos/santo-sepulcro/04.jpg",
