@@ -25,7 +25,7 @@ function toast(msg) {
 
 /* ---------- Sincronización con Google Drive ---------- */
 // ID de cliente OAuth del proyecto de Google Cloud (es público: no es una clave secreta).
-const GOOGLE_CLIENT_ID = "";
+const GOOGLE_CLIENT_ID = "61352018665-0gqivq8mvag7f67j8tk8dper0brdnjlr.apps.googleusercontent.com";
 const SCOPE = "https://www.googleapis.com/auth/drive.file";
 const FILE_NAME = "El Quinto Evangelio - notas.json";
 const API = "https://www.googleapis.com";
