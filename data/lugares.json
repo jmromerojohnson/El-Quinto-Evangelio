@@ -1445,19 +1445,254 @@
    "id": "jerico",
    "region": "judea",
    "nombre": "Jericó y Monte de las Tentaciones",
-   "ubicacion": "Jericó"
+   "ubicacion": "Jericó",
+   "que_paso": "Sobre Jericó se alza el monte donde la tradición sitúa los cuarenta días de ayuno de Jesús en el desierto y sus tentaciones. En la ciudad, más tarde, curó a un ciego y se hospedó en casa de Zaqueo, el jefe de publicanos que se subió a un sicómoro para verlo pasar.",
+   "referencias": "Mt 4,1-11 · Lc 4,1-13 · Lc 18,35-43 · Lc 19,1-10",
+   "versiculo": [
+    {
+     "texto": "Entonces fue conducido Jesús al desierto por el Espíritu para ser tentado por el diablo.",
+     "ref": "Mt 4,1"
+    },
+    {
+     "texto": "Zaqueo, baja pronto, porque conviene que hoy me quede en tu casa.",
+     "ref": "Lc 19,5"
+    }
+   ],
+   "historia": [
+    {
+     "a": "Neolítico",
+     "t": "Jericó es una de las ciudades más antiguas del mundo; en Tell es-Sultán están los restos de su muralla y su torre. Queda unos 250 metros bajo el nivel del mar."
+    },
+    {
+     "a": "Siglo IV",
+     "t": "Sobre una fortaleza asmonea y herodiana se funda un monasterio bizantino excavado en la roca, abandonado tras la invasión persa de 614."
+    },
+    {
+     "a": "Cruzados",
+     "t": "Construyen dos iglesias: una en una cueva del monte y otra en la cima."
+    },
+    {
+     "a": "1874 · 1895",
+     "t": "La Iglesia ortodoxa griega compra el terreno y levanta el monasterio actual en torno a la capilla cruzada de la cueva."
+    },
+    {
+     "a": "1998",
+     "t": "Se inaugura el teleférico que sube desde Tell es-Sultán hasta el monasterio."
+    }
+   ],
+   "ver": [
+    {
+     "t": "Monasterio de la Cuarentena",
+     "d": "Medio excavado en el acantilado, medio colgado en el vacío. Su nombre árabe, Qarantal, viene de cuarentena: los cuarenta días del ayuno."
+    },
+    {
+     "t": "La piedra del ayuno",
+     "d": "Dentro de la capilla de la cueva, la piedra donde la tradición dice que Jesús se sentaba durante su ayuno."
+    },
+    {
+     "t": "La vista",
+     "d": "Desde arriba se ven Jericó, el valle del Jordán, el Mar Muerto y los montes de Moab."
+    },
+    {
+     "t": "Tell es-Sultán",
+     "d": "Las ruinas de la Jericó más antigua, junto a la estación inferior del teleférico."
+    },
+    {
+     "t": "El sicómoro",
+     "d": "En la ciudad se señala un sicómoro en recuerdo de Zaqueo."
+    }
+   ],
+   "rezar": [
+    {
+     "texto": "…que nos enseña a ser recios, a amar el trabajo, a apreciar la nobleza humana y divina de saborear las consecuencias del entregamiento.",
+     "fuente": "San Josemaría, Es Cristo que pasa, 61 · sobre las tentaciones del desierto",
+     "url": "https://escriva.org/es/es-cristo-que-pasa/61/"
+    }
+   ],
+   "practico": "Jericó está en Cisjordania. Al monasterio se llega en teleférico (unos 5 minutos) o subiendo a pie unos 30 minutos por un sendero empinado. El monasterio admite también mujeres.",
+   "huella": {
+    "texto": "El 17 de marzo de 1994 leyó en Jericó los pasajes del ciego y de Zaqueo, y se detuvo junto a un sicómoro a la entrada de la ciudad.",
+    "url": "https://opusdei.org/es/article/viaje-del-venerable-alvaro-del-portillo-a-tierra-santa-marzo-1994-los-ultimos-dias-de-su-vida/"
+   },
+   "fuentes": [
+    {
+     "t": "Seetheholyland: Mount of Temptation",
+     "url": "https://www.seetheholyland.net/tag/jebel-quarantul/"
+    },
+    {
+     "t": "Wikipedia: Monastery of the Temptation",
+     "url": "https://en.wikipedia.org/wiki/Monastery_of_the_Temptation"
+    },
+    {
+     "t": "Fodor's: Jericho Cable Car",
+     "url": "https://fodors.fodors.com/world/africa-and-middle-east/israel/around-jerusalem-and-the-dead-sea/things-to-do/sights/viewpoint"
+    },
+    {
+     "t": "Al-Monitor: Mount of Temptation",
+     "url": "https://www.al-monitor.com/originals/2020/11/palestine-jericho-mount-of-temptation-cable-cars-tourism.html"
+    },
+    {
+     "t": "opusdei.org: Viaje del beato Álvaro del Portillo a Tierra Santa (marzo de 1994)",
+     "url": "https://opusdei.org/es/article/viaje-del-venerable-alvaro-del-portillo-a-tierra-santa-marzo-1994-los-ultimos-dias-de-su-vida/"
+    }
+   ]
   },
   {
    "id": "bautismo",
    "region": "judea",
    "nombre": "Qasr al-Yahud, lugar del bautismo",
-   "ubicacion": "Río Jordán, cerca de Jericó"
+   "ubicacion": "Río Jordán, cerca de Jericó",
+   "que_paso": "En el río Jordán, cerca de Jericó, Juan bautizaba. Jesús vino desde Galilea para ser bautizado; al salir del agua, el Espíritu descendió sobre él y se oyó la voz del Padre. Es el comienzo de su vida pública. La tradición judía recuerda aquí también el paso del pueblo de Israel hacia la Tierra Prometida.",
+   "referencias": "Mt 3,13-17 · Mc 1,9-11 · Lc 3,21-22 · Jn 1,28-34",
+   "versiculo": {
+    "texto": "Éste es mi Hijo, el amado, en quien me he complacido.",
+    "ref": "Mt 3,17"
+   },
+   "historia": [
+    {
+     "a": "Hasta 1967",
+     "t": "Varias Iglesias levantan monasterios y capillas junto al río; muchas son de la década de 1930, y la capilla franciscana, de 1956."
+    },
+    {
+     "a": "1967",
+     "t": "Tras la Guerra de los Seis Días el lugar queda como zona militar cerrada y sembrada de minas."
+    },
+    {
+     "a": "2011",
+     "t": "Se reabre a los peregrinos un sendero hasta el río; los monasterios siguen inaccesibles."
+    },
+    {
+     "a": "2015",
+     "t": "La UNESCO declara Patrimonio de la Humanidad la orilla jordana, Betania al otro lado del Jordán, a la vista desde aquí."
+    },
+    {
+     "a": "2020",
+     "t": "Se completa el desminado: las Iglesias recuperan sus monasterios."
+    },
+    {
+     "a": "Febrero de 2026",
+     "t": "Reabre tras una renovación completa del sitio."
+    }
+   ],
+   "ver": [
+    {
+     "t": "El río",
+     "d": "Escalinatas y plataformas para bajar al agua. Muchos peregrinos renuevan ahí sus promesas bautismales."
+    },
+    {
+     "t": "La otra orilla",
+     "d": "A pocos metros, del otro lado del río, está Jordania y su propio lugar del bautismo."
+    },
+    {
+     "t": "Los monasterios",
+     "d": "Iglesias de distintas tradiciones a lo largo de la ribera, como la capilla franciscana o el monasterio rumano."
+    },
+    {
+     "t": "Epifanía",
+     "d": "En enero, la fiesta de la Epifanía y del Bautismo del Señor es el momento de mayor afluencia de peregrinos."
+    }
+   ],
+   "rezar": [
+    {
+     "texto": "El Señor ha puesto en tu alma un sello indeleble, por medio del Bautismo: eres hijo de Dios. Niño: ¿no te enciendes en deseos de hacer que todos le amen?",
+     "fuente": "San Josemaría, Santo Rosario, 1º misterio de luz",
+     "url": "https://escriva.org/es/santo-rosario/17/"
+    }
+   ],
+   "practico": "Queda a unos 10 km al este de Jericó y a media hora en auto desde Jerusalén. El agua es turbia y la corriente lenta: si vas a meterte, llevá ropa de recambio.",
+   "fuentes": [
+    {
+     "t": "Times of Israel: Qasr al-Yahud",
+     "url": "https://www.timesofisrael.com/topic/qasr-al-yahud/"
+    },
+    {
+     "t": "Christianity Today: Jesus' baptism site cleared of landmines",
+     "url": "https://www.christianitytoday.com/2020/04/easter-jesus-baptism-landmines-jordan-river-covid-19-corona"
+    },
+    {
+     "t": "Jerusalem Post: Christians flock to Jordan River baptism site",
+     "url": "https://jpost.com/christian-news/christians-flock-to-jordan-river-baptism-site-despite-landmines-478901"
+    },
+    {
+     "t": "CBN News: Qasr al-Yahud",
+     "url": "https://www2.cbn.com/news/news/place-where-jesus-was-baptized-was-laced-landmines-now-israel-fixing"
+    },
+    {
+     "t": "Wikipedia: Qasr al-Yahud",
+     "url": "https://en.wikipedia.org/wiki/Qasr_al-Yahud"
+    }
+   ]
   },
   {
    "id": "qumran",
    "region": "judea",
    "nombre": "Qumrán",
-   "ubicacion": "Orilla noroeste del Mar Muerto"
+   "ubicacion": "Orilla noroeste del Mar Muerto",
+   "que_paso": "No hay aquí una escena del Evangelio, pero es una pieza clave para entenderlo. En estas cuevas del desierto de Judea, donde también predicó Juan el Bautista, aparecieron los Manuscritos del Mar Muerto: textos bíblicos y religiosos judíos copiados en los siglos anteriores y contemporáneos a Jesús.",
+   "referencias": "Mt 3,1-3 · Lc 1,80",
+   "versiculo": {
+    "texto": "En aquellos días apareció Juan el Bautista predicando en el desierto de Judea y diciendo: —Convertíos, porque está al llegar el Reino de los Cielos.",
+    "ref": "Mt 3,1-2"
+   },
+   "historia": [
+    {
+     "a": "Siglo III a. C. – siglo I",
+     "t": "Época en que se copian los manuscritos. La mayoría de los estudiosos atribuye el asentamiento a los esenios, una comunidad judía de vida retirada."
+    },
+    {
+     "a": "1947",
+     "t": "Unos pastores beduinos que buscaban una cabra perdida encuentran en una cueva jarras con rollos, entre ellos el gran rollo de Isaías."
+    },
+    {
+     "a": "1949–1956",
+     "t": "Se descubren diez cuevas más, con restos de más de 900 manuscritos."
+    },
+    {
+     "a": "1951–1956",
+     "t": "El dominico Roland de Vaux excava las ruinas del asentamiento."
+    },
+    {
+     "a": "1965",
+     "t": "Se inaugura en Jerusalén el Santuario del Libro, en el Museo de Israel, para guardar los rollos principales."
+    }
+   ],
+   "ver": [
+    {
+     "t": "Las cuevas",
+     "d": "Desde el mirador se ve la Cueva 4, donde apareció la mayor parte de los fragmentos."
+    },
+    {
+     "t": "El asentamiento",
+     "d": "Cisternas, acueducto, sala de reuniones y el lugar que se interpreta como el taller de los escribas."
+    },
+    {
+     "t": "El rollo de Isaías",
+     "d": "Mide más de siete metros y contiene el libro completo: es la copia más antigua conocida. Se ve en el Santuario del Libro, en Jerusalén."
+    }
+   ],
+   "practico": "El sitio está en la ruta del Mar Muerto y es casi todo accesible. Hace mucho calor: llevá agua y sombrero, y si podés, completá la visita con el Santuario del Libro en Jerusalén.",
+   "fuentes": [
+    {
+     "t": "Leon Levy Dead Sea Scrolls Digital Library: Discovery and publication",
+     "url": "https://www.deadseascrolls.org.il/learn-about-the-scrolls/discovery-and-publication"
+    },
+    {
+     "t": "USC: The Qumran site and the Dead Sea",
+     "url": "https://dornsife.usc.edu/wsrp/discovering-the-dead-sea-scrolls/"
+    },
+    {
+     "t": "Bible History Daily: Introduction to the Dead Sea Scrolls",
+     "url": "https://www.biblicalarchaeology.org/daily/biblical-artifacts/dead-sea-scrolls/introduction-to-the-dead-sea-scrolls/"
+    },
+    {
+     "t": "Times of Israel: Qumran, the land of buried treasure",
+     "url": "https://www.timesofisrael.com/qumran-the-land-of-buried-treasure/"
+    },
+    {
+     "t": "Wikipedia: Dead Sea Scrolls",
+     "url": "https://en.wikipedia.org/wiki/Dead_Sea_Scrolls"
+    }
+   ]
   },
   {
    "id": "anunciacion",
