@@ -677,7 +677,8 @@ function renderLog() {
   const entry = id => {
     const p = BY[id], v = [].concat(p.versiculo || [])[0], ph = placePhotos(id).slice(0, 6), g = !ph.length && o.guide ? cover(id) : null;
     if (g) credits.push(`${p.nombre}: ${g.autor}${g.licencia ? " (" + g.licencia + ")" : ""}, Wikimedia Commons`);
-    return `<article class="lg-e">
+    const long = (notes[id]?.h ? htmlToText(notes[id].h) : notes[id]?.t || "").length > 700 || ph.length > 3;
+    return `<article class="lg-e${long ? " long" : ""}">
       ${visited[id] ? `<div class="lg-d"><b>Día ${dayNum(visited[id], first)}</b> · ${esc(longDate(visited[id]))}</div>` : ""}
       <h2>${esc(p.nombre)}</h2>
       <div class="lg-l">${esc([region(p.region), p.ubicacion].filter(Boolean).join(" · "))}</div>
@@ -696,6 +697,7 @@ function renderLog() {
         <label class="chk"><input type="checkbox" id="lgVerse" ${o.verse ? "checked" : ""}> Incluir el versículo de cada lugar</label>
         <label class="chk"><input type="checkbox" id="lgGuide" ${o.guide ? "checked" : ""}> Usar una foto de la guía si el lugar no tiene fotos mías</label>
         <label class="chk"><input type="checkbox" id="lgUnd" ${o.undated ? "checked" : ""}> Incluir lugares con notas o fotos pero sin fecha de visita</label>
+
       </div>
       <button class="btn pri" id="lgPrint" ${list.length ? "" : "disabled"}>${I.down}<span>Guardar como PDF</span></button>
       <p class="mute lg-hint">Se abre la ventana de imprimir: elegí <b>«Guardar como PDF»</b> como destino (en iPhone, tocá Compartir → Guardar en Archivos).</p>

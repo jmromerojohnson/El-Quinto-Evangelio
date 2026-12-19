@@ -328,19 +328,22 @@ details[open] summary::after{content:"–"}
 .lg-qa{font-size:13px;color:#6d675e;margin:8px 0 26px}
 .lg-cr{font-size:10.5px;line-height:1.5;color:#8a847a}
 @media print{
-  @page{size:A4;margin:0}
+  @page{size:A4;margin:12mm 0;background:#f7f2e2}
+  @page:first{margin:0}
   .tabs,.syncpill,.toast,.lg-bar,.lb{display:none!important}
   main{padding:0!important;min-height:0}
   .lg-doc{box-shadow:none;margin:0;max-width:none;border-radius:0;-webkit-print-color-adjust:exact;print-color-adjust:exact}
   .lg-cover{height:297mm;max-height:none;break-after:page}
-  .lg-e{padding:9mm 18mm 3mm;break-inside:avoid-page}
+  .lg-e{padding:4mm 18mm 6mm;break-inside:avoid-page}
+  .lg-e.long,.lg-e.long .lg-n{break-inside:auto}
+  .lg-n{box-decoration-break:clone;-webkit-box-decoration-break:clone}
   .lg-e+.lg-e{border-top:0}
   .lg-ph{break-inside:avoid;margin-bottom:4mm}
   .lg-ph.n1 img{aspect-ratio:16/9}
   .lg-ph.guide{max-width:52%}
   .lg-ph.n2 img,.lg-ph.n3 img{aspect-ratio:4/3}
-  .lg-sep{padding:12mm 18mm 0;border-top:0;break-before:page}
-  .lg-end{padding:12mm 18mm;break-inside:avoid;border-top:0}
+  .lg-sep{padding:2mm 18mm 0;border-top:0;break-before:page}
+  .lg-end{padding:6mm 18mm;break-inside:avoid;border-top:0}
 }
 
 /* Bitácora con aspecto de agenda */
@@ -360,3 +363,13 @@ details[open] summary::after{content:"–"}
 .lg-v,.lg-n{background:rgba(255,255,255,.45);border:1px solid #e3d9c1;border-radius:12px;padding:12px 16px;margin:0 0 14px;break-inside:avoid}
 .lg-v{border-left:1px solid #e3d9c1}
 .lg-n ul,.lg-n ol{margin:4px 0}
+
+/* Barras de color: rojo para el Evangelio, azul para mis notas */
+.lg-v{border-left:4px solid #b3261e}
+.lg-n{border-left:4px solid #2e5b88}
+.chk small{display:block;font-size:13px;color:var(--mute)}
+.lg-doc p,.lg-doc li{orphans:3;widows:3}
+@media print{
+  .lg-ph img,.lg-v,.lg-d,.lg-e h2,.lg-l{break-inside:avoid}
+  .lg-e h2,.lg-l,.lg-d{break-after:avoid}
+}
