@@ -217,3 +217,18 @@ details[open] summary::after{content:"–"}
 
 .toast{position:fixed;left:50%;bottom:calc(var(--tabh) + var(--safe-b) + 14px);transform:translate(-50%,20px);opacity:0;z-index:60;background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:12px;font-size:14px;font-weight:500;transition:.25s;pointer-events:none;max-width:calc(100% - 40px)}
 .toast.on{opacity:1;transform:translate(-50%,0)}
+
+/* ---------- Sincronización ---------- */
+.syncbox{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:18px;margin:8px 0 22px}
+.syncbox h2{font-size:24px;margin-bottom:6px}
+.syncbox p{margin:0 0 14px;color:var(--mute);font-size:15px}
+.syncbox .row{display:flex;gap:12px;align-items:flex-start;margin-bottom:12px}
+.syncbox .row>svg{width:26px;height:26px;flex:none;fill:none;stroke:var(--acc);stroke-width:1.8;stroke-linejoin:round;margin-top:2px}
+.syncbox .st{font-size:14px;color:var(--mute)}
+.syncbox .actions{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+.btn.pri svg{stroke:#fff}
+.lnk{background:none;border:0;padding:6px 2px;color:var(--mute);font-size:14px;text-decoration:underline;text-underline-offset:3px}
+.syncpill{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(var(--tabh) + var(--safe-b) + 12px);z-index:40;display:flex;align-items:center;gap:8px;
+  padding:10px 16px;border-radius:999px;border:0;background:var(--acc);color:#fff;font-size:14px;font-weight:600;box-shadow:0 6px 20px rgba(0,0,0,.18);white-space:nowrap}
+.syncpill svg{width:18px;height:18px;fill:none;stroke:#fff;stroke-width:2;stroke-linejoin:round}
+.syncpill[hidden]{display:none}

@@ -23,6 +23,167 @@ function toast(msg) {
   clearTimeout(toast.h); toast.h = setTimeout(() => t.classList.remove("on"), 2200);
 }
 
+/* ---------- Sincronización con Google Drive ---------- */
+// ID de cliente OAuth del proyecto de Google Cloud (es público: no es una clave secreta).
+const GOOGLE_CLIENT_ID = "";
+const SCOPE = "https://www.googleapis.com/auth/drive.file";
+const FILE_NAME = "El Quinto Evangelio - notas.json";
+const API = "https://www.googleapis.com";
+let visitedU = store.get("visitedU", {});   // {id: fecha ISO del último cambio de "visitado"}
+const sync = { busy: false, err: false, client: null, cb: null, ecb: null };
+const syncOn = () => !!GOOGLE_CLIENT_ID && store.get("gconn", false);
+const syncTok = () => { const t = store.get("gtok", null); return t && t.exp > Date.now() + 60000 ? t.v : null; };
+
+function loadGIS() {
+  if (window.google?.accounts?.oauth2) return Promise.resolve();
+  if (loadGIS.p) return loadGIS.p;
+  return loadGIS.p = new Promise((ok, ko) => {
+    const sc = document.createElement("script");
+    sc.src = "https://accounts.google.com/gsi/client"; sc.async = true;
+    sc.onload = ok; sc.onerror = () => { loadGIS.p = null; ko(new Error("gis")); };
+    document.head.appendChild(sc);
+  });
+}
+// Pide permiso a Google. Tiene que llamarse directamente desde un toque del usuario.
+function getToken(first) {
+  return new Promise((ok, ko) => {
+    if (!window.google?.accounts?.oauth2) { loadGIS().catch(() => {}); return ko(new Error("gis")); }
+    if (!sync.client) sync.client = google.accounts.oauth2.initTokenClient({
+      client_id: GOOGLE_CLIENT_ID, scope: SCOPE,
+      callback: r => sync.cb && sync.cb(r), error_callback: e => sync.ecb && sync.ecb(e)
+    });
+    sync.cb = r => {
+      if (r.error || !r.access_token) return ko(new Error(r.error || "token"));
+      store.set("gtok", { v: r.access_token, exp: Date.now() + (r.expires_in || 3600) * 1000 }); ok(r.access_token);
+    };
+    sync.ecb = e => ko(new Error(e?.type || "popup"));
+    sync.client.requestAccessToken({ prompt: first ? "consent" : "" });
+  });
+}
+async function gfetch(url, opt = {}) {
+  const t = syncTok(); if (!t) throw Object.assign(new Error("auth"), { auth: true });
+  const r = await fetch(url, { ...opt, headers: { ...(opt.headers || {}), Authorization: "Bearer " + t } });
+  if (r.status === 401) { store.set("gtok", null); throw Object.assign(new Error("auth"), { auth: true }); }
+  if (!r.ok) throw Object.assign(new Error("drive " + r.status), { status: r.status });
+  return r;
+}
+async function findFile() {
+  const cached = store.get("gfile", null); if (cached) return cached;
+  const q = encodeURIComponent(`name='${FILE_NAME}' and trashed=false`);
+  const r = await (await gfetch(`${API}/drive/v3/files?q=${q}&spaces=drive&orderBy=modifiedTime%20desc&fields=files(id)`)).json();
+  const id = r.files?.[0]?.id || null; if (id) store.set("gfile", id); return id;
+}
+async function readFile(id) {
+  try { return await (await gfetch(`${API}/drive/v3/files/${id}?alt=media`)).json(); }
+  catch (e) { if (e.status === 404) { store.set("gfile", null); return undefined; } throw e; }
+}
+async function writeFile(id, doc) {
+  const body = JSON.stringify(doc);
+  if (id) { await gfetch(`${API}/upload/drive/v3/files/${id}?uploadType=media`, { method: "PATCH", headers: { "Content-Type": "application/json" }, body }); return id; }
+  const b = "qe" + Math.random().toString(36).slice(2);
+  const meta = JSON.stringify({ name: FILE_NAME, mimeType: "application/json", description: "Notas y lugares visitados de la app El Quinto Evangelio." });
+  const r = await (await gfetch(`${API}/upload/drive/v3/files?uploadType=multipart&fields=id`, { method: "POST",
+    headers: { "Content-Type": "multipart/related; boundary=" + b },
+    body: `--${b}\r\nContent-Type: application/json; charset=UTF-8\r\n\r\n${meta}\r\n--${b}\r\nContent-Type: application/json\r\n\r\n${body}\r\n--${b}--` })).json();
+  store.set("gfile", r.id); return r.id;
+}
+const canon = o => JSON.stringify(o, (k, v) => v && typeof v === "object" && !Array.isArray(v) ? Object.keys(v).sort().reduce((a, x) => (a[x] = v[x], a), {}) : v);
+function localDoc() {
+  const vis = {};
+  new Set([...Object.keys(visited), ...Object.keys(visitedU)]).forEach(id => { vis[id] = { d: visited[id] || null, u: visitedU[id] || "" }; });
+  return { app: "el-quinto-evangelio", v: 1, notes: { ...notes }, visited: vis };
+}
+function mergeDocs(a, b) {
+  const pick = (x = {}, y = {}) => { const o = {}; new Set([...Object.keys(x), ...Object.keys(y)]).forEach(k => { o[k] = !y[k] ? x[k] : !x[k] ? y[k] : ((y[k].u || "") > (x[k].u || "") ? y[k] : x[k]); }); return o; };
+  return { app: "el-quinto-evangelio", v: 1, notes: pick(a.notes, b.notes), visited: pick(a.visited, b.visited) };
+}
+function applyDoc(doc) {
+  notes = { ...doc.notes }; visited = {}; visitedU = {};
+  Object.entries(doc.visited || {}).forEach(([id, x]) => { if (x.d) visited[id] = x.d; if (x.u) visitedU[id] = x.u; });
+  store.set("notes", notes); store.set("visited", visited); store.set("visitedU", visitedU);
+}
+function refreshView() {
+  if (document.activeElement?.id === "note" || !lb.hidden) return;
+  const y = window.scrollY, h = current;
+  if (!h) renderHome(); else if (h === "lugares") renderList(); else if (h === "notas") renderNotes(); else if (BY[h]) renderPlace(h);
+  requestAnimationFrame(() => window.scrollTo(0, y));
+}
+function markDirty() {
+  if (!syncOn()) return;
+  store.set("gdirty", true); syncUI();
+  clearTimeout(markDirty.h); markDirty.h = setTimeout(() => runSync(), 2500);
+}
+async function runSync(fromTap) {
+  if (!syncOn() || sync.busy) return;
+  if (!navigator.onLine) return syncUI();
+  if (!syncTok()) {
+    if (!fromTap) return syncUI();
+    try { await getToken(false); } catch { sync.err = true; return syncUI(); }
+  }
+  sync.busy = true; sync.err = false; syncUI();
+  try {
+    let id = await findFile(), remote = id ? await readFile(id) : null;
+    if (remote === undefined) { id = await findFile(); remote = id ? await readFile(id) : null; }
+    const local = localDoc();
+    const merged = remote && remote.notes ? mergeDocs(local, remote) : local;
+    if (canon(merged) !== canon(local)) { applyDoc(mergeDocs(localDoc(), merged)); refreshView(); }
+    if (!remote || canon(merged) !== canon(remote)) await writeFile(id, merged);
+    store.set("glast", new Date().toISOString());
+    store.set("gdirty", canon(localDoc()) !== canon(merged));
+  } catch (e) { sync.err = !e.auth; }
+  sync.busy = false; syncUI();
+  if (store.get("gdirty", false) && syncTok()) { clearTimeout(markDirty.h); markDirty.h = setTimeout(() => runSync(), 2500); }
+}
+async function connectDrive() {
+  try { await getToken(true); }
+  catch (e) { toast(e.message === "gis" ? "Cargando Google… probá de nuevo en un segundo" : "No se pudo conectar con Google"); return; }
+  store.set("gconn", true); store.set("gdirty", true);
+  await runSync(true);
+  if (!sync.err) toast("Conectado: tus notas se guardan en tu Drive");
+  refreshView();
+}
+function disconnectDrive() {
+  const t = syncTok(); if (t && window.google?.accounts?.oauth2) google.accounts.oauth2.revoke(t, () => {});
+  ["gconn", "gtok", "gfile", "gdirty", "glast"].forEach(k => { try { localStorage.removeItem("qe." + k); } catch {} });
+  toast("Desconectado. Las notas siguen en este teléfono."); refreshView();
+}
+function syncStatus() {
+  if (sync.busy) return "Sincronizando…";
+  if (!navigator.onLine) return "Sin conexión: se sincroniza cuando vuelva la señal.";
+  if (sync.err) return "No se pudo sincronizar. Probá de nuevo.";
+  const last = store.get("glast", null);
+  if (!syncTok()) return (store.get("gdirty", false) ? "Hay cambios sin sincronizar. " : "") + "Tocá «Sincronizar ahora» para traer y guardar tus cambios.";
+  if (store.get("gdirty", false)) return "Cambios pendientes…";
+  if (!last) return "Conectado a Google Drive.";
+  const d = new Date(last), hoy = d.toDateString() === new Date().toDateString();
+  return "Sincronizado " + (hoy ? "hoy a las " : "el " + fmtDate(last) + " a las ") + d.toLocaleTimeString("es-CL", { hour: "2-digit", minute: "2-digit", hour12: false }) + ".";
+}
+function syncUI() {
+  const st = $("#syncSt"); if (st) st.textContent = syncStatus();
+  const nb = $("#syncNow"); if (nb) nb.disabled = sync.busy;
+  const pill = $("#syncPill"); if (!pill) return;
+  const last = store.get("glast", null);
+  const stale = !last || Date.now() - new Date(last).getTime() > 6 * 3600e3;
+  pill.hidden = !(syncOn() && !syncTok() && !sync.busy && navigator.onLine && current !== "notas" && (store.get("gdirty", false) || stale));
+}
+function syncBox() {
+  if (!GOOGLE_CLIENT_ID) return "";
+  if (!syncOn()) return `<section class="syncbox">
+      <h2>Tus notas en todos tus dispositivos</h2>
+      <p>Conectá tu cuenta de Google y las notas y los lugares visitados se guardan en tu Google Drive. Así los ves igual en el celular, el tablet y el computador. Nadie más tiene acceso.</p>
+      <button class="btn pri" id="syncConn">${I.cloud}<span>Conectar con Google Drive</span></button></section>`;
+  return `<section class="syncbox on">
+      <div class="row">${I.cloud}<div><b>Google Drive</b><div class="st" id="syncSt">${esc(syncStatus())}</div></div></div>
+      <div class="actions"><button class="btn" id="syncNow"><span>Sincronizar ahora</span></button>
+      <button class="lnk" id="syncOff">Desconectar</button></div></section>`;
+}
+function bindSyncBox() {
+  if ($("#syncConn")) $("#syncConn").onclick = connectDrive;
+  if ($("#syncNow")) $("#syncNow").onclick = () => runSync(true);
+  if ($("#syncOff")) $("#syncOff").onclick = disconnectDrive;
+  if (GOOGLE_CLIENT_ID) loadGIS().catch(() => {});
+}
+
 /* ---------- Iconos ---------- */
 const I = {
   check: '<svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>',
@@ -31,6 +192,7 @@ const I = {
   map: '<svg viewBox="0 0 24 24"><path d="M12 21s-6.5-6.1-6.5-11a6.5 6.5 0 0 1 13 0c0 4.9-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4"/></svg>',
   tip: '<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></svg>',
   down: '<svg viewBox="0 0 24 24"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>',
+  cloud: '<svg viewBox="0 0 24 24"><path d="M7 18.5h10.5a4 4 0 0 0 .6-7.95A6 6 0 0 0 6.4 9.6 4.5 4.5 0 0 0 7 18.5z"/></svg>',
   copy: '<svg viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h3"/></svg>',
   cross: '<svg class="cross" viewBox="0 0 100 100" aria-hidden="true"><path d="M46 27h8v19h19v8H54v19h-8V54H27v-8h19z"/><path d="M38 23h24v8H38zM38 69h24v8H38zM23 38h8v24h-8zM69 38h8v24h-8z"/><path d="M22 17h4v14h-4zM17 22h14v4H17zM74 17h4v14h-4zM69 22h14v4H69zM22 69h4v14h-4zM17 74h14v4H17zM74 69h4v14h-4zM69 74h14v4H69z"/></svg>'
 };
@@ -61,6 +223,7 @@ function route() {
   else if (BY[h]) { renderPlace(h); tab = "lugares"; }
   else { location.replace("#"); return; }
   document.querySelectorAll(".tabs a").forEach(a => a.classList.toggle("on", a.dataset.tab === tab));
+  syncUI();
   const y = BY[h] ? 0 : (scrollMemo[h] || 0);
   requestAnimationFrame(() => window.scrollTo(0, y));
 }
@@ -179,7 +342,7 @@ function renderPlace(id) {
     </div><aside class="aside">
       <section class="block notes"><h2>Mis notas</h2>
         <textarea id="note" placeholder="Lo que viste, lo que rezaste, una idea para la columna…" aria-label="Mis notas sobre ${esc(p.nombre)}">${esc(note)}</textarea>
-        <div class="st" id="nst">${notes[id]?.u ? "Guardado el " + esc(fmtDate(notes[id].u)) : "Se guarda solo, en este teléfono."}</div>
+        <div class="st" id="nst">${notes[id]?.t?.trim() && notes[id].u ? "Guardado el " + esc(fmtDate(notes[id].u)) : noteHint()}</div>
       </section>
       <section class="block">
         ${p.fuentes ? `<details><summary>Fuentes</summary><ul class="srcs">${p.fuentes.map(s => `<li><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.t)}</a></li>`).join("")}</ul></details>` : ""}
@@ -211,7 +374,8 @@ function renderPlace(id) {
   // Visitado
   $("#visit").onclick = e => {
     if (visited[id]) delete visited[id]; else visited[id] = today();
-    store.set("visited", visited);
+    visitedU[id] = new Date().toISOString();
+    store.set("visited", visited); store.set("visitedU", visitedU); markDirty();
     const b = e.currentTarget; b.classList.toggle("on", !!visited[id]);
     b.querySelector("span").textContent = visited[id] ? "Visitado el " + fmtDate(visited[id]) : "Marcar como visitado";
     if (visited[id]) toast("¡Un lugar más en el camino!");
@@ -224,14 +388,15 @@ function renderPlace(id) {
     $("#nst").textContent = "Escribiendo…";
     ta.h = setTimeout(() => {
       const t = ta.value;
-      if (t.trim()) notes[id] = { t, u: new Date().toISOString() }; else delete notes[id];
-      store.set("notes", notes);
-      $("#nst").textContent = t.trim() ? "Guardado" : "Se guarda solo, en este teléfono.";
+      notes[id] = { t: t.trim() ? t : "", u: new Date().toISOString() };
+      store.set("notes", notes); markDirty();
+      $("#nst").textContent = t.trim() ? (syncOn() ? "Guardado · se sincroniza con tu Drive" : "Guardado") : noteHint();
     }, 500);
   };
 }
 
 /* ---------- Notas ---------- */
+const noteHint = () => syncOn() ? "Se guarda solo y se sincroniza con tu Drive." : "Se guarda solo, en este teléfono.";
 function allNotesText() {
   return ORDER.filter(id => notes[id]?.t?.trim()).map(id => `${BY[id].nombre.toUpperCase()}\n${visited[id] ? "Visitado el " + fmtDate(visited[id]) + "\n" : ""}\n${notes[id].t.trim()}\n`).join("\n———\n\n");
 }
@@ -239,6 +404,7 @@ function renderNotes() {
   const ids = ORDER.filter(id => notes[id]?.t?.trim());
   view.innerHTML = `<div class="wrap">
     <header class="top"><p class="eyebrow">Cuaderno del peregrino</p><h1>Mis notas</h1></header>
+    ${syncBox()}
     ${ids.length ? `<div class="actions" style="margin:6px 0 16px">
         <button class="btn" id="cp">${I.copy}<span>Copiar todas</span></button>
         <button class="btn" id="tx">${I.down}<span>Descargar .txt</span></button></div>
@@ -247,6 +413,7 @@ function renderNotes() {
         <p>${esc(notes[id].t)}</p></article>`).join("")}</div>`
     : `<p class="empty">Todavía no hay notas.<br>Entrá a cualquier lugar y escribí en "Mis notas": queda guardado acá.</p>`}
   </div>`;
+  bindSyncBox();
   if (!ids.length) return;
   $("#cp").onclick = async () => { try { await navigator.clipboard.writeText(allNotesText()); toast("Notas copiadas"); } catch { toast("No se pudo copiar"); } };
   $("#tx").onclick = () => {
@@ -314,6 +481,11 @@ async function downloadAll() {
 addEventListener("hashchange", () => { sessionStorage.setItem("qe.nav", "1"); route(); });
 load().then(() => {
   route();
+  $("#syncPill").onclick = () => runSync(true);
+  if (syncOn()) { loadGIS().catch(() => {}); runSync(); }
+  addEventListener("online", () => runSync());
+  addEventListener("offline", syncUI);
+  document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible") runSync(); });
   if ("serviceWorker" in navigator) {
     navigator.serviceWorker.register("sw.js").then(() => navigator.serviceWorker.ready).then(() => {
       // Guarda las miniaturas en segundo plano para que la portada y la lista funcionen sin internet
