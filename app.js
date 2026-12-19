@@ -167,11 +167,12 @@ function renderPlace(id) {
       <section class="block"><h2>Qué pasó acá</h2>
         <p>${esc(p.que_paso)}</p>
         <p class="refs">${esc(p.referencias)}</p>
-        ${p.versiculo ? `<div class="verse"><q>${esc(p.versiculo.texto)}</q><cite>${esc(p.versiculo.ref)}</cite>${p.versiculo.nota ? `<small>${esc(p.versiculo.nota)}</small>` : ""}</div>` : ""}
+        ${[].concat(p.versiculo || []).map(v => `<div class="verse"><q>${esc(v.texto)}</q><cite>${esc(v.ref)}</cite>${v.nota ? `<small>${esc(v.nota)}</small>` : ""}</div>`).join("")}
       </section>
       ${p.historia ? `<section class="block"><h2>Historia</h2><ol class="tl">${p.historia.map(h => `<li><b>${esc(h.a)}</b><span>${esc(h.t)}</span></li>`).join("")}</ol></section>` : ""}
       ${p.ver ? `<section class="block"><h2>Qué no perderse</h2><div class="see">${p.ver.map(v => `<div><h3>${esc(v.t)}</h3><p>${esc(v.d)}</p></div>`).join("")}</div></section>` : ""}
       ${p.rezar ? `<section class="block"><h2>Para rezar acá</h2><div class="pray">${p.rezar.map(r => `<figure><blockquote>${esc(r.texto)}</blockquote><figcaption>${r.url ? `<a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.fuente)}</a>` : esc(r.fuente)}</figcaption></figure>`).join("")}</div></section>` : ""}
+      ${p.huella ? `<section class="block"><h2>Tras los pasos del beato Álvaro</h2><div class="trace"><p>${esc(p.huella.texto)}</p>${p.huella.url ? `<a href="${esc(p.huella.url)}" target="_blank" rel="noopener">Fuente: opusdei.org</a>` : ""}</div></section>` : ""}
       ${p.practico ? `<section class="block"><h2>Consejo práctico</h2><div class="tip">${I.tip}<p>${esc(p.practico)}</p></div></section>` : ""}
     ` : `<div class="soon"><h2>Texto en preparación</h2><p style="margin:0">Pronto: qué pasó acá, historia, qué no perderse y una oración para este lugar.</p></div>`}
     </div><aside class="aside">

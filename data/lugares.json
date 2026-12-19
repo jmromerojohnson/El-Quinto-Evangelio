@@ -107,68 +107,830 @@
     {
      "t": "opusdei.org: La Resurrección (textos de San Josemaría)",
      "url": "https://opusdei.org/es/article/la-resurreccion-rezar-con-san-josemaria/"
+    },
+    {
+     "t": "opusdei.org: Viaje del beato Álvaro del Portillo a Tierra Santa (marzo de 1994)",
+     "url": "https://opusdei.org/es/article/viaje-del-venerable-alvaro-del-portillo-a-tierra-santa-marzo-1994-los-ultimos-dias-de-su-vida/"
     }
-   ]
+   ],
+   "huella": {
+    "texto": "El 17 de marzo de 1994 rezó largo rato en el Sepulcro, de rodillas y con la frente apoyada en la piedra; en el Calvario tocó el lugar donde estuvo la Cruz. Al día siguiente volvió a celebrar la Misa en el altar de la Magdalena.",
+    "url": "https://opusdei.org/es/article/viaje-del-venerable-alvaro-del-portillo-a-tierra-santa-marzo-1994-los-ultimos-dias-de-su-vida/"
+   }
   },
   {
    "id": "via-dolorosa",
    "region": "jerusalen",
    "nombre": "Vía Dolorosa y Ecce Homo",
-   "ubicacion": "Ciudad Vieja de Jerusalén"
+   "ubicacion": "Ciudad Vieja de Jerusalén",
+   "que_paso": "Después de la condena de Pilato, Jesús cargó con la cruz por las calles de Jerusalén hasta el Gólgota. La Vía Dolorosa recorre ese camino en catorce estaciones: arranca cerca de la Puerta de los Leones y termina dentro del Santo Sepulcro.",
+   "referencias": "Jn 19,1-17 · Lc 23,26-32 · Mc 15,16-22",
+   "versiculo": {
+    "texto": "Y, cargando con la cruz, salió hacia el lugar que se llama la Calavera, en hebreo Gólgota.",
+    "ref": "Jn 19,17"
+   },
+   "historia": [
+    {
+     "a": "Siglo II",
+     "t": "Adriano levanta una puerta de tres arcos como entrada al foro de su nueva ciudad, Aelia Capitolina. Su arco central cruza hoy la calle: es el llamado arco del Ecce Homo."
+    },
+    {
+     "a": "Siglo II",
+     "t": "Adriano también pavimenta la plaza con grandes losas. Durante mucho tiempo se las identificó con el Enlosado de Jn 19,13, donde Pilato juzgó a Jesús; hoy se sabe que son posteriores."
+    },
+    {
+     "a": "Siglo XIV",
+     "t": "En la devoción de los peregrinos y en las mismas calles se van fijando las escenas que se convertirán en las estaciones."
+    },
+    {
+     "a": "2019",
+     "t": "Se colocan relieves de bronce que representan lo que se recuerda en cada estación."
+    }
+   ],
+   "ver": [
+    {
+     "t": "Arco del Ecce Homo",
+     "d": "Cruza la calle junto al convento de las Hermanas de Sión. Su arco norte continúa dentro de la iglesia del convento, detrás del altar."
+    },
+    {
+     "t": "El Lithostrotos",
+     "d": "Bajo el convento se pisan las losas romanas de la plaza, con juegos de los soldados grabados en la piedra."
+    },
+    {
+     "t": "Flagelación y Condena",
+     "d": "Las dos iglesias franciscanas de la I y II estación, sobre el mismo pavimento antiguo."
+    },
+    {
+     "t": "III y IV estación",
+     "d": "Al doblar a la izquierda por la calle Al-Wad, una pequeña capilla del Patriarcado armenio católico."
+    },
+    {
+     "t": "Las últimas estaciones",
+     "d": "De la X a la XIV están dentro de la Basílica del Santo Sepulcro."
+    }
+   ],
+   "rezar": [
+    {
+     "texto": "Cuando de verdad la quieras, tu Cruz será... una Cruz, sin Cruz. Y de seguro, como El, encontrarás a María en el camino.",
+     "fuente": "San Josemaría, Santo Rosario, 4º misterio doloroso",
+     "url": "https://escriva.org/es/santo-rosario/9/"
+    },
+    {
+     "texto": "Fuera de la ciudad, al noroeste de Jerusalén, hay un pequeño collado: Gólgota se llama en arameo; locus Calvariæ, en latín: lugar de las Calaveras o Calvario.",
+     "fuente": "San Josemaría, Via Crucis, II estación",
+     "url": "https://escriva.org/es/via-crucis/"
+    }
+   ],
+   "practico": "Las placas de las estaciones son pequeñas y cuesta encontrarlas: guiate por los números romanos y los relieves de bronce. Son unos 500 metros entre comercios y gente; conviene hacerlo temprano.",
+   "huella": {
+    "texto": "El 21 de marzo de 1994 rezó en la iglesia de la Flagelación leyendo los textos de la Pasión, y después recorrió el Lithostrotos, el arco del Ecce Homo y la Vía Dolorosa.",
+    "url": "https://opusdei.org/es/article/viaje-del-venerable-alvaro-del-portillo-a-tierra-santa-marzo-1994-los-ultimos-dias-de-su-vida/"
+   },
+   "fuentes": [
+    {
+     "t": "Seetheholyland: Via Dolorosa",
+     "url": "https://www.seetheholyland.net/via-dolorosa/"
+    },
+    {
+     "t": "Seetheholyland: Ecce Homo",
+     "url": "https://www.seetheholyland.net/tag/via-dolorosa/"
+    },
+    {
+     "t": "Wikipedia: Convent of the Sisters of Zion",
+     "url": "https://en.wikipedia.org/wiki/Ecce_Homo_(church)"
+    },
+    {
+     "t": "Sacred Destinations: Via Dolorosa",
+     "url": "https://www.sacred-destinations.com/israel/jerusalem-via-dolorosa"
+    },
+    {
+     "t": "opusdei.org: Viaje del beato Álvaro del Portillo a Tierra Santa (marzo de 1994)",
+     "url": "https://opusdei.org/es/article/viaje-del-venerable-alvaro-del-portillo-a-tierra-santa-marzo-1994-los-ultimos-dias-de-su-vida/"
+    }
+   ]
   },
   {
    "id": "cenaculo",
    "region": "jerusalen",
    "nombre": "Cenáculo",
-   "ubicacion": "Monte Sión, Jerusalén"
+   "ubicacion": "Monte Sión, Jerusalén",
+   "que_paso": "La tradición sitúa aquí la sala del piso alto donde Jesús celebró la Última Cena, lavó los pies a los apóstoles e instituyó la Eucaristía y el sacerdocio. En el mismo lugar se recuerda la venida del Espíritu Santo en Pentecostés.",
+   "referencias": "Lc 22,7-20 · Jn 13,1-15 · Hch 1,13-14 · Hch 2,1-4",
+   "versiculo": {
+    "texto": "Esto es mi cuerpo, que es entregado por vosotros (...). Haced esto en memoria mía.",
+    "ref": "Lc 22,19"
+   },
+   "historia": [
+    {
+     "a": "348",
+     "t": "San Cirilo de Jerusalén ya ubica en el Monte Sión el lugar de Pentecostés."
+    },
+    {
+     "a": "Siglo XII",
+     "t": "La sala actual nace como capilla de la gran iglesia cruzada de Santa María del Monte Sión."
+    },
+    {
+     "a": "1333",
+     "t": "Los reyes de Nápoles, Roberto de Anjou y Sancha de Mallorca, compran el terreno y lo donan a los franciscanos, que restauran la sala y le dan sus bóvedas góticas."
+    },
+    {
+     "a": "Siglo XVI",
+     "t": "Tras la conquista otomana, la sala se convierte en mezquita dedicada al profeta David y los frailes son expulsados."
+    },
+    {
+     "a": "2014",
+     "t": "El 26 de mayo el papa Francisco celebra la Misa en el Cenáculo."
+    }
+   ],
+   "ver": [
+    {
+     "t": "La sala gótica",
+     "d": "Columnas y bóvedas de crucería, restauradas por los franciscanos en el siglo XIV."
+    },
+    {
+     "t": "Huellas de la mezquita",
+     "d": "El mihrab, el nicho que indica la dirección de La Meca, y vitrales con inscripciones en árabe."
+    },
+    {
+     "t": "Tumba de David",
+     "d": "En el piso de abajo del mismo edificio, el cenotafio que la tradición judía venera como tumba del rey David."
+    },
+    {
+     "t": "Los franciscanos",
+     "d": "Solo el Jueves Santo y en Pentecostés pueden reunirse a rezar en la sala; desde 2021 celebran ahí la Misa."
+    }
+   ],
+   "rezar": [
+    {
+     "texto": "Jesucristo, perfecto Dios y perfecto Hombre, no deja un símbolo, sino la realidad: se queda El mismo. Irá al Padre, pero permanecerá con los hombres.",
+     "fuente": "San Josemaría, Es Cristo que pasa, 83",
+     "url": "https://escriva.org/es/es-cristo-que-pasa/83/"
+    },
+    {
+     "texto": "Pero no es difícil imaginar en parte los sentimientos del Corazón de Jesucristo en aquella tarde, la última que pasaba con los suyos, antes del sacrificio del Calvario.",
+     "fuente": "San Josemaría, Es Cristo que pasa, 83",
+     "url": "https://escriva.org/es/es-cristo-que-pasa/83/"
+    }
+   ],
+   "practico": "En la sala no hay culto: se visita y se reza en silencio. Queda a pasos de la Dormición, así que conviene ver los dos lugares en la misma pasada.",
+   "huella": {
+    "texto": "El 22 de marzo de 1994 rezó en el Cenáculo con gran recogimiento y celebró la Misa en la iglesia del Cenáculo. Fue su última Misa: murió en Roma en la madrugada siguiente, pocas horas después de volver.",
+    "url": "https://opusdei.org/es/article/viaje-del-venerable-alvaro-del-portillo-a-tierra-santa-marzo-1994-los-ultimos-dias-de-su-vida/"
+   },
+   "fuentes": [
+    {
+     "t": "Seetheholyland: Cenacle",
+     "url": "https://www.seetheholyland.net/tag/24/"
+    },
+    {
+     "t": "National Catholic Register: los franciscanos en el Cenáculo",
+     "url": "https://www.ncregister.com/cna/photos-friars-and-faithful-gather-in-upper-room-in-jerusalem-to-mark-the-last-supper"
+    },
+    {
+     "t": "Sacred Destinations: Last Supper Room",
+     "url": "https://www.sacred-destinations.com/israel/jerusalem-last-supper-room"
+    },
+    {
+     "t": "Wikipedia: Cenacle",
+     "url": "https://en.wikipedia.org/wiki/Cenacle"
+    },
+    {
+     "t": "opusdei.org: En el aniversario de don Álvaro del Portillo",
+     "url": "https://opusdei.org/es/article/en-el-aniversario-de-d-alvaro-del-portillo/"
+    },
+    {
+     "t": "opusdei.org: Viaje del beato Álvaro del Portillo a Tierra Santa (marzo de 1994)",
+     "url": "https://opusdei.org/es/article/viaje-del-venerable-alvaro-del-portillo-a-tierra-santa-marzo-1994-los-ultimos-dias-de-su-vida/"
+    }
+   ]
   },
   {
    "id": "dormicion",
    "region": "jerusalen",
    "nombre": "Basílica de la Dormición",
-   "ubicacion": "Monte Sión, Jerusalén"
+   "ubicacion": "Monte Sión, Jerusalén",
+   "que_paso": "Una antigua tradición de Jerusalén ubica en el Monte Sión, junto al Cenáculo, el lugar donde la Virgen terminó su vida en la tierra, rodeada de los apóstoles, antes de ser llevada al cielo en cuerpo y alma. A ese tránsito se le llama dormición.",
+   "referencias": "Tradición de Jerusalén · Dogma de la Asunción, proclamado por Pío XII en 1950",
+   "historia": [
+    {
+     "a": "1898",
+     "t": "Durante su visita a Jerusalén, el káiser Guillermo II obtiene del sultán Abdul Hamid II el terreno y lo entrega a los católicos alemanes."
+    },
+    {
+     "a": "1900–1910",
+     "t": "Se construye la basílica en estilo neorrománico; se dedica el 10 de abril de 1910."
+    },
+    {
+     "a": "Hoy",
+     "t": "La atienden monjes benedictinos alemanes."
+    }
+   ],
+   "ver": [
+    {
+     "t": "La cripta",
+     "d": "Bajando por una de las dos escaleras de caracol: en el centro, la figura de la Virgen dormida, tallada en marfil y madera de cerezo."
+    },
+    {
+     "t": "Capillas de la cripta",
+     "d": "Alrededor, capillas donadas por distintos países, como la húngara."
+    },
+    {
+     "t": "El ábside",
+     "d": "Mosaico dorado de la Virgen con el Niño en la iglesia superior."
+    },
+    {
+     "t": "La silueta",
+     "d": "El techo cónico y la torre del reloj se reconocen desde casi toda Jerusalén."
+    }
+   ],
+   "rezar": [
+    {
+     "texto": "Se ha dormido la Madre de Dios. —Están alrededor de su lecho los doce Apóstoles. —Matías sustituyó a Judas.",
+     "fuente": "San Josemaría, Santo Rosario, 4º misterio glorioso",
+     "url": "https://escriva.org/es/santo-rosario/14/"
+    }
+   ],
+   "practico": "Está pegada al Cenáculo: lo ideal es visitar los dos lugares juntos.",
+   "huella": {
+    "texto": "El 22 de marzo de 1994, su último día en Tierra Santa, rezó en la basílica de la Dormición antes de ir al Cenáculo.",
+    "url": "https://opusdei.org/es/article/viaje-del-venerable-alvaro-del-portillo-a-tierra-santa-marzo-1994-los-ultimos-dias-de-su-vida/"
+   },
+   "fuentes": [
+    {
+     "t": "Seetheholyland: Church of the Dormition",
+     "url": "https://www.seetheholyland.net/tag/mary-died/"
+    },
+    {
+     "t": "Sacred Destinations: Dormition Abbey",
+     "url": "https://www.sacred-destinations.com/israel/jerusalem-dormition-abbey"
+    },
+    {
+     "t": "Wikipedia: Abbey of the Dormition",
+     "url": "https://en.wikipedia.org/wiki/Abbey_of_the_Dormition"
+    },
+    {
+     "t": "BibleWalks: Dormition Abbey",
+     "url": "https://biblewalks.com/dormition"
+    },
+    {
+     "t": "opusdei.org: Viaje del beato Álvaro del Portillo a Tierra Santa (marzo de 1994)",
+     "url": "https://opusdei.org/es/article/viaje-del-venerable-alvaro-del-portillo-a-tierra-santa-marzo-1994-los-ultimos-dias-de-su-vida/"
+    }
+   ]
   },
   {
    "id": "gallicantu",
    "region": "jerusalen",
    "nombre": "San Pedro in Gallicantu (casa de Caifás)",
-   "ubicacion": "Ladera oriental del Monte Sión"
+   "ubicacion": "Ladera oriental del Monte Sión",
+   "que_paso": "Después del arresto, llevaron a Jesús a la casa del sumo sacerdote Caifás. En el patio, Pedro lo negó tres veces antes de que cantara el gallo; el Señor se volvió, lo miró, y Pedro salió a llorar. La tradición ubica aquí esa casa y el calabozo donde Jesús pasó la noche del Jueves Santo.",
+   "referencias": "Lc 22,54-62 · Mt 26,57-75 · Mc 14,53-72",
+   "versiculo": {
+    "texto": "El Señor se volvió y miró a Pedro (...). Y salió afuera y lloró amargamente.",
+    "ref": "Lc 22,61-62"
+   },
+   "historia": [
+    {
+     "a": "Siglo I",
+     "t": "Junto a la iglesia baja una calle escalonada que unía la parte alta de la ciudad con la piscina de Siloé: el camino hacia Getsemaní."
+    },
+    {
+     "a": "Época bizantina",
+     "t": "Se levanta una basílica en recuerdo de las lágrimas de Pedro."
+    },
+    {
+     "a": "Cruzados",
+     "t": "El lugar empieza a llamarse San Pedro in Gallicantu: San Pedro en el canto del gallo."
+    },
+    {
+     "a": "1931",
+     "t": "Los Agustinos de la Asunción terminan la iglesia actual sobre las ruinas bizantinas."
+    }
+   ],
+   "ver": [
+    {
+     "t": "La escalinata antigua",
+     "d": "Escalones de la época de Jesús al aire libre. Por aquí habría bajado a Getsemaní después de la Cena, y subido de vuelta, ya arrestado."
+    },
+    {
+     "t": "La fosa sagrada",
+     "d": "Una cisterna excavada en la roca bajo la iglesia, donde la tradición sitúa a Jesús detenido esa noche. Se baja hasta ella."
+    },
+    {
+     "t": "Cuatro niveles",
+     "d": "Iglesia superior, iglesia intermedia, sala de guardia y calabozo."
+    },
+    {
+     "t": "El mirador",
+     "d": "Vista a la antigua Ciudad de David y al encuentro de los valles; también hay una maqueta de la Jerusalén bizantina."
+    }
+   ],
+   "rezar": [
+    {
+     "texto": "Somos cobardes: le seguimos de lejos, pero despiertos y orando. –Oración... Oración...",
+     "fuente": "San Josemaría, Santo Rosario, 1º misterio doloroso",
+     "url": "https://escriva.org/es/santo-rosario/6/"
+    }
+   ],
+   "practico": "En la fosa los peregrinos suelen leer el Salmo 88, la oración del que está encerrado en lo hondo. Vale la pena hacerlo ahí abajo, en silencio.",
+   "huella": {
+    "texto": "El 21 de marzo de 1994, víspera de su regreso a Roma, rezó aquí por la tarde leyendo los textos de las negaciones de Pedro.",
+    "url": "https://opusdei.org/es/article/viaje-del-venerable-alvaro-del-portillo-a-tierra-santa-marzo-1994-los-ultimos-dias-de-su-vida/"
+   },
+   "fuentes": [
+    {
+     "t": "Seetheholyland: Church of St Peter in Gallicantu",
+     "url": "https://seetheholyland.net/church-of-st-peter-in-gallicantu/"
+    },
+    {
+     "t": "CNEWA: Jerusalem's hidden treasure",
+     "url": "https://cnewa.org/magazine/jerusalems-hidden-treasure-30853/"
+    },
+    {
+     "t": "Agustinos de la Asunción: The shrine of St Peter in Gallicantu",
+     "url": "https://assumptio.com/news/archives/807-the-shrine-of-st-peter-in-gallicantu"
+    },
+    {
+     "t": "Wikipedia: Church of Saint Peter in Gallicantu",
+     "url": "https://en.wikipedia.org/wiki/Church_of_Saint_Peter_in_Gallicantu"
+    },
+    {
+     "t": "opusdei.org: Sankt Peter in Gallicantu",
+     "url": "https://opusdei.org/de/article/sankt-peter-in-gallicantu/"
+    },
+    {
+     "t": "opusdei.org: Viaje del beato Álvaro del Portillo a Tierra Santa (marzo de 1994)",
+     "url": "https://opusdei.org/es/article/viaje-del-venerable-alvaro-del-portillo-a-tierra-santa-marzo-1994-los-ultimos-dias-de-su-vida/"
+    }
+   ]
   },
   {
    "id": "getsemani",
    "region": "jerusalen",
    "nombre": "Getsemaní y Basílica de la Agonía",
-   "ubicacion": "Al pie del Monte de los Olivos"
+   "ubicacion": "Al pie del Monte de los Olivos",
+   "que_paso": "Después de la Cena, Jesús fue con sus discípulos a un huerto al pie del Monte de los Olivos llamado Getsemaní, que quiere decir prensa de aceite. Ahí rezó en agonía mientras ellos dormían, y ahí lo arrestaron después del beso de Judas.",
+   "referencias": "Lc 22,39-53 · Mt 26,36-56 · Mc 14,32-50",
+   "versiculo": {
+    "texto": "Padre, si quieres, aparta de mí este cáliz; pero no se haga mi voluntad, sino la tuya.",
+    "ref": "Lc 22,42"
+   },
+   "historia": [
+    {
+     "a": "Siglo IV",
+     "t": "Se construye la primera iglesia sobre la roca; la peregrina Egeria la describe como elegante."
+    },
+    {
+     "a": "Cruzados",
+     "t": "Sobre las ruinas se levanta una nueva iglesia."
+    },
+    {
+     "a": "1919–1924",
+     "t": "Antonio Barluzzi construye la actual Basílica de la Agonía siguiendo el trazado bizantino. Como la pagaron fieles de muchos países, se la conoce como Iglesia de Todas las Naciones."
+    },
+    {
+     "a": "2012",
+     "t": "Un estudio del Consejo Nacional de Investigación de Italia data tres de los olivos del huerto en los años 1092, 1166 y 1198."
+    }
+   ],
+   "ver": [
+    {
+     "t": "La Roca de la Agonía",
+     "d": "Frente al altar, la roca donde la tradición ubica la oración de Jesús."
+    },
+    {
+     "t": "Los olivos",
+     "d": "Olivos antiquísimos, protegidos por una reja, junto a la basílica."
+    },
+    {
+     "t": "El mosaico bizantino",
+     "d": "Restos del suelo de la iglesia del siglo IV, visibles dentro de la basílica."
+    },
+    {
+     "t": "La Gruta de Getsemaní",
+     "d": "A pocos metros, junto a la Tumba de la Virgen; la custodian los franciscanos."
+    }
+   ],
+   "rezar": [
+    {
+     "texto": "De rodillas sobre el duro suelo, persevera en oración... Llora por ti... y por mí: le aplasta el peso de los pecados de los hombres.",
+     "fuente": "San Josemaría, Santo Rosario, 1º misterio doloroso",
+     "url": "https://escriva.org/es/santo-rosario/6/"
+    }
+   ],
+   "practico": "La Tumba de la Virgen y la Gruta de Getsemaní quedan al lado: se pueden recorrer juntas en la misma visita.",
+   "huella": {
+    "texto": "El 18 de marzo de 1994 rezó media hora en la Basílica de la Agonía. Besó la roca y dejó sobre ella su cruz y su rosario.",
+    "url": "https://opusdei.org/es/article/viaje-del-venerable-alvaro-del-portillo-a-tierra-santa-marzo-1994-los-ultimos-dias-de-su-vida/"
+   },
+   "fuentes": [
+    {
+     "t": "Custodia de Tierra Santa: Getsemaní",
+     "url": "https://custodia.org/en/sanctuaries/gethsemane"
+    },
+    {
+     "t": "Wikipedia: Gethsemane",
+     "url": "https://en.wikipedia.org/wiki/Gethsemane"
+    },
+    {
+     "t": "Wikipedia: Church of All Nations",
+     "url": "https://en.wikipedia.com/wiki/Church_of_the_Agony"
+    },
+    {
+     "t": "Jewish Virtual Library: Basilica of the Agony",
+     "url": "https://www.jewishvirtuallibrary.org/the-basilica-of-the-agony-at-the-garden-of-gethsemane"
+    },
+    {
+     "t": "opusdei.org: Viaje del beato Álvaro del Portillo a Tierra Santa (marzo de 1994)",
+     "url": "https://opusdei.org/es/article/viaje-del-venerable-alvaro-del-portillo-a-tierra-santa-marzo-1994-los-ultimos-dias-de-su-vida/"
+    }
+   ]
   },
   {
    "id": "tumba-virgen",
    "region": "jerusalen",
    "nombre": "Tumba de la Virgen",
-   "ubicacion": "Valle del Cedrón"
+   "ubicacion": "Valle del Cedrón",
+   "que_paso": "Según la tradición de Jerusalén, los apóstoles depositaron aquí, en el valle del Cedrón, el cuerpo de la Virgen, y de aquí fue llevada al cielo. Es un santuario excavado en la roca al que se baja por una gran escalinata.",
+   "referencias": "Tradición de Jerusalén",
+   "historia": [
+    {
+     "a": "Siglo I",
+     "t": "En el lugar se excavan tumbas en la roca."
+    },
+    {
+     "a": "Siglo XII",
+     "t": "Los cruzados levantan la fachada que se ve hoy y la gran escalinata; a los lados quedan tumbas de la familia real, como la de la reina Melisenda."
+    },
+    {
+     "a": "1363–1757",
+     "t": "Los franciscanos son dueños del santuario hasta 1757, cuando pasa a la Iglesia ortodoxa griega y a la armenia."
+    }
+   ],
+   "ver": [
+    {
+     "t": "La escalinata",
+     "d": "Ancha y descendente, obra de los cruzados."
+    },
+    {
+     "t": "Capillas laterales",
+     "d": "A la derecha, la de San Joaquín y Santa Ana; a la izquierda, la de San José."
+    },
+    {
+     "t": "El edículo",
+     "d": "Al fondo, la pequeña capilla con la tumba de la Virgen."
+    },
+    {
+     "t": "El mihrab",
+     "d": "Los musulmanes también veneran el lugar y tienen un nicho para rezar."
+    }
+   ],
+   "rezar": [
+    {
+     "texto": "María sube a los cielos, hija de Dios Padre, madre de Dios Hijo, esposa de Dios Espíritu Santo. Más que Ella, sólo Dios.",
+     "fuente": "San Josemaría, Es Cristo que pasa, 171",
+     "url": "https://escriva.org/es/es-cristo-que-pasa/171/"
+    }
+   ],
+   "practico": "Es un santuario oriental: penumbra, lámparas colgantes, íconos e incienso. Junto a la entrada está la Gruta de Getsemaní, de los franciscanos.",
+   "fuentes": [
+    {
+     "t": "Wikipedia: Tomb of the Virgin Mary",
+     "url": "https://en.wikipedia.org/wiki/Tomb_of_the_Virgin_Mary"
+    },
+    {
+     "t": "Seetheholyland: Tomb of Mary",
+     "url": "https://www.seetheholyland.net/tag/tomb-of-mary/"
+    },
+    {
+     "t": "BibleWalks: Mary's Tomb",
+     "url": "https://biblewalks.com/marystomb"
+    },
+    {
+     "t": "Sacred Destinations: Tomb of the Virgin Mary",
+     "url": "https://www.sacred-destinations.com/israel/jerusalem-tomb-of-virgin-mary"
+    }
+   ]
   },
   {
    "id": "dominus-flevit",
    "region": "jerusalen",
    "nombre": "Dominus Flevit",
-   "ubicacion": "Monte de los Olivos"
+   "ubicacion": "Monte de los Olivos",
+   "que_paso": "Al bajar del Monte de los Olivos hacia Jerusalén, en su entrada del Domingo de Ramos, Jesús contempló la ciudad y lloró por ella, anunciando su destrucción.",
+   "referencias": "Lc 19,41-44 · Lc 13,34",
+   "versiculo": {
+    "texto": "Y cuando se acercó, al ver la ciudad, lloró por ella, diciendo: —¡Si conocieras también tú en este día lo que te lleva a la paz!",
+    "ref": "Lc 19,41-42"
+   },
+   "historia": [
+    {
+     "a": "Desde 1600 a. C.",
+     "t": "La ladera fue cementerio durante siglos: hay tumbas muy antiguas y otras de la época de Jesús."
+    },
+    {
+     "a": "Siglo V",
+     "t": "Se construye una iglesia bizantina con monasterio; su mosaico es de comienzos del siglo VII."
+    },
+    {
+     "a": "Cruzados",
+     "t": "Los peregrinos empiezan a recordar en este punto el llanto de Jesús."
+    },
+    {
+     "a": "1953–1955",
+     "t": "Antonio Barluzzi construye para la Custodia la iglesia actual, con forma de lágrima y frascos de lágrimas en las cuatro esquinas de la cúpula."
+    }
+   ],
+   "ver": [
+    {
+     "t": "La ventana del altar",
+     "d": "Una de las vistas más fotografiadas de Jerusalén. La cruz y el cáliz del vitral apuntan al Santo Sepulcro, no a la Cúpula de la Roca."
+    },
+    {
+     "t": "La gallina y los polluelos",
+     "d": "En el frente del altar, la imagen de Lc 13,34: como la gallina reúne a sus pollitos bajo las alas."
+    },
+    {
+     "t": "El mosaico bizantino",
+     "d": "Conservado a la izquierda de la entrada."
+    },
+    {
+     "t": "Las tumbas",
+     "d": "Se dejaron a la vista tumbas y osarios de la antigua necrópolis."
+    }
+   ],
+   "practico": "Queda en el camino que baja del Monte de los Olivos a Getsemaní: se puede hacer el recorrido a pie, de arriba hacia abajo, como Jesús el Domingo de Ramos.",
+   "huella": {
+    "texto": "El 18 de marzo de 1994, después de celebrar Misa en el Santo Sepulcro, visitó Dominus Flevit.",
+    "url": "https://opusdei.org/es/article/viaje-del-venerable-alvaro-del-portillo-a-tierra-santa-marzo-1994-los-ultimos-dias-de-su-vida/"
+   },
+   "fuentes": [
+    {
+     "t": "Seetheholyland: Church of Dominus Flevit",
+     "url": "https://seetheholyland.net/church-of-dominus-flevit/"
+    },
+    {
+     "t": "Wikipedia: Dominus Flevit Church",
+     "url": "https://en.wikipedia.org/wiki/Dominus_Flevit_Church"
+    },
+    {
+     "t": "Jewish Virtual Library: Dominus Flevit",
+     "url": "https://www.jewishvirtuallibrary.org/the-chapel-of-dominus-flevit"
+    },
+    {
+     "t": "opusdei.org: Viaje del beato Álvaro del Portillo a Tierra Santa (marzo de 1994)",
+     "url": "https://opusdei.org/es/article/viaje-del-venerable-alvaro-del-portillo-a-tierra-santa-marzo-1994-los-ultimos-dias-de-su-vida/"
+    }
+   ]
   },
   {
    "id": "pater-noster",
    "region": "jerusalen",
    "nombre": "Pater Noster y Edículo de la Ascensión",
-   "ubicacion": "Cima del Monte de los Olivos"
+   "ubicacion": "Cima del Monte de los Olivos",
+   "que_paso": "En la cima del Monte de los Olivos se recuerdan dos escenas. En una cueva, la tradición sitúa la enseñanza del Padrenuestro. A pocos metros, el lugar desde donde Jesús subió al cielo, cuarenta días después de la Resurrección.",
+   "referencias": "Lc 11,1-4 · Mt 6,9-13 · Lc 24,50-53 · Hch 1,6-12",
+   "versiculo": [
+    {
+     "texto": "—Señor, enséñanos a orar, como Juan enseñó a sus discípulos. Él les respondió: —Cuando oréis, decid: Padre, santificado sea tu Nombre, venga tu Reino.",
+     "ref": "Lc 11,1-2"
+    },
+    {
+     "texto": "Hombres de Galilea, ¿qué hacéis mirando al cielo? Este mismo Jesús, que de entre vosotros ha sido elevado al cielo, vendrá de igual manera a como le habéis visto subir al cielo.",
+     "ref": "Hch 1,11"
+    }
+   ],
+   "historia": [
+    {
+     "a": "Hacia 330",
+     "t": "Constantino, por iniciativa de su madre Santa Elena, construye sobre la cueva la basílica Eleona, que recordaba la Ascensión."
+    },
+    {
+     "a": "Siglo XII",
+     "t": "Los cruzados levantan una iglesia y la llaman Pater Noster. El recuerdo de la Ascensión pasa a una capilla octogonal cercana."
+    },
+    {
+     "a": "Después de 1187",
+     "t": "Tras la conquista musulmana, la capilla de la Ascensión se convierte en mezquita y sigue hasta hoy bajo administración musulmana."
+    },
+    {
+     "a": "1872",
+     "t": "La princesa Aurélie de Bossi funda el convento de carmelitas, que sigue a cargo del santuario."
+    }
+   ],
+   "ver": [
+    {
+     "t": "El Padrenuestro en 140 idiomas",
+     "d": "Placas de cerámica en los muros y el claustro. Buscá la del castellano y rezalo ahí."
+    },
+    {
+     "t": "La gruta",
+     "d": "Bajo la iglesia, la cueva donde la tradición sitúa la enseñanza de Jesús."
+    },
+    {
+     "t": "Ruinas de la Eleona",
+     "d": "Los muros de la basílica de Constantino, reconstruidos en parte."
+    },
+    {
+     "t": "Edículo de la Ascensión",
+     "d": "A pocos metros: un pequeño octógono con una piedra que la tradición señala como la última huella de Jesús en la tierra."
+    }
+   ],
+   "rezar": [
+    {
+     "texto": "En Jesucristo, e instruidos por El, nos atrevemos a decir —audemus dicere— Pater noster, Padre nuestro. Nos atrevemos a llamar Padre al Señor de los cielos y de la tierra.",
+     "fuente": "San Josemaría, Es Cristo que pasa, 102",
+     "url": "https://escriva.org/es/es-cristo-que-pasa/102/"
+    },
+    {
+     "texto": "Pero, tú y yo sentimos la orfandad: estamos tristes, y vamos a consolarnos con María.",
+     "fuente": "San Josemaría, Santo Rosario, 2º misterio glorioso · en el Edículo de la Ascensión",
+     "url": "https://escriva.org/es/santo-rosario/12/"
+    }
+   ],
+   "practico": "Empezá el recorrido del Monte de los Olivos aquí arriba y bajá a pie: Dominus Flevit, Getsemaní y la Tumba de la Virgen quedan en el camino.",
+   "huella": {
+    "texto": "El 18 de marzo de 1994 recorrió el Monte de los Olivos rezando el Rosario, camino de Getsemaní.",
+    "url": "https://opusdei.org/es/article/viaje-del-venerable-alvaro-del-portillo-a-tierra-santa-marzo-1994-los-ultimos-dias-de-su-vida/"
+   },
+   "fuentes": [
+    {
+     "t": "Seetheholyland: Church of Pater Noster",
+     "url": "https://www.seetheholyland.net/tag/plaques/"
+    },
+    {
+     "t": "Wikipedia: Church of the Pater Noster",
+     "url": "https://en.wikipedia.org/wiki/Church_of_the_Pater_Noster"
+    },
+    {
+     "t": "Catholic Weekly: la tercera iglesia de Santa Elena",
+     "url": "https://www.catholicweekly.com.au/?p=269580"
+    },
+    {
+     "t": "Notre Dame: Chapel of the Ascension",
+     "url": "https://faith.nd.edu/chapel-of-the-ascension/"
+    },
+    {
+     "t": "opusdei.org: Viaje del beato Álvaro del Portillo a Tierra Santa (marzo de 1994)",
+     "url": "https://opusdei.org/es/article/viaje-del-venerable-alvaro-del-portillo-a-tierra-santa-marzo-1994-los-ultimos-dias-de-su-vida/"
+    }
+   ]
   },
   {
    "id": "betesda",
    "region": "jerusalen",
    "nombre": "Piscina de Betesda y Santa Ana",
-   "ubicacion": "Ciudad Vieja, junto a la Puerta de los Leones"
+   "ubicacion": "Ciudad Vieja, junto a la Puerta de los Leones",
+   "que_paso": "Junto a la Puerta de las Ovejas estaba la piscina de Betesda, con cinco pórticos. Ahí Jesús curó a un paralítico que llevaba treinta y ocho años enfermo y no tenía a nadie que lo ayudara a llegar al agua. Al lado, la tradición ubica la casa de San Joaquín y Santa Ana, y el nacimiento de la Virgen.",
+   "referencias": "Jn 5,1-15",
+   "versiculo": {
+    "texto": "Levántate, toma tu camilla y ponte a andar.",
+    "ref": "Jn 5,8"
+   },
+   "historia": [
+    {
+     "a": "614",
+     "t": "Los persas dañan la iglesia bizantina construida junto a las piscinas; luego se restaura."
+    },
+    {
+     "a": "1131–1138",
+     "t": "En tiempos de la reina Melisenda se construye la iglesia de Santa Ana, la iglesia cruzada mejor conservada de Jerusalén."
+    },
+    {
+     "a": "1192",
+     "t": "Saladino no la destruye: la convierte en escuela islámica, como recuerda la inscripción árabe sobre la puerta."
+    },
+    {
+     "a": "1856",
+     "t": "El Imperio otomano la cede a Francia en agradecimiento por su apoyo en la guerra de Crimea. Hoy la atienden los Padres Blancos."
+    }
+   ],
+   "ver": [
+    {
+     "t": "La acústica",
+     "d": "Famosa en todo Jerusalén: un grupo pequeño cantando suena como un coro entero."
+    },
+    {
+     "t": "La cripta",
+     "d": "Bajo la iglesia, el lugar donde se recuerda el nacimiento de la Virgen."
+    },
+    {
+     "t": "Las piscinas",
+     "d": "Ruinas de las piscinas y de las iglesias bizantina y cruzada que se construyeron encima."
+    },
+    {
+     "t": "Santa Ana y la Niña",
+     "d": "La imagen de Santa Ana enseñando a la Virgen niña, dentro de la iglesia."
+    }
+   ],
+   "rezar": [
+    {
+     "texto": "Te entusiasmas –insistías– al verle curar la lepra, devolver la vista, sanar al paralítico de la piscina: al pobre del que nadie se acuerda. ¡Le contemplas entonces tan profundamente humano, tan a tu alcance! —Pues..., Jesús sigue siendo el de entonces.",
+     "fuente": "San Josemaría, Surco, 233",
+     "url": "https://escriva.org/es/surco/233/"
+    }
+   ],
+   "practico": "Si van en grupo, canten algo en la iglesia: la reverberación es impresionante. La iglesia es gratuita; el sitio arqueológico de las piscinas se paga aparte.",
+   "huella": {
+    "texto": "El 21 de marzo de 1994 rezó en la cripta del Nacimiento de la Virgen y recorrió la piscina leyendo el capítulo 5 de San Juan.",
+    "url": "https://opusdei.org/es/article/viaje-del-venerable-alvaro-del-portillo-a-tierra-santa-marzo-1994-los-ultimos-dias-de-su-vida/"
+   },
+   "fuentes": [
+    {
+     "t": "Seetheholyland: Church of St Anne",
+     "url": "https://www.seetheholyland.net/tag/acoustics/"
+    },
+    {
+     "t": "Wikipedia: Church of Saint Anne, Jerusalem",
+     "url": "https://en.wikipedia.org/wiki/Church_of_Saint_Anne,_Jerusalem"
+    },
+    {
+     "t": "Sacred Destinations: Church of St. Anne",
+     "url": "https://www.sacred-destinations.com/israel/jerusalem-st-anne-church"
+    },
+    {
+     "t": "Lonely Planet: St Anne's Church",
+     "url": "https://www.lonelyplanet.com/points-of-interest/st-anne-s-church/1030582"
+    },
+    {
+     "t": "opusdei.org: Viaje del beato Álvaro del Portillo a Tierra Santa (marzo de 1994)",
+     "url": "https://opusdei.org/es/article/viaje-del-venerable-alvaro-del-portillo-a-tierra-santa-marzo-1994-los-ultimos-dias-de-su-vida/"
+    }
+   ]
   },
   {
    "id": "muro-occidental",
    "region": "jerusalen",
    "nombre": "Muro Occidental y Explanada del Templo",
-   "ubicacion": "Ciudad Vieja de Jerusalén"
+   "ubicacion": "Ciudad Vieja de Jerusalén",
+   "que_paso": "Es un tramo del muro de contención que Herodes el Grande levantó al ampliar la explanada del Templo. Ese Templo lo conoció Jesús: lo presentaron de niño, se quedó a los doce años entre los doctores, expulsó a los mercaderes y enseñó en sus pórticos.",
+   "referencias": "Lc 2,22-38 · Lc 2,41-50 · Jn 2,13-22",
+   "versiculo": {
+    "texto": "¿Por qué me buscabais? ¿No sabíais que es necesario que yo esté en las cosas de mi Padre?",
+    "ref": "Lc 2,49"
+   },
+   "historia": [
+    {
+     "a": "Hacia 19 a. C.",
+     "t": "Herodes amplía la explanada del Templo y la rodea de enormes muros de contención."
+    },
+    {
+     "a": "70",
+     "t": "Las legiones romanas destruyen el Templo; este muro queda en pie."
+    },
+    {
+     "a": "Siglo VII",
+     "t": "Se agregan las hileras superiores, de piedras más pequeñas."
+    },
+    {
+     "a": "1967",
+     "t": "En la Guerra de los Seis Días, la Ciudad Vieja pasa a control israelí y se abre la gran plaza actual."
+    }
+   ],
+   "ver": [
+    {
+     "t": "Las piedras de Herodes",
+     "d": "Los bloques de abajo son los más grandes, con el borde tallado típico de su época; hacia arriba las piedras se achican."
+    },
+    {
+     "t": "El sector de oración",
+     "d": "El tramo visible para rezar mide unos 57 metros, de los 488 que tiene el muro completo."
+    },
+    {
+     "t": "Los túneles",
+     "d": "Bajo las casas sigue el muro; se recorre solo con guía y reserva previa."
+    },
+    {
+     "t": "La explanada",
+     "d": "Arriba, la Cúpula de la Roca y la mezquita de Al-Aqsa, lugares santos del islam."
+    }
+   ],
+   "rezar": [
+    {
+     "texto": "¿Dónde está Jesús? —Señora: ¡el Niño!... ¿dónde está?",
+     "fuente": "San Josemaría, Santo Rosario, 5º misterio gozoso",
+     "url": "https://escriva.org/es/santo-rosario/5/"
+    }
+   ],
+   "practico": "Es lugar de oración judío: ropa sobria, y los hombres se cubren la cabeza (en la entrada prestan kipá). Durante el sábado no se sacan fotos.",
+   "fuentes": [
+    {
+     "t": "Wikipedia: Western Wall",
+     "url": "https://en.wikipedia.org/wiki/Western_Wall"
+    },
+    {
+     "t": "Chabad: Western Wall",
+     "url": "https://www.chabad.org/library/article_cdo/aid/588219/jewish/Western-Wall.htm"
+    },
+    {
+     "t": "History Hit: The Western Wall",
+     "url": "https://www.historyhit.com/locations/the-western-wall/"
+    },
+    {
+     "t": "Biblioteca Nacional de Israel: cómo el Muro se volvió lugar santo",
+     "url": "https://blog.nli.org.il/en/hoi_western_wall/"
+    }
+   ]
   },
   {
    "id": "natividad",
