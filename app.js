@@ -1,0 +1,321 @@
+/* El Quinto Evangelio — guía de los lugares santos */
+(() => {
+"use strict";
+
+const HERO = "fotos/dominus-flevit/05.jpg";  // Jerusalén desde la ventana de Dominus Flevit
+const $ = (s, el = document) => el.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const view = $("#view");
+
+/* ---------- Guardado local ---------- */
+const store = {
+  get(k, d) { try { const v = localStorage.getItem("qe." + k); return v == null ? d : JSON.parse(v); } catch { return d; } },
+  set(k, v) { try { localStorage.setItem("qe." + k, JSON.stringify(v)); } catch {} }
+};
+let visited = store.get("visited", {});   // {id: "2027-03-10"}
+let notes = store.get("notes", {});       // {id: {t: "...", u: "2027-03-10T.."}}
+
+const today = () => { const d = new Date(); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`; };
+const fmtDate = s => { if (!s) return ""; const [y, m, d] = s.slice(0, 10).split("-").map(Number); return new Date(y, m - 1, d).toLocaleDateString("es-CL", { day: "numeric", month: "long", year: "numeric" }); };
+
+function toast(msg) {
+  const t = $("#toast"); t.textContent = msg; t.classList.add("on");
+  clearTimeout(toast.h); toast.h = setTimeout(() => t.classList.remove("on"), 2200);
+}
+
+/* ---------- Iconos ---------- */
+const I = {
+  check: '<svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>',
+  back: '<svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg>',
+  next: '<svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg>',
+  map: '<svg viewBox="0 0 24 24"><path d="M12 21s-6.5-6.1-6.5-11a6.5 6.5 0 0 1 13 0c0 4.9-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4"/></svg>',
+  tip: '<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></svg>',
+  down: '<svg viewBox="0 0 24 24"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>',
+  copy: '<svg viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h3"/></svg>',
+  cross: '<svg class="cross" viewBox="0 0 100 100" aria-hidden="true"><path d="M46 27h8v19h19v8H54v19h-8V54H27v-8h19z"/><path d="M38 23h24v8H38zM38 69h24v8H38zM23 38h8v24h-8zM69 38h8v24h-8z"/><path d="M22 17h4v14h-4zM17 22h14v4H17zM74 17h4v14h-4zM69 22h14v4H69zM22 69h4v14h-4zM17 74h14v4H17zM74 69h4v14h-4zM69 74h14v4H69z"/></svg>'
+};
+
+/* ---------- Datos ---------- */
+let DATA, FOTOS, BY = {}, ORDER = [];
+async function load() {
+  const [l, f] = await Promise.all([fetch("data/lugares.json").then(r => r.json()), fetch("data/fotos_meta.json").then(r => r.json())]);
+  DATA = l; FOTOS = f;
+  DATA.lugares.forEach(p => { BY[p.id] = p; ORDER.push(p.id); });
+}
+const region = id => DATA.regiones.find(r => r.id === id)?.nombre || "";
+const fotos = id => FOTOS[id] || [];
+const cover = id => fotos(id)[0];
+
+/* ---------- Router ---------- */
+const scrollMemo = {};
+let current = "";
+function route() {
+  scrollMemo[current] = window.scrollY;
+  const h = decodeURIComponent(location.hash.slice(1));
+  current = h;
+  let tab = "inicio";
+  if (!h) renderHome();
+  else if (h === "lugares") { renderList(); tab = "lugares"; }
+  else if (h === "notas") { renderNotes(); tab = "notas"; }
+  else if (BY[h]) { renderPlace(h); tab = "lugares"; }
+  else { location.replace("#"); return; }
+  document.querySelectorAll(".tabs a").forEach(a => a.classList.toggle("on", a.dataset.tab === tab));
+  const y = BY[h] ? 0 : (scrollMemo[h] || 0);
+  requestAnimationFrame(() => window.scrollTo(0, y));
+}
+
+/* ---------- Inicio ---------- */
+function card(id) {
+  const p = BY[id], c = cover(id);
+  return `<a class="card" href="#${id}">
+    ${c ? `<img src="${esc(c.m)}" alt="" loading="lazy" decoding="async">` : ""}
+    ${visited[id] ? `<span class="badge">${I.check}Visitado</span>` : ""}
+    <div class="t"><h3>${esc(p.nombre)}</h3><small>${esc(p.ubicacion)}</small></div></a>`;
+}
+
+function renderHome() {
+  const n = Object.keys(visited).filter(k => BY[k]).length, total = ORDER.length;
+  const last = store.get("last", null);
+  view.innerHTML = `
+  <section class="hero">
+    <img src="${HERO}" alt="Jerusalén vista desde la ventana de Dominus Flevit" fetchpriority="high">
+    <div class="in">
+      <h1>El Quinto Evangelio</h1>
+      <p>Treinta lugares donde el Evangelio se puede tocar: su historia, su Palabra y una oración para cada uno.</p>
+      <div class="ded">Para Joaquín, peregrino en Tierra Santa</div>
+    </div>
+  </section>
+  <div class="wrap">
+    <div class="progress"><div class="pcard">
+      <div><b>${n}</b> <span class="mute">de ${total} lugares visitados</span></div>
+      ${last && BY[last] ? `<a href="#${last}">Seguir en ${esc(BY[last].nombre.split(":")[0])} ›</a>` : `<a href="#lugares">Ver todos ›</a>`}
+      <div class="bar"><i style="width:${(n / total * 100).toFixed(1)}%"></i></div>
+    </div></div>
+    ${DATA.regiones.map(r => {
+      const ids = ORDER.filter(id => BY[id].region === r.id);
+      return `<section class="sec"><div class="sec-h"><h2>${esc(r.nombre)}</h2><span>${ids.length} lugares</span></div>
+        <div class="rail">${ids.map(card).join("")}</div></section>`;
+    }).join("")}
+    <section class="travel">
+      <h2>Para el viaje</h2>
+      <p>En los santuarios la señal suele fallar. Descargá todas las fotos en alta calidad para tener la guía completa sin internet.</p>
+      <button class="btn pri" id="dl">${I.down}<span>Descargar fotos (≈70 MB)</span></button>
+      <div class="dl-bar" id="dlBar" hidden><i></i></div>
+      <p class="mute" id="dlMsg" style="margin:10px 0 0;font-size:14px"></p>
+    </section>
+    <p class="foot">Fotos de Wikimedia Commons, con sus autores y licencias en cada lugar.</p>
+  </div>`;
+  $("#dl").onclick = downloadAll;
+  checkOffline();
+}
+
+/* ---------- Lista ---------- */
+function rowHTML(id) {
+  const p = BY[id], c = cover(id);
+  return `<a class="row" href="#${id}" data-q="${esc((p.nombre + " " + p.ubicacion + " " + region(p.region)).toLowerCase())}">
+    ${c ? `<img src="${esc(c.m)}" alt="" loading="lazy" decoding="async">` : "<span></span>"}
+    <div><h3>${esc(p.nombre)}</h3><small>${esc(p.ubicacion)}</small></div>
+    <span class="ok ${visited[id] ? "on" : ""}" aria-label="${visited[id] ? "Visitado" : "No visitado"}">${visited[id] ? I.check : ""}</span></a>`;
+}
+function renderList() {
+  view.innerHTML = `<div class="wrap">
+    <header class="top"><p class="eyebrow">${ORDER.length} lugares santos</p><h1>Lugares</h1></header>
+    <div class="search"><input id="q" type="search" placeholder="Buscar un lugar…" aria-label="Buscar un lugar" autocomplete="off"></div>
+    <div id="groups">${DATA.regiones.map(r => `<section class="group" data-r="${r.id}"><h2>${esc(r.nombre)}</h2>
+      ${ORDER.filter(id => BY[id].region === r.id).map(rowHTML).join("")}</section>`).join("")}</div>
+    <p class="empty" id="none" hidden>No hay lugares con ese nombre.</p></div>`;
+  const norm = s => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+  $("#q").oninput = e => {
+    const q = norm(e.target.value.trim().toLowerCase());
+    let any = false;
+    document.querySelectorAll(".group").forEach(g => {
+      let vis = 0;
+      g.querySelectorAll(".row").forEach(r => { const ok = !q || norm(r.dataset.q).includes(q); r.hidden = !ok; vis += ok; });
+      g.hidden = !vis; any ||= vis > 0;
+    });
+    $("#none").hidden = any;
+  };
+}
+
+/* ---------- Ficha ---------- */
+function renderPlace(id) {
+  const p = BY[id], fs = fotos(id), i = ORDER.indexOf(id);
+  const prev = BY[ORDER[(i - 1 + ORDER.length) % ORDER.length]], next = BY[ORDER[(i + 1) % ORDER.length]];
+  store.set("last", id);
+  const full = !!p.que_paso;
+  const note = notes[id]?.t || "";
+  view.innerHTML = `
+  <button class="back" id="back" aria-label="Volver">${I.back}</button>
+  <section class="gal" aria-label="Fotos">
+    <div class="gal-track" id="gt">${fs.map((f, k) => `<button data-k="${k}" aria-label="Ver foto ${k + 1} en grande"><img src="${esc(f.f)}" alt="${esc(p.nombre)}, foto ${k + 1}" ${k ? 'loading="lazy"' : 'fetchpriority="high"'} decoding="async"></button>`).join("")}</div>
+    ${fs.length > 1 ? `<button class="arrow prev" id="gp" aria-label="Foto anterior">${I.back}</button><button class="arrow next" id="gn" aria-label="Foto siguiente">${I.next}</button>` : ""}
+    <span class="cnt" id="gc">1 / ${fs.length}</span>
+  </section>
+  ${fs.length > 1 ? `<div class="thumbs" id="th">${fs.map((f, k) => `<button data-k="${k}" class="${k ? "" : "on"}" aria-label="Foto ${k + 1}"><img src="${esc(f.m)}" alt="" loading="lazy"></button>`).join("")}</div>` : ""}
+  <div class="wrap">
+    <header class="head">
+      <p class="eyebrow">${esc(region(p.region))}</p>
+      <h1>${esc(p.nombre)}</h1>
+      <p class="loc">${esc(p.ubicacion)}</p>
+      <div class="actions">
+        <button class="btn visit ${visited[id] ? "on" : ""}" id="visit">${I.check}<span>${visited[id] ? "Visitado el " + esc(fmtDate(visited[id])) : "Marcar como visitado"}</span></button>
+        <a class="btn" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(p.nombre + ", " + p.ubicacion)}" target="_blank" rel="noopener">${I.map}<span>Cómo llegar</span></a>
+      </div>
+    </header>
+    <div class="layout"><div>
+    ${full ? `
+      <section class="block"><h2>Qué pasó acá</h2>
+        <p>${esc(p.que_paso)}</p>
+        <p class="refs">${esc(p.referencias)}</p>
+        ${p.versiculo ? `<div class="verse"><q>${esc(p.versiculo.texto)}</q><cite>${esc(p.versiculo.ref)}</cite>${p.versiculo.nota ? `<small>${esc(p.versiculo.nota)}</small>` : ""}</div>` : ""}
+      </section>
+      ${p.historia ? `<section class="block"><h2>Historia</h2><ol class="tl">${p.historia.map(h => `<li><b>${esc(h.a)}</b><span>${esc(h.t)}</span></li>`).join("")}</ol></section>` : ""}
+      ${p.ver ? `<section class="block"><h2>Qué no perderse</h2><div class="see">${p.ver.map(v => `<div><h3>${esc(v.t)}</h3><p>${esc(v.d)}</p></div>`).join("")}</div></section>` : ""}
+      ${p.rezar ? `<section class="block"><h2>Para rezar acá</h2><div class="pray">${p.rezar.map(r => `<figure><blockquote>${esc(r.texto)}</blockquote><figcaption>${r.url ? `<a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.fuente)}</a>` : esc(r.fuente)}</figcaption></figure>`).join("")}</div></section>` : ""}
+      ${p.practico ? `<section class="block"><h2>Consejo práctico</h2><div class="tip">${I.tip}<p>${esc(p.practico)}</p></div></section>` : ""}
+    ` : `<div class="soon"><h2>Texto en preparación</h2><p style="margin:0">Pronto: qué pasó acá, historia, qué no perderse y una oración para este lugar.</p></div>`}
+    </div><aside class="aside">
+      <section class="block notes"><h2>Mis notas</h2>
+        <textarea id="note" placeholder="Lo que viste, lo que rezaste, una idea para la columna…" aria-label="Mis notas sobre ${esc(p.nombre)}">${esc(note)}</textarea>
+        <div class="st" id="nst">${notes[id]?.u ? "Guardado el " + esc(fmtDate(notes[id].u)) : "Se guarda solo, en este teléfono."}</div>
+      </section>
+      <section class="block">
+        ${p.fuentes ? `<details><summary>Fuentes</summary><ul class="srcs">${p.fuentes.map(s => `<li><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.t)}</a></li>`).join("")}</ul></details>` : ""}
+        <details><summary>Créditos de las fotos</summary><ul class="credits">${fs.map((f, k) => `<li>${k + 1}. <a href="${esc(f.fuente)}" target="_blank" rel="noopener">${esc(f.autor)}</a>${f.licencia ? " · " + (f.licencia_url ? `<a href="${esc(f.licencia_url)}" target="_blank" rel="noopener">${esc(f.licencia)}</a>` : esc(f.licencia)) : ""} · Wikimedia Commons</li>`).join("")}</ul></details>
+      </section>
+    </aside></div>
+    <nav class="pn" aria-label="Otros lugares">
+      <a href="#${prev.id}"><small>‹ Anterior</small><b>${esc(prev.nombre)}</b></a>
+      <a href="#${next.id}"><small>Siguiente ›</small><b>${esc(next.nombre)}</b></a>
+    </nav>
+  </div>`;
+
+  $("#back").onclick = () => { if (sessionStorage.getItem("qe.nav")) history.back(); else location.hash = "lugares"; };
+
+  // Galería
+  const gt = $("#gt"), th = $("#th");
+  const goTo = k => { k = (k + fs.length) % fs.length; gt.scrollTo({ left: k * gt.clientWidth, behavior: "smooth" }); };
+  const cur = () => Math.round(gt.scrollLeft / gt.clientWidth);
+  gt.addEventListener("scroll", () => {
+    const k = cur(); $("#gc").textContent = `${k + 1} / ${fs.length}`;
+    if (th) th.querySelectorAll("button").forEach((b, j) => { b.classList.toggle("on", j === k); if (j === k) b.scrollIntoView({ block: "nearest", inline: "nearest" }); });
+  }, { passive: true });
+  gt.onclick = e => { const b = e.target.closest("button"); if (b) openLB(fs, +b.dataset.k, p.nombre); };
+  if (th) th.onclick = e => { const b = e.target.closest("button"); if (b) goTo(+b.dataset.k); };
+  if ($("#gp")) { $("#gp").onclick = () => goTo(cur() - 1); $("#gn").onclick = () => goTo(cur() + 1); }
+
+  // Visitado
+  $("#visit").onclick = e => {
+    if (visited[id]) delete visited[id]; else visited[id] = today();
+    store.set("visited", visited);
+    const b = e.currentTarget; b.classList.toggle("on", !!visited[id]);
+    b.querySelector("span").textContent = visited[id] ? "Visitado el " + fmtDate(visited[id]) : "Marcar como visitado";
+    if (visited[id]) toast("¡Un lugar más en el camino!");
+  };
+
+  // Notas
+  const ta = $("#note");
+  ta.oninput = () => {
+    clearTimeout(ta.h);
+    $("#nst").textContent = "Escribiendo…";
+    ta.h = setTimeout(() => {
+      const t = ta.value;
+      if (t.trim()) notes[id] = { t, u: new Date().toISOString() }; else delete notes[id];
+      store.set("notes", notes);
+      $("#nst").textContent = t.trim() ? "Guardado" : "Se guarda solo, en este teléfono.";
+    }, 500);
+  };
+}
+
+/* ---------- Notas ---------- */
+function allNotesText() {
+  return ORDER.filter(id => notes[id]?.t?.trim()).map(id => `${BY[id].nombre.toUpperCase()}\n${visited[id] ? "Visitado el " + fmtDate(visited[id]) + "\n" : ""}\n${notes[id].t.trim()}\n`).join("\n———\n\n");
+}
+function renderNotes() {
+  const ids = ORDER.filter(id => notes[id]?.t?.trim());
+  view.innerHTML = `<div class="wrap">
+    <header class="top"><p class="eyebrow">Cuaderno del peregrino</p><h1>Mis notas</h1></header>
+    ${ids.length ? `<div class="actions" style="margin:6px 0 16px">
+        <button class="btn" id="cp">${I.copy}<span>Copiar todas</span></button>
+        <button class="btn" id="tx">${I.down}<span>Descargar .txt</span></button></div>
+      <div class="nlist">${ids.map(id => `<article class="note"><a href="#${id}"><h3>${esc(BY[id].nombre)} ›</h3></a>
+        <div class="d">${notes[id].u ? "Última edición: " + esc(fmtDate(notes[id].u)) : ""}${visited[id] ? " · Visitado el " + esc(fmtDate(visited[id])) : ""}</div>
+        <p>${esc(notes[id].t)}</p></article>`).join("")}</div>`
+    : `<p class="empty">Todavía no hay notas.<br>Entrá a cualquier lugar y escribí en "Mis notas": queda guardado acá.</p>`}
+  </div>`;
+  if (!ids.length) return;
+  $("#cp").onclick = async () => { try { await navigator.clipboard.writeText(allNotesText()); toast("Notas copiadas"); } catch { toast("No se pudo copiar"); } };
+  $("#tx").onclick = () => {
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(new Blob([allNotesText()], { type: "text/plain;charset=utf-8" }));
+    a.download = `Notas Tierra Santa ${today()}.txt`; a.click();
+    setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+  };
+}
+
+/* ---------- Visor a pantalla completa ---------- */
+const lb = $("#lb"), lbT = $("#lbTrack");
+let lbFs = [], lbName = "", lastFocus;
+function openLB(fs, k, name) {
+  lbFs = fs; lbName = name; lastFocus = document.activeElement;
+  lbT.innerHTML = fs.map((f, j) => `<figure><img src="${esc(f.f)}" alt="${esc(name)}, foto ${j + 1}" loading="${Math.abs(j - k) < 2 ? "eager" : "lazy"}"></figure>`).join("");
+  lb.hidden = false; document.body.style.overflow = "hidden";
+  requestAnimationFrame(() => { lbT.scrollLeft = k * lbT.clientWidth; capLB(); });
+  $("#lbClose").focus();
+}
+function capLB() {
+  const k = Math.round(lbT.scrollLeft / lbT.clientWidth), f = lbFs[k]; if (!f) return;
+  $("#lbCap").innerHTML = `<b>${k + 1} / ${lbFs.length}</b> · ${esc(lbName)}<br>Foto: <a href="${esc(f.fuente)}" target="_blank" rel="noopener">${esc(f.autor)}</a>${f.licencia ? " · " + esc(f.licencia) : ""}`;
+}
+function closeLB() { lb.hidden = true; document.body.style.overflow = ""; lastFocus?.focus?.(); }
+lbT.addEventListener("scroll", () => { clearTimeout(lbT.h); lbT.h = setTimeout(capLB, 60); }, { passive: true });
+$("#lbClose").onclick = closeLB;
+const lbGo = d => { const k = Math.round(lbT.scrollLeft / lbT.clientWidth) + d; if (k >= 0 && k < lbFs.length) lbT.scrollTo({ left: k * lbT.clientWidth, behavior: "smooth" }); };
+$("#lbPrev").onclick = () => lbGo(-1); $("#lbNext").onclick = () => lbGo(1);
+addEventListener("keydown", e => {
+  if (lb.hidden) return;
+  if (e.key === "Escape") closeLB();
+  if (e.key === "ArrowLeft") lbGo(-1);
+  if (e.key === "ArrowRight") lbGo(1);
+});
+
+/* ---------- Sin conexión ---------- */
+const allFull = () => Object.values(FOTOS).flat().map(f => f.f);
+const allMed = () => Object.values(FOTOS).flat().map(f => f.m);
+async function checkOffline() {
+  if (!("caches" in window)) return;
+  try {
+    const c = await caches.open("qe-fotos");
+    const keys = new Set((await c.keys()).map(r => new URL(r.url).pathname.split("/").slice(-3).join("/")));
+    const have = allFull().filter(u => keys.has(u)).length, tot = allFull().length;
+    const msg = $("#dlMsg"); if (!msg) return;
+    if (have === tot) { msg.textContent = "Listo: todas las fotos están guardadas en este teléfono."; $("#dl").disabled = true; $("#dl span").textContent = "Fotos descargadas"; }
+    else if (have) msg.textContent = `${have} de ${tot} fotos ya guardadas.`;
+  } catch {}
+}
+async function downloadAll() {
+  if (!("caches" in window) || !navigator.serviceWorker?.controller) { toast("Abrí la app una vez más y volvé a intentar"); return; }
+  const b = $("#dl"), bar = $("#dlBar"), msg = $("#dlMsg"), list = allFull();
+  b.disabled = true; bar.hidden = false;
+  let done = 0, fail = 0;
+  const step = async u => { try { const r = await fetch(u); if (!r.ok) fail++; } catch { fail++; } done++; bar.firstElementChild.style.width = (done / list.length * 100) + "%"; msg.textContent = `Descargando… ${done} de ${list.length}`; };
+  const queue = list.slice(); const workers = Array.from({ length: 4 }, async () => { while (queue.length) await step(queue.shift()); });
+  await Promise.all(workers);
+  msg.textContent = fail ? `Quedaron ${fail} fotos sin descargar. Probá de nuevo con mejor señal.` : "Listo: todas las fotos están guardadas en este teléfono.";
+  b.querySelector("span").textContent = fail ? "Reintentar" : "Fotos descargadas"; b.disabled = !fail;
+  if (navigator.storage?.persist) navigator.storage.persist();
+}
+
+/* ---------- Arranque ---------- */
+addEventListener("hashchange", () => { sessionStorage.setItem("qe.nav", "1"); route(); });
+load().then(() => {
+  route();
+  if ("serviceWorker" in navigator) {
+    navigator.serviceWorker.register("sw.js").then(() => navigator.serviceWorker.ready).then(() => {
+      // Guarda las miniaturas en segundo plano para que la portada y la lista funcionen sin internet
+      const go = () => allMed().forEach((u, k) => setTimeout(() => fetch(u).catch(() => {}), k * 40));
+      ("requestIdleCallback" in window) ? requestIdleCallback(go) : setTimeout(go, 3000);
+    }).catch(() => {});
+  }
+}).catch(() => { view.innerHTML = `<div class="wrap"><p class="empty">No se pudo cargar la guía. Revisá la conexión y recargá.</p></div>`; });
+})();
