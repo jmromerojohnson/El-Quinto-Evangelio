@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Selector de fotos · El Quinto Evangelio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#141517;--panel:#1d1f22;--line:#2c2f33;--ink:#f2efe9;--mute:#a7a29a;--acc:#c9a45c;--ok:#7fb069}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 Inter,system-ui,sans-serif}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+header{padding:20px 16px 8px;max-width:1240px;margin:auto}
+h1{font:600 clamp(26px,5vw,38px)/1.1 "Cormorant Garamond",serif;margin:0 0 6px}
+header p{margin:0;color:var(--mute);max-width:70ch}
+
+.bar{position:sticky;top:0;z-index:5;background:rgba(20,21,23,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.bar-in{max-width:1240px;margin:auto;padding:10px 16px;display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.bar select{flex:1 1 220px;height:44px;border-radius:10px;background:var(--panel);border:1px solid var(--line);padding:0 10px;font-size:16px}
+.btn{height:44px;padding:0 14px;border-radius:10px;border:1px solid var(--line);background:var(--panel)}
+.btn.pri{background:var(--acc);color:#1a1408;border-color:var(--acc);font-weight:600}
+.prog{color:var(--mute);font-size:13px;width:100%}
+.prog b{color:var(--acc)}
+
+main{max-width:1240px;margin:auto;padding:16px}
+.place h2{font:600 clamp(24px,4.5vw,34px)/1.1 "Cormorant Garamond",serif;margin:4px 0 2px}
+.place .reg{color:var(--acc);font-size:13px}
+.qs{display:flex;gap:6px;flex-wrap:wrap;margin:12px 0}
+.chip{height:36px;padding:0 12px;border-radius:18px;border:1px solid var(--line);background:var(--panel);font-size:13px}
+.chip.on{border-color:var(--acc);color:var(--acc)}
+.search{display:flex;gap:8px;margin-bottom:12px}
+.search input{flex:1;height:44px;border-radius:10px;border:1px solid var(--line);background:var(--panel);padding:0 12px;font-size:16px}
+
+.chosen{display:flex;gap:8px;overflow-x:auto;padding:10px;background:var(--panel);border:1px solid var(--line);border-radius:12px;min-height:84px;align-items:center;margin-bottom:16px}
+.chosen .empty{color:var(--mute);font-size:13px}
+.chosen figure{margin:0;position:relative;flex:none}
+.chosen img{height:64px;width:96px;object-fit:cover;border-radius:6px;display:block}
+.chosen figure span{position:absolute;left:4px;top:4px;background:var(--acc);color:#1a1408;font-size:11px;font-weight:600;border-radius:4px;padding:0 5px}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:8px}
+.card{position:relative;aspect-ratio:4/3;border-radius:8px;overflow:hidden;background:var(--panel)}
+.card img{width:100%;height:100%;object-fit:cover;display:block;cursor:zoom-in}
+.card .pick{position:absolute;right:6px;top:6px;width:36px;height:36px;border-radius:50%;border:2px solid #fff;background:rgba(0,0,0,.45);color:#fff;font-weight:700;display:grid;place-items:center}
+.card.sel{outline:3px solid var(--acc);outline-offset:-3px}
+.card.sel .pick{background:var(--acc);border-color:var(--acc);color:#1a1408}
+.more{display:block;margin:16px auto;}
+.msg{color:var(--mute);padding:20px 0}
+
+.lb{position:fixed;inset:0;background:rgba(0,0,0,.94);z-index:20;display:none;flex-direction:column}
+.lb.open{display:flex}
+.lb .img{flex:1;display:grid;place-items:center;padding:12px;min-height:0}
+.lb img{max-width:100%;max-height:100%;object-fit:contain}
+.lb .ctl{display:flex;gap:8px;flex-wrap:wrap;padding:12px 16px calc(12px + env(safe-area-inset-bottom));justify-content:center;align-items:center}
+.lb .cap{width:100%;text-align:center;color:var(--mute);font-size:12px}
+
+.out{max-width:1240px;margin:24px auto 60px;padding:16px;border-top:1px solid var(--line)}
+.out h3{font:600 24px "Cormorant Garamond",serif;margin:0 0 8px}
+.out textarea{width:100%;height:140px;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:10px;font:12px/1.4 ui-monospace,monospace}
+.out .row{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px;align-items:center}
+.ok{color:var(--ok)}
+</style>
+</head>
+<body>
+<header>
+  <h1>Selector de fotos</h1>
+  <p>Para cada lugar, marcá con ✓ entre 4 y 6 fotos. La primera que marques será la portada. Tocá una foto para verla grande. Lo que elijas queda guardado en este navegador; al terminar, copiá la selección y pegásela a Claude.</p>
+</header>
+
+<div class="bar"><div class="bar-in">
+  <button class="btn" id="prev" aria-label="Lugar anterior">‹</button>
+  <select id="sel" aria-label="Lugar"></select>
+  <button class="btn" id="next" aria-label="Lugar siguiente">›</button>
+  <div class="prog" id="prog"></div>
+</div></div>
+
+<main>
+  <section class="place">
+    <div class="reg" id="reg"></div>
+    <h2 id="name"></h2>
+    <div class="qs" id="qs"></div>
+    <form class="search" id="form">
+      <input id="q" type="search" aria-label="Buscar en Wikimedia Commons" placeholder="Buscar otra cosa en Wikimedia (en inglés funciona mejor)">
+      <button class="btn">Buscar</button>
+    </form>
+    <div class="chosen" id="chosen"></div>
+    <div class="grid" id="grid"></div>
+    <div class="msg" id="msg"></div>
+    <button class="btn more" id="more" hidden>Cargar más fotos</button>
+  </section>
+</main>
+
+<section class="out">
+  <h3>Tu selección</h3>
+  <p style="color:var(--mute);margin:0 0 8px">Cuando termines (o cuando quieras avanzar por partes), copiá esto y pegáselo a Claude.</p>
+  <textarea id="json" readonly aria-label="Selección en formato de texto"></textarea>
+  <div class="row"><button class="btn pri" id="copy">Copiar selección</button><span id="copied" class="ok"></span></div>
+</section>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Foto ampliada">
+  <div class="img"><img id="lbimg" alt=""></div>
+  <div class="ctl">
+    <button class="btn" id="lbprev">‹</button>
+    <button class="btn pri" id="lbpick">Elegir</button>
+    <button class="btn" id="lbcover">Usar como portada</button>
+    <button class="btn" id="lbnext">›</button>
+    <button class="btn" id="lbclose">Cerrar</button>
+    <div class="cap" id="lbcap"></div>
+  </div>
+</div>
+
+<script>
+{
+const PLACES=[
+ ["jerusalen","Jerusalén",[
+  ["santo-sepulcro","Basílica del Santo Sepulcro",["Church of the Holy Sepulchre","Aedicule Holy Sepulchre","Calvary Golgotha chapel Holy Sepulchre"]],
+  ["via-dolorosa","Vía Dolorosa y Ecce Homo",["Via Dolorosa Jerusalem","Ecce Homo arch Jerusalem","Lithostrotos Sisters of Zion"]],
+  ["cenaculo","Cenáculo",["Cenacle Jerusalem","Room of the Last Supper Mount Zion"]],
+  ["dormicion","Basílica de la Dormición",["Dormition Abbey Jerusalem","Dormition Abbey crypt"]],
+  ["gallicantu","San Pedro in Gallicantu",["Saint Peter in Gallicantu","Gallicantu church Jerusalem"]],
+  ["getsemani","Getsemaní y Basílica de la Agonía",["Church of All Nations Jerusalem","Garden of Gethsemane olive trees","Rock of the Agony Gethsemane"]],
+  ["tumba-virgen","Tumba de la Virgen",["Tomb of the Virgin Mary Jerusalem","Church of the Sepulchre of Saint Mary"]],
+  ["dominus-flevit","Dominus Flevit",["Dominus Flevit","Dominus Flevit window view"]],
+  ["pater-noster","Pater Noster y Edículo de la Ascensión",["Church of the Pater Noster","Chapel of the Ascension Mount of Olives","Mount of Olives view Jerusalem"]],
+  ["betesda","Piscina de Betesda y Santa Ana",["Pool of Bethesda","Church of Saint Anne Jerusalem"]],
+  ["muro-occidental","Muro Occidental y Explanada del Templo",["Western Wall Jerusalem","Temple Mount Jerusalem","Dome of the Rock"]]
+ ]],
+ ["alrededores","Belén y alrededores",[
+  ["natividad","Basílica de la Natividad",["Church of the Nativity Bethlehem","Grotto of the Nativity","Church of Saint Catherine Bethlehem"]],
+  ["pastores","Campo de los Pastores",["Shepherds' Field Beit Sahour","Shepherds Field chapel Barluzzi"]],
+  ["ein-karem","Ein Karem",["Church of the Visitation Ein Karem","Church of Saint John the Baptist Ein Karem"]],
+  ["betania","Betania",["Tomb of Lazarus Bethany","Church of Saint Lazarus Bethany"]],
+  ["emaus","Emaús",["Emmaus Nicopolis","Abu Ghosh Crusader church","Emmaus Qubeibeh"]],
+  ["saxum","Saxum",["Saxum Visitor Centre","Abu Ghosh"]]
+ ]],
+ ["judea","Judea y Jordán",[
+  ["jerico","Jericó y Monte de las Tentaciones",["Mount of Temptation Jericho","Monastery of the Temptation","Jericho"]],
+  ["bautismo","Qasr al-Yahud, lugar del bautismo",["Qasr al-Yahud","Baptism site Jordan River"]],
+  ["qumran","Qumrán",["Qumran caves","Qumran"]]
+ ]],
+ ["galilea","Galilea",[
+  ["anunciacion","Basílica de la Anunciación",["Basilica of the Annunciation Nazareth","Grotto of the Annunciation"]],
+  ["san-jose","Iglesia de San José, Nazaret",["Church of Saint Joseph Nazareth"]],
+  ["cana","Caná",["Wedding Church Cana","Kafr Kanna church"]],
+  ["tabor","Monte Tabor",["Church of the Transfiguration Mount Tabor","Mount Tabor"]],
+  ["cafarnaum","Cafarnaúm",["Capernaum synagogue","Capernaum House of Saint Peter","Capernaum"]],
+  ["tabgha","Tabgha: Multiplicación de los panes",["Church of the Multiplication Tabgha","Tabgha mosaic loaves and fishes"]],
+  ["primado","Primado de Pedro",["Church of the Primacy of Saint Peter","Mensa Christi Tabgha"]],
+  ["bienaventuranzas","Monte de las Bienaventuranzas",["Church of the Beatitudes","Mount of Beatitudes Sea of Galilee"]],
+  ["magdala","Magdala",["Magdala Duc in Altum","Magdala synagogue","Magdala Israel"]],
+  ["cesarea","Cesarea de Filipo",["Banias Caesarea Philippi","Banias spring"]]
+ ]]
+];
+const LIST=[];PLACES.forEach(([rid,rname,ps])=>ps.forEach(([id,name,qs])=>LIST.push({id,name,qs,rid,rname})));
+const KEY="qe-selector-v1";
+let picks={};try{picks=JSON.parse(localStorage.getItem(KEY))||{}}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(picks))}catch(e){};renderOut();renderProg()};
+const $=i=>document.getElementById(i);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const strip=h=>{const d=document.createElement("div");d.innerHTML=h||"";return d.textContent.trim()};
+
+let cur=0,query="",cont=null,items=[],meta={},lbIdx=-1,loading=false;
+try{meta=JSON.parse(localStorage.getItem(KEY+"-meta"))||{}}catch(e){}
+const saveMeta=()=>{try{localStorage.setItem(KEY+"-meta",JSON.stringify(meta))}catch(e){}};
+
+$("sel").innerHTML=PLACES.map(([rid,rname,ps])=>`<optgroup label="${esc(rname)}">${ps.map(([id,name])=>`<option value="${id}">${esc(name)}</option>`).join("")}</optgroup>`).join("");
+
+function place(){return LIST[cur]}
+function mine(){return picks[place().id]||(picks[place().id]=[])}
+
+async function search(q,more){
+  if(loading)return;loading=true;
+  if(!more){items=[];cont=null;$("grid").innerHTML="";}
+  $("msg").textContent="Buscando fotos…";$("more").hidden=true;
+  const p=new URLSearchParams({action:"query",format:"json",origin:"*",generator:"search",gsrsearch:q+" filetype:bitmap",gsrnamespace:"6",gsrlimit:"40",prop:"imageinfo",iiprop:"url|size|extmetadata|mime",iiextmetadatafilter:"Artist|LicenseShortName|ImageDescription",iiurlwidth:"500"});
+  if(more&&cont)p.set("gsroffset",cont);
+  try{
+    const r=await fetch("https://commons.wikimedia.org/w/api.php?"+p);
+    const d=await r.json();
+    cont=d.continue?.gsroffset??null;
+    const pages=Object.values(d.query?.pages||{}).sort((a,b)=>a.index-b.index);
+    const got=pages.map(pg=>{const ii=pg.imageinfo?.[0];if(!ii)return null;const m=ii.extmetadata||{};
+      return{t:pg.title,th:ii.thumburl,w:ii.width,h:ii.height,mime:ii.mime,a:strip(m.Artist?.value),l:strip(m.LicenseShortName?.value),page:ii.descriptionurl}})
+      .filter(x=>x&&x.th&&/jpeg|png|webp/.test(x.mime)&&x.w>=1000&&x.w/x.h>.5&&x.w/x.h<2.6);
+    items=items.concat(got);
+    got.forEach(x=>meta[x.t]={th:x.th,a:x.a,l:x.l});saveMeta();
+    renderGrid();
+    $("msg").textContent=items.length?"":"No encontré fotos con esa búsqueda. Probá con otra.";
+    $("more").hidden=!cont;
+  }catch(e){$("msg").textContent="No pude conectar con Wikimedia. Revisá tu conexión y volvé a intentar.";}
+  loading=false;
+}
+
+function renderGrid(){
+  const m=mine();
+  $("grid").innerHTML=items.map((x,i)=>{const k=m.indexOf(x.t);return`<div class="card${k>-1?" sel":""}" data-i="${i}"><img loading="lazy" src="${esc(x.th)}" alt="${esc(x.t.replace(/^File:/,""))}"><button class="pick" data-i="${i}" aria-label="Elegir foto">${k>-1?k+1:"✓"}</button></div>`}).join("");
+}
+function renderChosen(){
+  const m=mine();
+  $("chosen").innerHTML=m.length?m.map((t,k)=>`<figure><img src="${esc(meta[t]?.th||"")}" alt="">${k===0?"<span>Portada</span>":`<span>${k+1}</span>`}</figure>`).join(""):`<span class="empty">Todavía no elegiste fotos para este lugar.</span>`;
+}
+function renderProg(){
+  const done=LIST.filter(p=>(picks[p.id]||[]).length>=1).length;
+  $("prog").innerHTML=`Lugares con fotos: <b>${done}</b> de ${LIST.length} · En este lugar: <b>${mine().length}</b> elegidas`;
+  [...$("sel").options].forEach(o=>{const p=LIST.find(x=>x.id===o.value);const n=(picks[o.value]||[]).length;o.textContent=(n?"✓ ":"")+p.name+(n?` (${n})`:"")});
+}
+function renderOut(){
+  const out={};LIST.forEach(p=>{if(picks[p.id]?.length)out[p.id]=picks[p.id].map(t=>t.replace(/^File:/,""))});
+  $("json").value=JSON.stringify({v:1,lugares:out});
+}
+function toggle(t){const m=mine();const k=m.indexOf(t);if(k>-1)m.splice(k,1);else m.push(t);save();renderGrid();renderChosen();}
+
+function go(i){
+  cur=(i+LIST.length)%LIST.length;const p=place();
+  $("sel").value=p.id;$("reg").textContent=p.rname;$("name").textContent=p.name;
+  query=p.qs[0];$("q").value="";
+  $("qs").innerHTML=p.qs.map((q,k)=>`<button class="chip${k===0?" on":""}" data-q="${esc(q)}">${esc(q)}</button>`).join("");
+  renderChosen();renderProg();search(query);
+  try{localStorage.setItem(KEY+"-cur",p.id)}catch(e){}
+  window.scrollTo({top:0});
+}
+
+$("sel").onchange=e=>go(LIST.findIndex(p=>p.id===e.target.value));
+$("prev").onclick=()=>go(cur-1);$("next").onclick=()=>go(cur+1);
+$("qs").onclick=e=>{const b=e.target.closest(".chip");if(!b)return;document.querySelectorAll(".chip").forEach(c=>c.classList.toggle("on",c===b));query=b.dataset.q;search(query)};
+$("form").onsubmit=e=>{e.preventDefault();const q=$("q").value.trim();if(!q)return;document.querySelectorAll(".chip").forEach(c=>c.classList.remove("on"));query=q;search(q)};
+$("more").onclick=()=>search(query,true);
+$("grid").onclick=e=>{const pk=e.target.closest(".pick");if(pk){toggle(items[+pk.dataset.i].t);return}const c=e.target.closest(".card");if(c)openLb(+c.dataset.i)};
+
+function openLb(i){lbIdx=(i+items.length)%items.length;const x=items[lbIdx];
+  $("lbimg").src=x.th.replace(/\/500px-/,"/1600px-");$("lbimg").onerror=function(){this.onerror=null;this.src=x.th};
+  $("lbimg").alt=x.t.replace(/^File:/,"");
+  $("lbcap").textContent=[x.a&&("Autor: "+x.a),x.l].filter(Boolean).join(" · ");
+  const on=mine().includes(x.t);$("lbpick").textContent=on?"Quitar":"Elegir";$("lbcover").hidden=!on||mine()[0]===x.t;
+  $("lb").classList.add("open");}
+$("lbclose").onclick=()=>$("lb").classList.remove("open");
+$("lbprev").onclick=()=>openLb(lbIdx-1);$("lbnext").onclick=()=>openLb(lbIdx+1);
+$("lbpick").onclick=()=>{toggle(items[lbIdx].t);openLb(lbIdx)};
+$("lbcover").onclick=()=>{const m=mine(),t=items[lbIdx].t;m.splice(m.indexOf(t),1);m.unshift(t);save();renderGrid();renderChosen();openLb(lbIdx)};
+addEventListener("keydown",e=>{if(!$("lb").classList.contains("open"))return;if(e.key==="Escape")$("lbclose").click();if(e.key==="ArrowLeft")$("lbprev").click();if(e.key==="ArrowRight")$("lbnext").click()});
+$("copy").onclick=async()=>{try{await navigator.clipboard.writeText($("json").value);$("copied").textContent="Copiado. Pegáselo a Claude."}catch(e){$("json").select();$("copied").textContent="Seleccioné el texto: copialo a mano."}};
+
+renderOut();
+let start=0;try{const s=localStorage.getItem(KEY+"-cur");const k=LIST.findIndex(p=>p.id===s);if(k>-1)start=k}catch(e){}
+go(start);
+}
+</script>
+</body>
+</html>
