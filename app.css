@@ -333,14 +333,14 @@ details[open] summary::after{content:"–"}
   main{padding:0!important;min-height:0}
   .lg-doc{box-shadow:none;margin:0;max-width:none;border-radius:0;-webkit-print-color-adjust:exact;print-color-adjust:exact}
   .lg-cover{height:297mm;max-height:none;break-after:page}
-  .lg-e{padding:12mm 16mm 6mm 20mm;break-inside:avoid-page}
+  .lg-e{padding:9mm 18mm 3mm;break-inside:avoid-page}
   .lg-e+.lg-e{border-top:0}
-  .lg-ph{break-inside:avoid;margin-bottom:6mm}
+  .lg-ph{break-inside:avoid;margin-bottom:4mm}
   .lg-ph.n1 img{aspect-ratio:16/9}
-  .lg-ph.guide{max-width:62%}
+  .lg-ph.guide{max-width:52%}
   .lg-ph.n2 img,.lg-ph.n3 img{aspect-ratio:4/3}
-  .lg-sep{padding:14mm 16mm 0 20mm;border-top:0;break-before:page}
-  .lg-end{padding:14mm 16mm 14mm 20mm;break-inside:avoid;border-top:0}
+  .lg-sep{padding:12mm 18mm 0;border-top:0;break-before:page}
+  .lg-end{padding:12mm 18mm;break-inside:avoid;border-top:0}
 }
 
 /* Bitácora con aspecto de agenda */
@@ -355,3 +355,8 @@ details[open] summary::after{content:"–"}
   html,body{background:#f7f2e2!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
   .lg-doc{background:transparent!important}
 }
+
+/* Cita y nota en recuadros iguales */
+.lg-v,.lg-n{background:rgba(255,255,255,.45);border:1px solid #e3d9c1;border-radius:12px;padding:12px 16px;margin:0 0 14px;break-inside:avoid}
+.lg-v{border-left:1px solid #e3d9c1}
+.lg-n ul,.lg-n ol{margin:4px 0}

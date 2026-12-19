@@ -1,5 +1,5 @@
 /* Service worker: la app funciona sin internet */
-const SHELL = "qe-shell-v13";
+const SHELL = "qe-shell-v14";
 const FOTOS = "qe-fotos";
 const SHELL_FILES = [
   "./", "index.html", "app.css", "app.js", "manifest.webmanifest",
