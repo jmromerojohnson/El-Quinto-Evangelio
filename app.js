@@ -91,14 +91,14 @@ const canon = o => JSON.stringify(o, (k, v) => v && typeof v === "object" && !Ar
 function localDoc() {
   const vis = {};
   new Set([...Object.keys(visited), ...Object.keys(visitedU)]).forEach(id => { vis[id] = { d: visited[id] || null, u: visitedU[id] || "" }; });
-  return { app: "el-quinto-evangelio", v: 1, notes: { ...notes }, visited: vis };
+  return { app: "el-quinto-evangelio", v: 1, notes: { ...notes }, visited: vis, photos: { ...photos } };
 }
 function mergeDocs(a, b) {
   const pick = (x = {}, y = {}) => { const o = {}; new Set([...Object.keys(x), ...Object.keys(y)]).forEach(k => { o[k] = !y[k] ? x[k] : !x[k] ? y[k] : ((y[k].u || "") > (x[k].u || "") ? y[k] : x[k]); }); return o; };
-  return { app: "el-quinto-evangelio", v: 1, notes: pick(a.notes, b.notes), visited: pick(a.visited, b.visited) };
+  return { app: "el-quinto-evangelio", v: 1, notes: pick(a.notes, b.notes), visited: pick(a.visited, b.visited), photos: pick(a.photos, b.photos) };
 }
 function applyDoc(doc) {
-  notes = { ...doc.notes }; visited = {}; visitedU = {};
+  notes = { ...doc.notes }; photos = { ...(doc.photos || {}) }; visited = {}; visitedU = {}; store.set("photos", photos);
   Object.entries(doc.visited || {}).forEach(([id, x]) => { if (x.d) visited[id] = x.d; if (x.u) visitedU[id] = x.u; });
   store.set("notes", notes); store.set("visited", visited); store.set("visitedU", visitedU);
 }
@@ -108,7 +108,9 @@ function refreshView() {
   if (!h) renderHome(); else if (h === "lugares") renderList(); else if (h === "notas") renderNotes(); else if (BY[h]) renderPlace(h);
   requestAnimationFrame(() => window.scrollTo(0, y));
 }
+let dirtyGen = 0;
 function markDirty() {
+  dirtyGen++;
   if (!syncOn()) return;
   store.set("gdirty", true); syncUI();
   clearTimeout(markDirty.h); markDirty.h = setTimeout(() => runSync(), 2500);
@@ -121,15 +123,19 @@ async function runSync(fromTap) {
     try { await getToken(false); } catch { sync.err = true; return syncUI(); }
   }
   sync.busy = true; sync.err = false; syncUI();
+  const gen = dirtyGen;
   try {
     let id = await findFile(), remote = id ? await readFile(id) : null;
     if (remote === undefined) { id = await findFile(); remote = id ? await readFile(id) : null; }
     const local = localDoc();
     const merged = remote && remote.notes ? mergeDocs(local, remote) : local;
     if (canon(merged) !== canon(local)) { applyDoc(mergeDocs(localDoc(), merged)); refreshView(); }
-    if (!remote || canon(merged) !== canon(remote)) await writeFile(id, merged);
+    const ph = await syncPhotos();
+    const out = localDoc();
+    if (!remote || canon(out) !== canon(remote)) await writeFile(id, out);
+    if (ph.got) refreshView();
     store.set("glast", new Date().toISOString());
-    store.set("gdirty", canon(localDoc()) !== canon(merged));
+    store.set("gdirty", dirtyGen !== gen);
   } catch (e) { sync.err = !e.auth; }
   sync.busy = false; syncUI();
   if (store.get("gdirty", false) && syncTok()) { clearTimeout(markDirty.h); markDirty.h = setTimeout(() => runSync(), 2500); }
@@ -144,7 +150,7 @@ async function connectDrive() {
 }
 function disconnectDrive() {
   const t = syncTok(); if (t && window.google?.accounts?.oauth2) google.accounts.oauth2.revoke(t, () => {});
-  ["gconn", "gtok", "gfile", "gdirty", "glast"].forEach(k => { try { localStorage.removeItem("qe." + k); } catch {} });
+  ["gconn", "gtok", "gfile", "gfolder", "gdirty", "glast"].forEach(k => { try { localStorage.removeItem("qe." + k); } catch {} });
   toast("Desconectado. Las notas siguen en este teléfono."); refreshView();
 }
 function syncStatus() {
@@ -184,6 +190,117 @@ function bindSyncBox() {
   if (GOOGLE_CLIENT_ID) loadGIS().catch(() => {});
 }
 
+/* ---------- Mis fotos (guardadas en el teléfono y, si está conectado, en Drive) ---------- */
+let photos = store.get("photos", {});   // {pid: {p: lugar, d: fecha ISO, u: último cambio, g?: id en Drive, del?: true}}
+const idb = (() => {
+  let op;
+  const open = () => op || (op = new Promise((ok, ko) => { const r = indexedDB.open("qe", 1); r.onupgradeneeded = () => r.result.createObjectStore("fotos"); r.onsuccess = () => ok(r.result); r.onerror = () => { op = null; ko(r.error); }; }));
+  const tx = async (mode, fn) => { const db = await open(); return new Promise((ok, ko) => { const t = db.transaction("fotos", mode); const r = fn(t.objectStore("fotos")); t.oncomplete = () => ok(r && r.result); t.onerror = () => ko(t.error); }); };
+  return { get: k => tx("readonly", st => st.get(k)), put: (k, v) => tx("readwrite", st => st.put(v, k)), del: k => tx("readwrite", st => st.delete(k)) };
+})();
+const pURL = {};
+async function photoURL(pid, kind) {
+  if (pURL[pid]?.[kind]) return pURL[pid][kind];
+  const v = await idb.get(pid).catch(() => null); if (!v) return null;
+  pURL[pid] = { t: URL.createObjectURL(v.thumb), f: URL.createObjectURL(v.full) }; return pURL[pid][kind];
+}
+function dropURL(pid) { if (pURL[pid]) { URL.revokeObjectURL(pURL[pid].t); URL.revokeObjectURL(pURL[pid].f); delete pURL[pid]; } }
+const placePhotos = id => Object.entries(photos).filter(([, x]) => x.p === id && !x.del)
+  .sort((a, b) => (a[1].d || "").localeCompare(b[1].d || "") || a[0].localeCompare(b[0])).map(([k]) => k);
+async function decode(file) {
+  try { return await createImageBitmap(file, { imageOrientation: "from-image" }); }
+  catch { return await new Promise((ok, ko) => { const im = new Image(), u = URL.createObjectURL(file); im.onload = () => { ok(im); setTimeout(() => URL.revokeObjectURL(u), 1000); }; im.onerror = ko; im.src = u; }); }
+}
+function shrink(img, max, q) {
+  const w = img.width, h = img.height, k = Math.min(1, max / Math.max(w, h));
+  const c = document.createElement("canvas"); c.width = Math.round(w * k); c.height = Math.round(h * k);
+  c.getContext("2d").drawImage(img, 0, 0, c.width, c.height);
+  return new Promise(ok => c.toBlob(ok, "image/jpeg", q));
+}
+async function addPhotos(id, files) {
+  let n = 0;
+  for (const f of files) {
+    try {
+      const img = await decode(f);
+      const full = await shrink(img, 1600, 0.82), thumb = await shrink(img, 480, 0.78); img.close?.();
+      const pid = Date.now().toString(36) + Math.random().toString(36).slice(2, 7);
+      await idb.put(pid, { full, thumb });
+      photos[pid] = { p: id, d: new Date(f.lastModified || Date.now()).toISOString(), u: new Date().toISOString() }; n++;
+    } catch {}
+  }
+  store.set("photos", photos);
+  if (navigator.storage?.persist) navigator.storage.persist();
+  if (n) { toast(n === 1 ? "Foto agregada" : `${n} fotos agregadas`); markDirty(); }
+  else toast("No se pudo leer la foto");
+  refreshView();
+}
+async function deletePhoto(pid) {
+  if (!confirm("¿Borrar esta foto de la app? En la galería del teléfono no se borra.")) return;
+  photos[pid] = { ...photos[pid], del: true, u: new Date().toISOString() };
+  store.set("photos", photos); dropURL(pid); idb.del(pid).catch(() => {});
+  markDirty(); refreshView();
+}
+function fillThumbs(root = document) {
+  root.querySelectorAll("img[data-pid]").forEach(im => photoURL(im.dataset.pid, "t").then(u => { if (u) im.src = u; else im.closest(".mp, .nph i")?.classList.add("pend"); }));
+}
+async function openMine(id, k) {
+  const ids = placePhotos(id);
+  const fs = (await Promise.all(ids.map(async pid => ({ f: await photoURL(pid, "f"), propia: true, autor: "Mi foto · " + fmtDate(photos[pid].d) })))).filter(f => f.f);
+  if (fs.length) openLB(fs, Math.min(k, fs.length - 1), BY[id].nombre);
+}
+function myPhotosBlock(id) {
+  const ids = placePhotos(id);
+  return `<section class="block myph"><h2>Mis fotos</h2>
+    <div class="mpgrid">${ids.map((pid, k) => `<div class="mp"><button class="mpo" data-k="${k}" aria-label="Ver foto ${k + 1}"><img data-pid="${pid}" alt=""></button><button class="mpx" data-pid="${pid}" aria-label="Borrar foto">${I.x}</button></div>`).join("")}
+      <label class="mpadd">${I.plus}<span>Agregar fotos</span><input type="file" accept="image/*" multiple id="mpin" class="vh"></label></div>
+    <div class="st">${syncOn() ? "Se guardan en este teléfono y en tu Google Drive." : "Se guardan en este teléfono. Conectá Google Drive (en Notas) para tenerlas también en tu Drive."}</div>
+  </section>`;
+}
+function bindMyPhotos(id) {
+  const box = $(".myph"); if (!box) return;
+  fillThumbs(box);
+  $("#mpin").onchange = e => { const fs = [...e.target.files]; e.target.value = ""; if (fs.length) { toast("Preparando fotos…"); addPhotos(id, fs); } };
+  box.onclick = e => {
+    const x = e.target.closest(".mpx"); if (x) return deletePhoto(x.dataset.pid);
+    const o = e.target.closest(".mpo"); if (o) openMine(id, +o.dataset.k);
+  };
+}
+async function photosFolder() {
+  const c = store.get("gfolder", null); if (c) return c;
+  const name = "El Quinto Evangelio - fotos";
+  const q = encodeURIComponent(`name='${name}' and mimeType='application/vnd.google-apps.folder' and trashed=false`);
+  const r = await (await gfetch(`${API}/drive/v3/files?q=${q}&spaces=drive&fields=files(id)`)).json();
+  let id = r.files?.[0]?.id;
+  if (!id) id = (await (await gfetch(`${API}/drive/v3/files?fields=id`, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ name, mimeType: "application/vnd.google-apps.folder" }) })).json()).id;
+  store.set("gfolder", id); return id;
+}
+async function uploadPhoto(pid, x, blob) {
+  const parent = await photosFolder(), b = "qe" + Math.random().toString(36).slice(2);
+  const nm = `${(BY[x.p]?.nombre || x.p).replace(/[\\/:*?"<>|]/g, "")} - ${(x.d || "").slice(0, 10)} - ${pid}.jpg`;
+  const meta = JSON.stringify({ name: nm, parents: [parent], mimeType: "image/jpeg" });
+  const body = new Blob([`--${b}\r\nContent-Type: application/json; charset=UTF-8\r\n\r\n${meta}\r\n--${b}\r\nContent-Type: image/jpeg\r\n\r\n`, blob, `\r\n--${b}--`]);
+  const r = await (await gfetch(`${API}/upload/drive/v3/files?uploadType=multipart&fields=id`, { method: "POST", headers: { "Content-Type": "multipart/related; boundary=" + b }, body })).json();
+  return r.id;
+}
+async function syncPhotos() {
+  let changed = false, got = false;
+  for (const [pid, x] of Object.entries(photos)) {
+    if (x.del) {
+      if (x.g) { try { await gfetch(`${API}/drive/v3/files/${x.g}`, { method: "DELETE" }); } catch (e) { if (e.status !== 404) throw e; } photos[pid] = { ...x, g: null, u: new Date().toISOString() }; changed = true; }
+      idb.del(pid).catch(() => {}); dropURL(pid); continue;
+    }
+    const local = await idb.get(pid).catch(() => null);
+    if (!x.g && local) { const g = await uploadPhoto(pid, x, local.full); photos[pid] = { ...x, g, u: new Date().toISOString() }; changed = true; }
+    else if (x.g && !local) {
+      let r; try { r = await gfetch(`${API}/drive/v3/files/${x.g}?alt=media`); } catch (e) { if (e.status === 404) continue; throw e; }
+      const full = await r.blob(), img = await decode(full), thumb = await shrink(img, 480, 0.78); img.close?.();
+      await idb.put(pid, { full, thumb }); got = true;
+    }
+    store.set("photos", photos);
+  }
+  return { changed, got };
+}
+
 /* ---------- Iconos ---------- */
 const I = {
   check: '<svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>',
@@ -193,6 +310,8 @@ const I = {
   tip: '<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></svg>',
   down: '<svg viewBox="0 0 24 24"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>',
   cloud: '<svg viewBox="0 0 24 24"><path d="M7 18.5h10.5a4 4 0 0 0 .6-7.95A6 6 0 0 0 6.4 9.6 4.5 4.5 0 0 0 7 18.5z"/></svg>',
+  plus: '<svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>',
+  x: '<svg viewBox="0 0 24 24"><path d="M7 7l10 10M17 7 7 17"/></svg>',
   list: '<svg viewBox="0 0 24 24"><path d="M10 6.5h10M10 12h10M10 17.5h10"/><circle cx="5" cy="6.5" r="1.2"/><circle cx="5" cy="12" r="1.2"/><circle cx="5" cy="17.5" r="1.2"/></svg>',
   cal: '<svg viewBox="0 0 24 24"><rect x="4" y="5.5" width="16" height="14.5" rx="2"/><path d="M4 10h16M8.5 3.5v4M15.5 3.5v4"/></svg>',
   copy: '<svg viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h3"/></svg>',
@@ -343,6 +462,7 @@ function renderPlace(id) {
       ${p.practico ? `<section class="block"><h2>Consejo práctico</h2><div class="tip">${I.tip}<p>${esc(p.practico)}</p></div></section>` : ""}
     ` : `<div class="soon"><h2>Texto en preparación</h2><p style="margin:0">Pronto: qué pasó acá, historia, qué no perderse y una oración para este lugar.</p></div>`}
     </div><aside class="aside">
+      ${myPhotosBlock(id)}
       <section class="block notes"><h2>Mis notas</h2>
         <div class="rte">
           <div class="tb" role="toolbar" aria-label="Formato del texto">
@@ -399,6 +519,8 @@ function renderPlace(id) {
     toast("Fecha de la visita: " + fmtDate(v));
   };
 
+  bindMyPhotos(id);
+
   // Notas
   const ta = $("#note");
   try { document.execCommand("styleWithCSS", false, false); } catch {}
@@ -452,7 +574,7 @@ function allNotesText() {
   return ORDER.filter(id => notes[id]?.t?.trim()).map(id => `${BY[id].nombre.toUpperCase()}\n${visited[id] ? "Visitado el " + fmtDate(visited[id]) + "\n" : ""}\n${notes[id].t.trim()}\n`).join("\n———\n\n");
 }
 function renderNotes() {
-  const ids = ORDER.filter(id => notes[id]?.t?.trim());
+  const ids = ORDER.filter(id => notes[id]?.t?.trim() || placePhotos(id).length);
   view.innerHTML = `<div class="wrap">
     <header class="top"><p class="eyebrow">Cuaderno del peregrino</p><h1>Mis notas</h1></header>
     ${syncBox()}
@@ -460,11 +582,12 @@ function renderNotes() {
         <button class="btn" id="cp">${I.copy}<span>Copiar todas</span></button>
         <button class="btn" id="tx">${I.down}<span>Descargar .txt</span></button></div>
       <div class="nlist">${ids.map(id => `<article class="note"><a href="#${id}"><h3>${esc(BY[id].nombre)} ›</h3></a>
-        <div class="d">${notes[id].u ? "Última edición: " + esc(fmtDate(notes[id].u)) : ""}${visited[id] ? " · Visitado el " + esc(fmtDate(visited[id])) : ""}</div>
-        <div class="rt">${noteHTML(notes[id])}</div></article>`).join("")}</div>`
+        <div class="d">${notes[id]?.t?.trim() && notes[id].u ? "Última edición: " + esc(fmtDate(notes[id].u)) : ""}${visited[id] ? " · Visitado el " + esc(fmtDate(visited[id])) : ""}</div>
+        ${notes[id]?.t?.trim() ? `<div class="rt">${noteHTML(notes[id])}</div>` : ""}
+        ${placePhotos(id).length ? `<a class="nph" href="#${id}">${placePhotos(id).slice(0, 4).map(pid => `<i><img data-pid="${pid}" alt=""></i>`).join("")}${placePhotos(id).length > 4 ? `<b>+${placePhotos(id).length - 4}</b>` : ""}</a>` : ""}</article>`).join("")}</div>`
     : `<p class="empty">Todavía no hay notas.<br>Entrá a cualquier lugar y escribí en "Mis notas": queda guardado acá.</p>`}
   </div>`;
-  bindSyncBox();
+  bindSyncBox(); fillThumbs(view);
   if (!ids.length) return;
   $("#cp").onclick = async () => { try { await navigator.clipboard.writeText(allNotesText()); toast("Notas copiadas"); } catch { toast("No se pudo copiar"); } };
   $("#tx").onclick = () => {
