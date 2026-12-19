@@ -81,7 +81,7 @@ function renderHome() {
     <img src="${HERO}" alt="Jerusalén vista desde la ventana de Dominus Flevit" fetchpriority="high">
     <div class="in">
       <h1>El Quinto Evangelio</h1>
-      <p>Treinta lugares donde el Evangelio se puede tocar: su historia, su Palabra y una oración para cada uno.</p>
+      <p>Treinta y un lugares donde el Evangelio se puede tocar: su historia, su Palabra y una oración para cada uno.</p>
       <div class="ded">Para Joaquín, peregrino en Tierra Santa</div>
     </div>
   </section>
@@ -146,11 +146,11 @@ function renderPlace(id) {
   const note = notes[id]?.t || "";
   view.innerHTML = `
   <button class="back" id="back" aria-label="Volver">${I.back}</button>
-  <section class="gal" aria-label="Fotos">
+  ${fs.length ? `<section class="gal" aria-label="Fotos">
     <div class="gal-track" id="gt">${fs.map((f, k) => `<button data-k="${k}" aria-label="Ver foto ${k + 1} en grande"><img src="${esc(f.f)}" alt="${esc(p.nombre)}, foto ${k + 1}" ${k ? 'loading="lazy"' : 'fetchpriority="high"'} decoding="async"></button>`).join("")}</div>
     ${fs.length > 1 ? `<button class="arrow prev" id="gp" aria-label="Foto anterior">${I.back}</button><button class="arrow next" id="gn" aria-label="Foto siguiente">${I.next}</button>` : ""}
     <span class="cnt" id="gc">1 / ${fs.length}</span>
-  </section>
+  </section>` : `<div style="height:calc(72px + var(--safe-t))"></div>`}
   ${fs.length > 1 ? `<div class="thumbs" id="th">${fs.map((f, k) => `<button data-k="${k}" class="${k ? "" : "on"}" aria-label="Foto ${k + 1}"><img src="${esc(f.m)}" alt="" loading="lazy"></button>`).join("")}</div>` : ""}
   <div class="wrap">
     <header class="head">
@@ -194,6 +194,7 @@ function renderPlace(id) {
 
   // Galería
   const gt = $("#gt"), th = $("#th");
+  if (gt) {
   const goTo = k => { k = (k + fs.length) % fs.length; gt.scrollTo({ left: k * gt.clientWidth, behavior: "smooth" }); };
   const cur = () => Math.round(gt.scrollLeft / gt.clientWidth);
   gt.addEventListener("scroll", () => {
@@ -203,6 +204,7 @@ function renderPlace(id) {
   gt.onclick = e => { const b = e.target.closest("button"); if (b) openLB(fs, +b.dataset.k, p.nombre); };
   if (th) th.onclick = e => { const b = e.target.closest("button"); if (b) goTo(+b.dataset.k); };
   if ($("#gp")) { $("#gp").onclick = () => goTo(cur() - 1); $("#gn").onclick = () => goTo(cur() + 1); }
+  }
 
   // Visitado
   $("#visit").onclick = e => {

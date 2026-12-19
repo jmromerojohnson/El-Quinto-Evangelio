@@ -1,13 +1,26 @@
 {
  "regiones": [
-  {"id": "jerusalen", "nombre": "Jerusalén"},
-  {"id": "alrededores", "nombre": "Belén y alrededores"},
-  {"id": "judea", "nombre": "Judea y Jordán"},
-  {"id": "galilea", "nombre": "Galilea"}
+  {
+   "id": "jerusalen",
+   "nombre": "Jerusalén"
+  },
+  {
+   "id": "alrededores",
+   "nombre": "Belén y alrededores"
+  },
+  {
+   "id": "judea",
+   "nombre": "Judea y Jordán"
+  },
+  {
+   "id": "galilea",
+   "nombre": "Galilea"
+  }
  ],
  "lugares": [
   {
-   "id": "santo-sepulcro", "region": "jerusalen",
+   "id": "santo-sepulcro",
+   "region": "jerusalen",
    "nombre": "Basílica del Santo Sepulcro",
    "ubicacion": "Ciudad Vieja de Jerusalén, barrio cristiano",
    "que_paso": "Bajo un mismo techo están los dos lugares centrales de la fe: el Calvario, donde Jesús murió en la cruz, y el sepulcro nuevo de José de Arimatea, donde fue sepultado y desde donde resucitó al tercer día.",
@@ -18,60 +31,264 @@
     "nota": "Tal como lo cita San Josemaría en Es Cristo que pasa, 102."
    },
    "historia": [
-    {"a": "135", "t": "El emperador Adriano arrasa Jerusalén y construye templos paganos sobre la tumba."},
-    {"a": "326–335", "t": "Constantino manda levantar la primera gran basílica, que se consagra el 13 de septiembre del 335."},
-    {"a": "614 · 1009", "t": "Los persas de Cosroes II la incendian; en 1009 el califa al-Hakim ordena destruirla. La reconstrucción concluye en 1048."},
-    {"a": "1099 · 1187", "t": "Llegan los cruzados. Al recuperar la ciudad, Saladino tapia las puertas laterales y las llaves pasan a dos familias musulmanas, los Nusseibeh y los Joudeh, que las conservan hasta hoy."},
-    {"a": "1852", "t": "Un decreto otomano, el Statu quo, fija cómo se reparten el edificio seis comunidades cristianas."},
-    {"a": "2016", "t": "Un equipo de la Universidad Técnica de Atenas restaura el Edículo, la capilla que cubre la tumba."}
+    {
+     "a": "135",
+     "t": "El emperador Adriano arrasa Jerusalén y construye templos paganos sobre la tumba."
+    },
+    {
+     "a": "326–335",
+     "t": "Constantino manda levantar la primera gran basílica, que se consagra el 13 de septiembre del 335."
+    },
+    {
+     "a": "614 · 1009",
+     "t": "Los persas de Cosroes II la incendian; en 1009 el califa al-Hakim ordena destruirla. La reconstrucción concluye en 1048."
+    },
+    {
+     "a": "1099 · 1187",
+     "t": "Llegan los cruzados. Al recuperar la ciudad, Saladino tapia las puertas laterales y las llaves pasan a dos familias musulmanas, los Nusseibeh y los Joudeh, que las conservan hasta hoy."
+    },
+    {
+     "a": "1852",
+     "t": "Un decreto otomano, el Statu quo, fija cómo se reparten el edificio seis comunidades cristianas."
+    },
+    {
+     "a": "2016",
+     "t": "Un equipo de la Universidad Técnica de Atenas restaura el Edículo, la capilla que cubre la tumba."
+    }
    ],
    "ver": [
-    {"t": "Piedra de la Unción", "d": "Junto a la entrada. Recuerda la preparación del cuerpo de Jesús para la sepultura."},
-    {"t": "El Calvario", "d": "Por la escalera de la derecha. Bajo el altar de la Crucifixión se ve la roca a través de un vidrio."},
-    {"t": "El Edículo", "d": "En el centro de la rotonda: la Capilla del Ángel y, detrás, la pequeña cámara del sepulcro. Se entra de a pocos."},
-    {"t": "Capilla de Santa Elena", "d": "Bajando unas escaleras; la tradición sitúa cerca el hallazgo de la Cruz."},
-    {"t": "La escalera inamovible", "d": "Sobre la fachada, apoyada en una ventana desde hace siglos: nadie la mueve sin el acuerdo de todos. La mejor imagen del Statu quo."}
+    {
+     "t": "Piedra de la Unción",
+     "d": "Junto a la entrada. Recuerda la preparación del cuerpo de Jesús para la sepultura."
+    },
+    {
+     "t": "El Calvario",
+     "d": "Por la escalera de la derecha. Bajo el altar de la Crucifixión se ve la roca a través de un vidrio."
+    },
+    {
+     "t": "El Edículo",
+     "d": "En el centro de la rotonda: la Capilla del Ángel y, detrás, la pequeña cámara del sepulcro. Se entra de a pocos."
+    },
+    {
+     "t": "Capilla de Santa Elena",
+     "d": "Bajando unas escaleras; la tradición sitúa cerca el hallazgo de la Cruz."
+    },
+    {
+     "t": "La escalera inamovible",
+     "d": "Sobre la fachada, apoyada en una ventana desde hace siglos: nadie la mueve sin el acuerdo de todos. La mejor imagen del Statu quo."
+    }
    ],
    "rezar": [
-    {"texto": "Cristo vive. Esta es la gran verdad que llena de contenido nuestra fe.", "fuente": "San Josemaría, Es Cristo que pasa, 102", "url": "https://escriva.org/es/es-cristo-que-pasa/102/"},
-    {"texto": "…resucitando luego con El, porque la alegría de la Resurrección está enraizada en la Cruz.", "fuente": "San Josemaría, Es Cristo que pasa, 66 · para rezar en el Calvario", "url": "https://escriva.org/es/es-cristo-que-pasa/66/"}
+    {
+     "texto": "Cristo vive. Esta es la gran verdad que llena de contenido nuestra fe.",
+     "fuente": "San Josemaría, Es Cristo que pasa, 102",
+     "url": "https://escriva.org/es/es-cristo-que-pasa/102/"
+    },
+    {
+     "texto": "…resucitando luego con El, porque la alegría de la Resurrección está enraizada en la Cruz.",
+     "fuente": "San Josemaría, Es Cristo que pasa, 66 · para rezar en el Calvario",
+     "url": "https://escriva.org/es/es-cristo-que-pasa/66/"
+    }
    ],
    "practico": "Conviene ir temprano para hacer menos fila en el Edículo. Los franciscanos mantienen cada día sus procesiones: vale la pena sumarse a una. En 2026 la basílica estuvo cerrada unos 40 días por la guerra con Irán y reabrió el 9 de abril; antes de ir, confirmá que esté abierta.",
    "fuentes": [
-    {"t": "Pro Terra Sancta: historia del Santo Sepulcro", "url": "https://www.proterrasancta.org/en/news/the-history-of-holy-sepulchre"},
-    {"t": "Wikipedia: Church of the Holy Sepulchre", "url": "https://en.wikipedia.org/wiki/Church_of_the_Holy_Sepulchre"},
-    {"t": "PBS: The Tomb of Christ", "url": "https://www.pbs.org/wnet/secrets/tomb-of-christ-background/7059"},
-    {"t": "opusdei.org: La Resurrección (textos de San Josemaría)", "url": "https://opusdei.org/es/article/la-resurreccion-rezar-con-san-josemaria/"}
+    {
+     "t": "Pro Terra Sancta: historia del Santo Sepulcro",
+     "url": "https://www.proterrasancta.org/en/news/the-history-of-holy-sepulchre"
+    },
+    {
+     "t": "Wikipedia: Church of the Holy Sepulchre",
+     "url": "https://en.wikipedia.org/wiki/Church_of_the_Holy_Sepulchre"
+    },
+    {
+     "t": "PBS: The Tomb of Christ",
+     "url": "https://www.pbs.org/wnet/secrets/tomb-of-christ-background/7059"
+    },
+    {
+     "t": "opusdei.org: La Resurrección (textos de San Josemaría)",
+     "url": "https://opusdei.org/es/article/la-resurreccion-rezar-con-san-josemaria/"
+    }
    ]
   },
-  {"id": "via-dolorosa", "region": "jerusalen", "nombre": "Vía Dolorosa y Ecce Homo", "ubicacion": "Ciudad Vieja de Jerusalén"},
-  {"id": "cenaculo", "region": "jerusalen", "nombre": "Cenáculo", "ubicacion": "Monte Sión, Jerusalén"},
-  {"id": "dormicion", "region": "jerusalen", "nombre": "Basílica de la Dormición", "ubicacion": "Monte Sión, Jerusalén"},
-  {"id": "gallicantu", "region": "jerusalen", "nombre": "San Pedro in Gallicantu", "ubicacion": "Ladera oriental del Monte Sión"},
-  {"id": "getsemani", "region": "jerusalen", "nombre": "Getsemaní y Basílica de la Agonía", "ubicacion": "Al pie del Monte de los Olivos"},
-  {"id": "tumba-virgen", "region": "jerusalen", "nombre": "Tumba de la Virgen", "ubicacion": "Valle del Cedrón"},
-  {"id": "dominus-flevit", "region": "jerusalen", "nombre": "Dominus Flevit", "ubicacion": "Monte de los Olivos"},
-  {"id": "pater-noster", "region": "jerusalen", "nombre": "Pater Noster y Edículo de la Ascensión", "ubicacion": "Cima del Monte de los Olivos"},
-  {"id": "betesda", "region": "jerusalen", "nombre": "Piscina de Betesda y Santa Ana", "ubicacion": "Ciudad Vieja, junto a la Puerta de los Leones"},
-  {"id": "muro-occidental", "region": "jerusalen", "nombre": "Muro Occidental y Explanada del Templo", "ubicacion": "Ciudad Vieja de Jerusalén"},
-  {"id": "natividad", "region": "alrededores", "nombre": "Basílica de la Natividad", "ubicacion": "Belén"},
-  {"id": "pastores", "region": "alrededores", "nombre": "Campo de los Pastores", "ubicacion": "Beit Sahour, junto a Belén"},
-  {"id": "ein-karem", "region": "alrededores", "nombre": "Ein Karem", "ubicacion": "Al oeste de Jerusalén"},
-  {"id": "betania", "region": "alrededores", "nombre": "Betania", "ubicacion": "Al-Eizariya, al este del Monte de los Olivos"},
-  {"id": "emaus", "region": "alrededores", "nombre": "Emaús", "ubicacion": "Emaús Nicópolis y Abu Ghosh"},
-  {"id": "saxum", "region": "alrededores", "nombre": "Saxum", "ubicacion": "Cerca de Abu Ghosh"},
-  {"id": "jerico", "region": "judea", "nombre": "Jericó y Monte de las Tentaciones", "ubicacion": "Jericó"},
-  {"id": "bautismo", "region": "judea", "nombre": "Qasr al-Yahud, lugar del bautismo", "ubicacion": "Río Jordán, cerca de Jericó"},
-  {"id": "qumran", "region": "judea", "nombre": "Qumrán", "ubicacion": "Orilla noroeste del Mar Muerto"},
-  {"id": "anunciacion", "region": "galilea", "nombre": "Basílica de la Anunciación", "ubicacion": "Nazaret"},
-  {"id": "san-jose", "region": "galilea", "nombre": "Iglesia de San José", "ubicacion": "Nazaret"},
-  {"id": "cana", "region": "galilea", "nombre": "Caná", "ubicacion": "Kafr Kanna, cerca de Nazaret"},
-  {"id": "tabor", "region": "galilea", "nombre": "Monte Tabor", "ubicacion": "Baja Galilea"},
-  {"id": "cafarnaum", "region": "galilea", "nombre": "Cafarnaúm", "ubicacion": "Orilla norte del Mar de Galilea"},
-  {"id": "tabgha", "region": "galilea", "nombre": "Tabgha: Multiplicación de los panes", "ubicacion": "Orilla norte del Mar de Galilea"},
-  {"id": "primado", "region": "galilea", "nombre": "Primado de Pedro", "ubicacion": "Tabgha, Mar de Galilea"},
-  {"id": "bienaventuranzas", "region": "galilea", "nombre": "Monte de las Bienaventuranzas", "ubicacion": "Sobre Tabgha, Mar de Galilea"},
-  {"id": "magdala", "region": "galilea", "nombre": "Magdala", "ubicacion": "Orilla occidental del Mar de Galilea"},
-  {"id": "cesarea", "region": "galilea", "nombre": "Cesarea de Filipo", "ubicacion": "Banias, al pie del Monte Hermón"}
+  {
+   "id": "via-dolorosa",
+   "region": "jerusalen",
+   "nombre": "Vía Dolorosa y Ecce Homo",
+   "ubicacion": "Ciudad Vieja de Jerusalén"
+  },
+  {
+   "id": "cenaculo",
+   "region": "jerusalen",
+   "nombre": "Cenáculo",
+   "ubicacion": "Monte Sión, Jerusalén"
+  },
+  {
+   "id": "dormicion",
+   "region": "jerusalen",
+   "nombre": "Basílica de la Dormición",
+   "ubicacion": "Monte Sión, Jerusalén"
+  },
+  {
+   "id": "gallicantu",
+   "region": "jerusalen",
+   "nombre": "San Pedro in Gallicantu",
+   "ubicacion": "Ladera oriental del Monte Sión"
+  },
+  {
+   "id": "getsemani",
+   "region": "jerusalen",
+   "nombre": "Getsemaní y Basílica de la Agonía",
+   "ubicacion": "Al pie del Monte de los Olivos"
+  },
+  {
+   "id": "tumba-virgen",
+   "region": "jerusalen",
+   "nombre": "Tumba de la Virgen",
+   "ubicacion": "Valle del Cedrón"
+  },
+  {
+   "id": "dominus-flevit",
+   "region": "jerusalen",
+   "nombre": "Dominus Flevit",
+   "ubicacion": "Monte de los Olivos"
+  },
+  {
+   "id": "pater-noster",
+   "region": "jerusalen",
+   "nombre": "Pater Noster y Edículo de la Ascensión",
+   "ubicacion": "Cima del Monte de los Olivos"
+  },
+  {
+   "id": "betesda",
+   "region": "jerusalen",
+   "nombre": "Piscina de Betesda y Santa Ana",
+   "ubicacion": "Ciudad Vieja, junto a la Puerta de los Leones"
+  },
+  {
+   "id": "muro-occidental",
+   "region": "jerusalen",
+   "nombre": "Muro Occidental y Explanada del Templo",
+   "ubicacion": "Ciudad Vieja de Jerusalén"
+  },
+  {
+   "id": "natividad",
+   "region": "alrededores",
+   "nombre": "Basílica de la Natividad",
+   "ubicacion": "Belén"
+  },
+  {
+   "id": "pastores",
+   "region": "alrededores",
+   "nombre": "Campo de los Pastores",
+   "ubicacion": "Beit Sahour, junto a Belén"
+  },
+  {
+   "id": "ein-karem",
+   "region": "alrededores",
+   "nombre": "Ein Karem",
+   "ubicacion": "Al oeste de Jerusalén"
+  },
+  {
+   "id": "betania",
+   "region": "alrededores",
+   "nombre": "Betania",
+   "ubicacion": "Al-Eizariya, al este del Monte de los Olivos"
+  },
+  {
+   "id": "emaus",
+   "region": "alrededores",
+   "nombre": "Emaús",
+   "ubicacion": "Emaús Nicópolis y Abu Ghosh"
+  },
+  {
+   "id": "saxum",
+   "region": "alrededores",
+   "nombre": "Saxum",
+   "ubicacion": "Cerca de Abu Ghosh"
+  },
+  {
+   "id": "jerico",
+   "region": "judea",
+   "nombre": "Jericó y Monte de las Tentaciones",
+   "ubicacion": "Jericó"
+  },
+  {
+   "id": "bautismo",
+   "region": "judea",
+   "nombre": "Qasr al-Yahud, lugar del bautismo",
+   "ubicacion": "Río Jordán, cerca de Jericó"
+  },
+  {
+   "id": "qumran",
+   "region": "judea",
+   "nombre": "Qumrán",
+   "ubicacion": "Orilla noroeste del Mar Muerto"
+  },
+  {
+   "id": "anunciacion",
+   "region": "galilea",
+   "nombre": "Basílica de la Anunciación",
+   "ubicacion": "Nazaret"
+  },
+  {
+   "id": "san-jose",
+   "region": "galilea",
+   "nombre": "Iglesia de San José",
+   "ubicacion": "Nazaret"
+  },
+  {
+   "id": "cana",
+   "region": "galilea",
+   "nombre": "Caná",
+   "ubicacion": "Kafr Kanna, cerca de Nazaret"
+  },
+  {
+   "id": "tabor",
+   "region": "galilea",
+   "nombre": "Monte Tabor",
+   "ubicacion": "Baja Galilea"
+  },
+  {
+   "id": "mar-galilea",
+   "region": "galilea",
+   "nombre": "Mar de Galilea",
+   "ubicacion": "Lago de Genesaret o de Tiberíades"
+  },
+  {
+   "id": "cafarnaum",
+   "region": "galilea",
+   "nombre": "Cafarnaúm",
+   "ubicacion": "Orilla norte del Mar de Galilea"
+  },
+  {
+   "id": "tabgha",
+   "region": "galilea",
+   "nombre": "Tabgha: Multiplicación de los panes",
+   "ubicacion": "Orilla norte del Mar de Galilea"
+  },
+  {
+   "id": "primado",
+   "region": "galilea",
+   "nombre": "Primado de Pedro",
+   "ubicacion": "Tabgha, Mar de Galilea"
+  },
+  {
+   "id": "bienaventuranzas",
+   "region": "galilea",
+   "nombre": "Monte de las Bienaventuranzas",
+   "ubicacion": "Sobre Tabgha, Mar de Galilea"
+  },
+  {
+   "id": "magdala",
+   "region": "galilea",
+   "nombre": "Magdala",
+   "ubicacion": "Orilla occidental del Mar de Galilea"
+  },
+  {
+   "id": "cesarea",
+   "region": "galilea",
+   "nombre": "Cesarea de Filipo",
+   "ubicacion": "Banias, al pie del Monte Hermón"
+  }
  ]
 }
