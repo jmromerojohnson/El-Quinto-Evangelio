@@ -91,20 +91,23 @@ const canon = o => JSON.stringify(o, (k, v) => v && typeof v === "object" && !Ar
 function localDoc() {
   const vis = {};
   new Set([...Object.keys(visited), ...Object.keys(visitedU)]).forEach(id => { vis[id] = { d: visited[id] || null, u: visitedU[id] || "" }; });
-  return { app: "el-quinto-evangelio", v: 1, notes: { ...notes }, visited: vis, photos: { ...photos } };
+  return { app: "el-quinto-evangelio", v: 1, notes: { ...notes }, visited: vis, photos: { ...photos }, places: { ...mine } };
 }
 function mergeDocs(a, b) {
   const pick = (x = {}, y = {}) => { const o = {}; new Set([...Object.keys(x), ...Object.keys(y)]).forEach(k => { o[k] = !y[k] ? x[k] : !x[k] ? y[k] : ((y[k].u || "") > (x[k].u || "") ? y[k] : x[k]); }); return o; };
-  return { app: "el-quinto-evangelio", v: 1, notes: pick(a.notes, b.notes), visited: pick(a.visited, b.visited), photos: pick(a.photos, b.photos) };
+  return { app: "el-quinto-evangelio", v: 1, notes: pick(a.notes, b.notes), visited: pick(a.visited, b.visited), photos: pick(a.photos, b.photos), places: pick(a.places, b.places) };
 }
 function applyDoc(doc) {
   notes = { ...doc.notes }; photos = { ...(doc.photos || {}) }; visited = {}; visitedU = {}; store.set("photos", photos);
   Object.entries(doc.visited || {}).forEach(([id, x]) => { if (x.d) visited[id] = x.d; if (x.u) visitedU[id] = x.u; });
   store.set("notes", notes); store.set("visited", visited); store.set("visitedU", visitedU);
+  mine = { ...(doc.places || {}) }; store.set("places", mine); rebuildMine();
 }
 function refreshView() {
   if (document.activeElement?.id === "note" || !lb.hidden) return;
   const y = window.scrollY, h = current;
+  if (h === "nuevo" || h.startsWith("editar/")) return;
+  if (h.startsWith("m-") && !BY[h]) { location.replace("#lugares"); return; }
   if (!h) renderHome(); else if (h === "lugares") renderList(); else if (h === "notas") renderNotes(); else if (BY[h]) renderPlace(h);
   requestAnimationFrame(() => window.scrollTo(0, y));
 }
@@ -301,6 +304,54 @@ async function syncPhotos() {
   return { changed, got };
 }
 
+/* ---------- Mis lugares (creados por el usuario) ---------- */
+let mine = store.get("places", {});   // {id: {n: nombre, l: dónde, d: descripción, c: creado, u: último cambio, del?: true}}
+function rebuildMine() {
+  ORDER = ORDER.filter(id => !id.startsWith("m-"));
+  Object.keys(BY).forEach(k => { if (k.startsWith("m-")) delete BY[k]; });
+  Object.entries(mine).filter(([, x]) => !x.del).sort((a, b) => (a[1].c || "").localeCompare(b[1].c || ""))
+    .forEach(([k, x]) => { BY[k] = { id: k, region: "mis", nombre: x.n, ubicacion: x.l || "", desc: x.d || "", mine: true }; ORDER.push(k); });
+  DATA.regiones = DATA.regiones.filter(r => r.id !== "mis").concat({ id: "mis", nombre: "Mis lugares" });
+}
+function renderForm(id) {
+  const x = id ? mine[id] : null;
+  view.innerHTML = `<div class="wrap pform">
+    <header class="top"><p class="eyebrow">Mis lugares</p><h1>${x ? "Editar lugar" : "Nuevo lugar"}</h1></header>
+    <p class="mute" style="margin-top:0">${x ? "" : "Para un santuario, una iglesia o cualquier sitio que no esté en la guía. Después vas a poder agregarle notas y fotos."}</p>
+    <label class="fld"><span>Nombre del lugar *</span><input id="fn" maxlength="120" value="${esc(x?.n || "")}" placeholder="Ej.: Iglesia de San Pedro en Jope" autocomplete="off"></label>
+    <label class="fld"><span>Dónde queda</span><input id="fl" maxlength="160" value="${esc(x?.l || "")}" placeholder="Ciudad, zona o dirección" autocomplete="off"></label>
+    <label class="fld"><span>Qué es / qué pasó acá</span><textarea id="fd" rows="7" placeholder="Lo que sepas del lugar: qué se recuerda ahí, por qué es importante, quién te lo mostró…">${esc(x?.d || "")}</textarea></label>
+    ${x ? "" : `<label class="fld"><span>Fecha de la visita</span><input type="date" id="fv" value="${today()}"></label>`}
+    <div class="actions"><button class="btn pri" id="fsave">${I.check}<span>Guardar lugar</span></button><a class="btn" href="${x ? "#" + id : "#lugares"}">Cancelar</a></div>
+    ${x ? `<button class="lnk danger" id="fdel">Borrar este lugar</button>` : ""}
+  </div>`;
+  if (!x) setTimeout(() => $("#fn").focus(), 50);
+  $("#fsave").onclick = () => {
+    const n = $("#fn").value.trim(); if (!n) { $("#fn").focus(); toast("Poné al menos el nombre del lugar"); return; }
+    const now = new Date().toISOString(), l = $("#fl").value.trim(), d = $("#fd").value.trim();
+    let mid = id;
+    if (x) mine[id] = { ...x, n, l, d, u: now };
+    else {
+      mid = "m-" + Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
+      mine[mid] = { n, l, d, c: now, u: now };
+      const v = $("#fv").value; if (v) { visited[mid] = v; visitedU[mid] = now; store.set("visited", visited); store.set("visitedU", visitedU); }
+    }
+    store.set("places", mine); rebuildMine(); markDirty();
+    toast(x ? "Cambios guardados" : "Lugar agregado");
+    if (x) history.back(); else location.replace("#" + mid);
+  };
+  if (x) $("#fdel").onclick = () => {
+    if (!confirm(`¿Borrar «${x.n}» con sus notas y fotos? No se puede deshacer.`)) return;
+    const now = new Date().toISOString();
+    mine[id] = { ...x, del: true, u: now };
+    if (notes[id]) notes[id] = { t: "", u: now };
+    if (visited[id]) { delete visited[id]; visitedU[id] = now; }
+    placePhotos(id).forEach(pid => { photos[pid] = { ...photos[pid], del: true, u: now }; dropURL(pid); idb.del(pid).catch(() => {}); });
+    ["places", "notes", "visited", "visitedU", "photos"].forEach(k => store.set(k, { places: mine, notes, visited, visitedU, photos }[k]));
+    rebuildMine(); markDirty(); toast("Lugar borrado"); location.replace("#lugares");
+  };
+}
+
 /* ---------- Iconos ---------- */
 const I = {
   check: '<svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>',
@@ -312,6 +363,7 @@ const I = {
   cloud: '<svg viewBox="0 0 24 24"><path d="M7 18.5h10.5a4 4 0 0 0 .6-7.95A6 6 0 0 0 6.4 9.6 4.5 4.5 0 0 0 7 18.5z"/></svg>',
   plus: '<svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>',
   x: '<svg viewBox="0 0 24 24"><path d="M7 7l10 10M17 7 7 17"/></svg>',
+  edit: '<svg viewBox="0 0 24 24"><path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13.5 6.5l4 4"/></svg>',
   list: '<svg viewBox="0 0 24 24"><path d="M10 6.5h10M10 12h10M10 17.5h10"/><circle cx="5" cy="6.5" r="1.2"/><circle cx="5" cy="12" r="1.2"/><circle cx="5" cy="17.5" r="1.2"/></svg>',
   cal: '<svg viewBox="0 0 24 24"><rect x="4" y="5.5" width="16" height="14.5" rx="2"/><path d="M4 10h16M8.5 3.5v4M15.5 3.5v4"/></svg>',
   copy: '<svg viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h3"/></svg>',
@@ -325,6 +377,7 @@ async function load() {
   DATA = l; FOTOS = f;
   Object.entries(own).forEach(([id, list]) => { FOTOS[id] = list.concat(FOTOS[id] || []); });
   DATA.lugares.forEach(p => { BY[p.id] = p; ORDER.push(p.id); });
+  rebuildMine();
 }
 const region = id => DATA.regiones.find(r => r.id === id)?.nombre || "";
 const fotos = id => FOTOS[id] || [];
@@ -342,18 +395,20 @@ function route() {
   else if (h === "lugares") { renderList(); tab = "lugares"; }
   else if (h === "notas") { renderNotes(); tab = "notas"; }
   else if (BY[h]) { renderPlace(h); tab = "lugares"; }
+  else if (h === "nuevo") { renderForm(); tab = "lugares"; }
+  else if (h.startsWith("editar/") && BY[h.slice(7)]?.mine) { renderForm(h.slice(7)); tab = "lugares"; }
   else { location.replace("#"); return; }
   document.querySelectorAll(".tabs a").forEach(a => a.classList.toggle("on", a.dataset.tab === tab));
   syncUI();
-  const y = BY[h] ? 0 : (scrollMemo[h] || 0);
+  const y = BY[h] || h === "nuevo" || h.startsWith("editar/") ? 0 : (scrollMemo[h] || 0);
   requestAnimationFrame(() => window.scrollTo(0, y));
 }
 
 /* ---------- Inicio ---------- */
 function card(id) {
-  const p = BY[id], c = cover(id);
-  return `<a class="card" href="#${id}">
-    ${c ? `<img src="${esc(c.m)}" alt="" loading="lazy" decoding="async">` : ""}
+  const p = BY[id], c = cover(id), own = !c && placePhotos(id)[0];
+  return `<a class="card${c || own ? "" : " noimg"}" href="#${id}">
+    ${c ? `<img src="${esc(c.m)}" alt="" loading="lazy" decoding="async">` : own ? `<img data-pid="${own}" alt="">` : ""}
     ${visited[id] ? `<span class="badge">${I.check}Visitado</span>` : ""}
     <div class="t"><h3>${esc(p.nombre)}</h3><small>${esc(p.ubicacion)}</small></div></a>`;
 }
@@ -377,9 +432,9 @@ function renderHome() {
       <div class="bar"><i style="width:${(n / total * 100).toFixed(1)}%"></i></div>
     </div></div>
     ${DATA.regiones.map(r => {
-      const ids = ORDER.filter(id => BY[id].region === r.id);
-      return `<section class="sec"><div class="sec-h"><h2>${esc(r.nombre)}</h2><span>${ids.length} lugares</span></div>
-        <div class="rail">${ids.map(card).join("")}</div></section>`;
+      const ids = ORDER.filter(id => BY[id].region === r.id), m = r.id === "mis";
+      return `<section class="sec"><div class="sec-h"><h2>${esc(r.nombre)}</h2><span>${m && !ids.length ? "Agregá los tuyos" : ids.length + (ids.length === 1 ? " lugar" : " lugares")}</span></div>
+        <div class="rail">${ids.map(card).join("")}${m ? `<a class="card add" href="#nuevo"><div class="t">${I.plus}<h3>Agregar un lugar</h3><small>Un sitio que no esté en la guía</small></div></a>` : ""}</div></section>`;
     }).join("")}
     <section class="travel">
       <h2>Para el viaje</h2>
@@ -391,14 +446,14 @@ function renderHome() {
     <p class="foot">Fotos de Wikimedia Commons, con sus autores y licencias en cada lugar.</p>
   </div>`;
   $("#dl").onclick = downloadAll;
-  checkOffline();
+  fillThumbs(view); checkOffline();
 }
 
 /* ---------- Lista ---------- */
 function rowHTML(id) {
-  const p = BY[id], c = cover(id);
+  const p = BY[id], c = cover(id), own = !c && placePhotos(id)[0];
   return `<a class="row" href="#${id}" data-q="${esc((p.nombre + " " + p.ubicacion + " " + region(p.region)).toLowerCase())}">
-    ${c ? `<img src="${esc(c.m)}" alt="" loading="lazy" decoding="async">` : "<span></span>"}
+    ${c ? `<img src="${esc(c.m)}" alt="" loading="lazy" decoding="async">` : own ? `<img data-pid="${own}" alt="">` : `<span class="noimg">${I.map}</span>`}
     <div><h3>${esc(p.nombre)}</h3><small>${esc(p.ubicacion)}</small></div>
     <span class="ok ${visited[id] ? "on" : ""}" aria-label="${visited[id] ? "Visitado" : "No visitado"}">${visited[id] ? I.check : ""}</span></a>`;
 }
@@ -407,8 +462,9 @@ function renderList() {
     <header class="top"><p class="eyebrow">${ORDER.length} lugares santos</p><h1>Lugares</h1></header>
     <div class="search"><input id="q" type="search" placeholder="Buscar un lugar…" aria-label="Buscar un lugar" autocomplete="off"></div>
     <div id="groups">${DATA.regiones.map(r => `<section class="group" data-r="${r.id}"><h2>${esc(r.nombre)}</h2>
-      ${ORDER.filter(id => BY[id].region === r.id).map(rowHTML).join("")}</section>`).join("")}</div>
+      ${ORDER.filter(id => BY[id].region === r.id).map(rowHTML).join("")}${r.id === "mis" ? `<a class="row addrow" href="#nuevo"><span class="noimg">${I.plus}</span><div><h3>Agregar un lugar</h3><small>Un santuario o sitio que no esté en la guía</small></div></a>` : ""}</section>`).join("")}</div>
     <p class="empty" id="none" hidden>No hay lugares con ese nombre.</p></div>`;
+  fillThumbs(view);
   const norm = s => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "");
   $("#q").oninput = e => {
     const q = norm(e.target.value.trim().toLowerCase());
@@ -445,7 +501,8 @@ function renderPlace(id) {
       <div class="actions">
         <button class="btn visit ${visited[id] ? "on" : ""}" id="visit">${I.check}<span>${visited[id] ? "Visitado" : "Marcar como visitado"}</span></button>
         <label class="btn vdate" id="vdl" ${visited[id] ? "" : "hidden"}>${I.cal}<input type="date" id="vdate" value="${esc(visited[id] || "")}" aria-label="Fecha de la visita"></label>
-        <a class="btn" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(p.nombre + ", " + p.ubicacion)}" target="_blank" rel="noopener">${I.map}<span>Cómo llegar</span></a>
+        <a class="btn" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(p.nombre + (p.ubicacion ? ", " + p.ubicacion : ""))}" target="_blank" rel="noopener">${I.map}<span>Cómo llegar</span></a>
+        ${p.mine ? `<a class="btn" href="#editar/${id}">${I.edit}<span>Editar</span></a>` : ""}
       </div>
     </header>
     <div class="layout"><div>
@@ -460,7 +517,7 @@ function renderPlace(id) {
       ${p.rezar ? `<section class="block"><h2>Para rezar acá</h2><div class="pray">${p.rezar.map(r => `<figure><blockquote>${esc(r.texto)}</blockquote><figcaption>${r.url ? `<a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.fuente)}</a>` : esc(r.fuente)}</figcaption></figure>`).join("")}</div></section>` : ""}
       ${p.huella ? `<section class="block"><h2>Tras los pasos del beato Álvaro</h2><div class="trace"><p>${esc(p.huella.texto)}</p>${p.huella.url ? `<a href="${esc(p.huella.url)}" target="_blank" rel="noopener">Fuente: opusdei.org</a>` : ""}</div></section>` : ""}
       ${p.practico ? `<section class="block"><h2>Consejo práctico</h2><div class="tip">${I.tip}<p>${esc(p.practico)}</p></div></section>` : ""}
-    ` : `<div class="soon"><h2>Texto en preparación</h2><p style="margin:0">Pronto: qué pasó acá, historia, qué no perderse y una oración para este lugar.</p></div>`}
+    ` : p.mine ? `<section class="block"><h2>Qué es este lugar</h2>${p.desc ? `<p class="desc">${esc(p.desc)}</p>` : `<p class="mute">Todavía no escribiste nada. Tocá «Editar» para contar qué es este lugar.</p>`}</section>` : `<div class="soon"><h2>Texto en preparación</h2><p style="margin:0">Pronto: qué pasó acá, historia, qué no perderse y una oración para este lugar.</p></div>`}
     </div><aside class="aside">
       ${myPhotosBlock(id)}
       <section class="block notes"><h2>Mis notas</h2>
@@ -476,7 +533,7 @@ function renderPlace(id) {
       </section>
       <section class="block">
         ${p.fuentes ? `<details><summary>Fuentes</summary><ul class="srcs">${p.fuentes.map(s => `<li><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.t)}</a></li>`).join("")}</ul></details>` : ""}
-        <details><summary>Créditos de las fotos</summary><ul class="credits">${fs.map((f, k) => f.propia ? `<li>${k + 1}. ${esc(f.autor)}</li>` : `<li>${k + 1}. <a href="${esc(f.fuente)}" target="_blank" rel="noopener">${esc(f.autor)}</a>${f.licencia ? " · " + (f.licencia_url ? `<a href="${esc(f.licencia_url)}" target="_blank" rel="noopener">${esc(f.licencia)}</a>` : esc(f.licencia)) : ""} · Wikimedia Commons</li>`).join("")}</ul></details>
+        ${fs.length ? `<details><summary>Créditos de las fotos</summary><ul class="credits">${fs.map((f, k) => f.propia ? `<li>${k + 1}. ${esc(f.autor)}</li>` : `<li>${k + 1}. <a href="${esc(f.fuente)}" target="_blank" rel="noopener">${esc(f.autor)}</a>${f.licencia ? " · " + (f.licencia_url ? `<a href="${esc(f.licencia_url)}" target="_blank" rel="noopener">${esc(f.licencia)}</a>` : esc(f.licencia)) : ""} · Wikimedia Commons</li>`).join("")}</ul></details>` : ""}
       </section>
     </aside></div>
     <nav class="pn" aria-label="Otros lugares">

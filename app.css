@@ -264,3 +264,22 @@ details[open] summary::after{content:"–"}
 .nph i{width:64px;height:64px;border-radius:10px;overflow:hidden;background:var(--soft);flex:none}
 .nph img{width:100%;height:100%;object-fit:cover}
 .nph b{font-size:14px;color:var(--mute);padding-left:4px}
+
+/* ---------- Mis lugares ---------- */
+.card.noimg{background:linear-gradient(150deg,var(--acc),color-mix(in srgb,var(--acc) 55%,#000))}
+.card.add{background:var(--card);border:1.5px dashed var(--line);color:var(--ink)}
+.card.add::after{display:none}
+.card.add .t{top:0;display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
+.card.add svg{width:30px;height:30px;fill:none;stroke:var(--acc);stroke-width:2;stroke-linecap:round;margin-bottom:8px}
+.card.add small{color:var(--mute);opacity:1}
+.row .noimg{width:76px;height:76px;display:grid;place-items:center;background:var(--soft);border-radius:10px}
+.row .noimg svg{width:24px;height:24px;fill:none;stroke:var(--acc);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.addrow h3{color:var(--acc)}
+.desc{white-space:pre-wrap}
+.pform{max-width:680px;padding-bottom:30px}
+.fld{display:block;margin:18px 0}
+.fld span{display:block;font-size:14px;font-weight:600;margin-bottom:6px}
+.fld input,.fld textarea{width:100%;border:1px solid var(--line);border-radius:12px;background:var(--card);padding:12px 14px;font:16px/1.5 var(--sans)}
+.fld textarea{resize:vertical;min-height:150px}
+.fld input:focus,.fld textarea:focus{outline:none;border-color:color-mix(in srgb,var(--acc) 55%,var(--line))}
+.lnk.danger{color:var(--acc);margin-top:26px;display:block}
