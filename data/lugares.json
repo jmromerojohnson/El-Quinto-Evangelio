@@ -1698,67 +1698,868 @@
    "id": "anunciacion",
    "region": "galilea",
    "nombre": "Basílica de la Anunciación",
-   "ubicacion": "Nazaret"
+   "ubicacion": "Nazaret",
+   "que_paso": "Aquí la tradición sitúa la casa de María en Nazaret y el anuncio del ángel Gabriel. En esta gruta María dio su sí, y el Hijo de Dios se encarnó en su seno.",
+   "referencias": "Lc 1,26-38 · Jn 1,14",
+   "versiculo": {
+    "texto": "—He aquí la esclava del Señor, hágase en mí según tu palabra.",
+    "ref": "Lc 1,38"
+   },
+   "historia": [
+    {
+     "a": "Siglo IV",
+     "t": "Ya hay un lugar de culto sobre la gruta; sus restos se ven hoy bajo la basílica."
+    },
+    {
+     "a": "Época bizantina",
+     "t": "Se levanta una iglesia sobre la gruta, de la que quedan restos del ábside."
+    },
+    {
+     "a": "1102",
+     "t": "Tras la conquista de Nazaret por Tancredo, los cruzados construyen una catedral sobre las ruinas bizantinas, que nunca llegó a terminarse."
+    },
+    {
+     "a": "1620",
+     "t": "El emir druso Fakhr ad-Din permite a los franciscanos comprar las ruinas de la catedral cruzada y la gruta."
+    },
+    {
+     "a": "1730",
+     "t": "Los franciscanos construyen una iglesia, que se demolerá en el siglo XX para levantar la actual."
+    },
+    {
+     "a": "1960–1969",
+     "t": "Se construye la basílica de Giovanni Muzio, consagrada el 25 de marzo de 1969, solemnidad de la Anunciación."
+    }
+   ],
+   "ver": [
+    {
+     "t": "La gruta",
+     "d": "En el altar se lee «Verbum caro hic factum est»: aquí el Verbo se hizo carne. Alrededor quedan restos de las iglesias bizantina y cruzada."
+    },
+    {
+     "t": "La fachada",
+     "d": "La inscripción «Verbum caro factum est et habitavit in nobis» (Jn 1,14) y una puerta con escenas de la vida de Jesús."
+    },
+    {
+     "t": "La basílica superior",
+     "d": "Sigue el trazado de la catedral cruzada. Su cúpula alcanza los 55 metros."
+    },
+    {
+     "t": "Los mosaicos de la Virgen",
+     "d": "Pueblos de todo el mundo han regalado imágenes de María a su modo, como el mosaico japonés de la Virgen con el Niño."
+    },
+    {
+     "t": "El museo franciscano",
+     "d": "En el lado norte, piezas de los periodos bizantino y cruzado."
+    }
+   ],
+   "rezar": [
+    {
+     "texto": "No olvides, amigo mío, que somos niños. La Señora del dulce nombre, María, está recogida en oración. Tú eres, en aquella casa, lo que quieras ser: un amigo, un criado, un curioso, un vecino... —Yo ahora no me atrevo a ser nada.",
+     "fuente": "San Josemaría, Santo Rosario, 1º misterio gozoso",
+     "url": "https://escriva.org/es/santo-rosario/1/"
+    }
+   ],
+   "practico": "La basílica abre todos los días y la entrada es gratuita. La gruta se ve desde la iglesia inferior; la iglesia de San José está a unos 90 metros, cruzando el patio.",
+   "huella": {
+    "texto": "El 15 de marzo de 1994 concelebró la Misa en el altar de la gruta y predicó sobre las palabras «Hic Verbum caro factum est».",
+    "url": "https://opusdei.org/es/article/viaje-del-venerable-alvaro-del-portillo-a-tierra-santa-marzo-1994-los-ultimos-dias-de-su-vida/"
+   },
+   "fuentes": [
+    {
+     "t": "Vatican News: Where the Word became flesh (Fr. Francesco Patton)",
+     "url": "https://www.vaticannews.va/en/church/news/2026-03/where-the-word-became-flesh-fr-francesco-patton.html"
+    },
+    {
+     "t": "Jewish Virtual Library: The Basilica of the Annunciation",
+     "url": "https://www.jewishvirtuallibrary.org/the-basilica-of-the-annunciation"
+    },
+    {
+     "t": "Notre Dame: Church of the Annunciation, Nazareth",
+     "url": "https://faith.nd.edu/church-of-the-annunciation-nazareth/"
+    },
+    {
+     "t": "BibleWalks: Church of the Annunciation",
+     "url": "https://www.biblewalks.com/?p=247"
+    },
+    {
+     "t": "Wikipedia: Basilica of the Annunciation",
+     "url": "https://en.wikipedia.org/wiki/Basilica_of_the_Annunciation"
+    },
+    {
+     "t": "opusdei.org: Viaje del beato Álvaro del Portillo a Tierra Santa (marzo de 1994)",
+     "url": "https://opusdei.org/es/article/viaje-del-venerable-alvaro-del-portillo-a-tierra-santa-marzo-1994-los-ultimos-dias-de-su-vida/"
+    }
+   ]
   },
   {
    "id": "san-jose",
    "region": "galilea",
    "nombre": "Iglesia de San José",
-   "ubicacion": "Nazaret"
+   "ubicacion": "Nazaret",
+   "que_paso": "Aquí la tradición recuerda la casa y el taller de José, el carpintero de Nazaret. En este pueblo Jesús pasó casi treinta años de vida oculta: trabajando, obedeciendo y creciendo junto a María y José.",
+   "referencias": "Mt 13,55 · Lc 2,39-40 · Lc 2,51-52",
+   "versiculo": {
+    "texto": "Bajó con ellos, vino a Nazaret y les estaba sujeto. Y su madre guardaba todas estas cosas en su corazón.",
+    "ref": "Lc 2,51"
+   },
+   "historia": [
+    {
+     "a": "Cruzados",
+     "t": "Se construye una iglesia en el lugar."
+    },
+    {
+     "a": "1914",
+     "t": "Los franciscanos levantan la iglesia actual, de estilo neorrománico, sobre los restos de la iglesia cruzada."
+    }
+   ],
+   "ver": [
+    {
+     "t": "La cripta",
+     "d": "Abajo se recorren las excavaciones arqueológicas, explicadas con carteles en el mismo lugar."
+    },
+    {
+     "t": "El conjunto franciscano",
+     "d": "Está frente a la parte alta de la basílica de la Anunciación, cruzando un patio y un parque, junto al convento de Terra Sancta."
+    }
+   ],
+   "rezar": [
+    {
+     "texto": "San José, Padre de Cristo, es también tu Padre y tu Señor. —Acude a él.",
+     "fuente": "San Josemaría, Camino, 559",
+     "url": "https://escriva.org/es/camino/559/"
+    }
+   ],
+   "practico": "Se visita en el mismo recorrido que la basílica de la Anunciación: salís por el patio y llegás en un par de minutos.",
+   "huella": {
+    "texto": "El 15 de marzo de 1994 visitó la iglesia y la gruta de San José, y también la Fuente de la Virgen.",
+    "url": "https://opusdei.org/es/article/viaje-del-venerable-alvaro-del-portillo-a-tierra-santa-marzo-1994-los-ultimos-dias-de-su-vida/"
+   },
+   "fuentes": [
+    {
+     "t": "Lonely Planet: St Joseph's Church",
+     "url": "https://www.lonelyplanet.com/israel-and-the-palestinian-territories/galilee/nazareth/attractions/st-joseph-s-church/a/poi-sig/1444815/361043"
+    },
+    {
+     "t": "HMdb: Basilica of the Annunciation (distancia a San José)",
+     "url": "https://www.hmdb.org/m.asp?m=44298"
+    },
+    {
+     "t": "BibleWalks: Nazareth",
+     "url": "https://www.biblewalks.com/?p=247"
+    },
+    {
+     "t": "opusdei.org: Viaje del beato Álvaro del Portillo a Tierra Santa (marzo de 1994)",
+     "url": "https://opusdei.org/es/article/viaje-del-venerable-alvaro-del-portillo-a-tierra-santa-marzo-1994-los-ultimos-dias-de-su-vida/"
+    }
+   ]
   },
   {
    "id": "cana",
    "region": "galilea",
    "nombre": "Caná",
-   "ubicacion": "Kafr Kanna, cerca de Nazaret"
+   "ubicacion": "Kafr Kanna, cerca de Nazaret",
+   "que_paso": "En una boda en Caná, al acabarse el vino, María intercede ante su Hijo, y Jesús convierte el agua en vino. Fue el primero de sus signos, y sus discípulos creyeron en él.",
+   "referencias": "Jn 2,1-11",
+   "versiculo": {
+    "texto": "Dijo su madre a los sirvientes: —Haced lo que él os diga.",
+    "ref": "Jn 2,5",
+    "nota": "Son las últimas palabras de la Virgen que recoge el Evangelio."
+   },
+   "historia": [
+    {
+     "a": "1641–1879",
+     "t": "Los franciscanos tardan más de dos siglos en conseguir el terreno."
+    },
+    {
+     "a": "c. 1881",
+     "t": "Construyen la iglesia de las Bodas."
+    },
+    {
+     "a": "1897–1905",
+     "t": "La iglesia se amplía hasta su forma actual."
+    }
+   ],
+   "ver": [
+    {
+     "t": "La cripta",
+     "d": "Restos antiguos, mosaicos y una antigua tinaja de piedra, como las seis del relato."
+    },
+    {
+     "t": "Las dos torres",
+     "d": "Según la explicación habitual del lugar, simbolizan a los novios."
+    },
+    {
+     "t": "La renovación de promesas",
+     "d": "Muchos matrimonios vienen aquí a renovar sus promesas: es una costumbre propia de esta iglesia."
+    },
+    {
+     "t": "La iglesia ortodoxa",
+     "d": "A pocos pasos está la iglesia ortodoxa griega de las Bodas."
+    }
+   ],
+   "rezar": [
+    {
+     "texto": "Si nuestra fe es débil, acudamos a María. Por el milagro de las bodas de Caná, que Cristo realizó a ruegos de su Madre, creyeron en El sus discípulos (Jn 2, 11).",
+     "fuente": "San Josemaría, Santo Rosario, 2º misterio de luz",
+     "url": "https://escriva.org/es/santo-rosario/18/"
+    }
+   ],
+   "practico": "Caná (Kafr Kanna) está a pocos kilómetros de Nazaret, camino de Tiberíades, y se visita bien en la misma mañana. Hay estacionamiento cerca de la iglesia.",
+   "huella": {
+    "texto": "El 17 de marzo de 1994 leyó el Evangelio de las bodas en la iglesia de Caná.",
+    "url": "https://opusdei.org/es/article/viaje-del-venerable-alvaro-del-portillo-a-tierra-santa-marzo-1994-los-ultimos-dias-de-su-vida/"
+   },
+   "fuentes": [
+    {
+     "t": "Wikipedia: Wedding Church at Cana",
+     "url": "https://en.wikipedia.org/wiki/Wedding_Church_at_Cana"
+    },
+    {
+     "t": "Lonely Planet: Cana Catholic Wedding Church",
+     "url": "https://www.lonelyplanet.com/points-of-interest/cana-catholic-wedding-church/1444820"
+    },
+    {
+     "t": "Galil & Golan: The Wedding Church at Cana",
+     "url": "https://www.galilandgolan.com/the-wedding-church-at-cana"
+    },
+    {
+     "t": "Marie de Nazareth: Cana, Franciscan Wedding Church",
+     "url": "https://mariedenazareth.com/en/marian-encyclopedia/mary-fills-the-world/the-holy-land/sanctuaires-marials-de-galilee/cana-shrine-of-the-franciscan-wedding-church"
+    },
+    {
+     "t": "opusdei.org: Viaje del beato Álvaro del Portillo a Tierra Santa (marzo de 1994)",
+     "url": "https://opusdei.org/es/article/viaje-del-venerable-alvaro-del-portillo-a-tierra-santa-marzo-1994-los-ultimos-dias-de-su-vida/"
+    }
+   ]
   },
   {
    "id": "tabor",
    "region": "galilea",
    "nombre": "Monte Tabor",
-   "ubicacion": "Baja Galilea"
+   "ubicacion": "Baja Galilea",
+   "que_paso": "Jesús sube a un monte alto con Pedro, Santiago y Juan, y se transfigura delante de ellos: su rostro brilla como el sol y conversa con Moisés y Elías. La tradición identifica ese monte con el Tabor.",
+   "referencias": "Mt 17,1-9 · Mc 9,2-10 · Lc 9,28-36",
+   "versiculo": [
+    {
+     "texto": "—Señor, qué bien estamos aquí; si quieres haré aquí tres tiendas: una para ti, otra para Moisés y otra para Elías.",
+     "ref": "Mt 17,4"
+    },
+    {
+     "texto": "—Éste es mi Hijo, el Amado, en quien me he complacido: escuchadle.",
+     "ref": "Mt 17,5"
+    }
+   ],
+   "historia": [
+    {
+     "a": "348",
+     "t": "San Cirilo de Jerusalén prefiere el Tabor al Hermón como lugar de la Transfiguración, por su cercanía a los lugares de Jesús."
+    },
+    {
+     "a": "Siglos IV–VI",
+     "t": "Se construye una iglesia bizantina en la cima."
+    },
+    {
+     "a": "c. 1170",
+     "t": "Los cruzados levantan una nueva iglesia."
+    },
+    {
+     "a": "1912",
+     "t": "Empiezan las obras de la basílica actual; la Primera Guerra Mundial las interrumpe."
+    },
+    {
+     "a": "1924",
+     "t": "Antonio Barluzzi termina la basílica, sobre las ruinas bizantinas y cruzadas."
+    }
+   ],
+   "ver": [
+    {
+     "t": "Las capillas de Moisés y Elías",
+     "d": "Los dos campanarios se alzan sobre los antiguos oratorios, que siguen dedicados a ellos: las «tres tiendas» que quería hacer Pedro."
+    },
+    {
+     "t": "La basílica",
+     "d": "Llena de luz, con mosaicos de otras «transfiguraciones»: el Nacimiento, la Eucaristía y otros momentos en que Dios se mostró."
+    },
+    {
+     "t": "La vista",
+     "d": "Desde la cima se domina buena parte de la Baja Galilea."
+    },
+    {
+     "t": "La iglesia ortodoxa",
+     "d": "En la cima hay también una iglesia ortodoxa griega dedicada a la Transfiguración."
+    }
+   ],
+   "rezar": [
+    {
+     "texto": "Señor nuestro, aquí nos tienes dispuestos a escuchar cuanto quieras decirnos. Háblanos; estamos atentos a tu voz. Que tu conversación, cayendo en nuestra alma, inflame nuestra voluntad para que se lance fervorosamente a obedecerte.",
+     "fuente": "San Josemaría, Santo Rosario, 4º misterio de luz",
+     "url": "https://escriva.org/es/santo-rosario/20/"
+    }
+   ],
+   "practico": "Queda en la Baja Galilea, no lejos de Nazaret: se puede combinar con Caná en el mismo día.",
+   "huella": {
+    "texto": "El 17 de marzo de 1994, a las 10:15, celebró la Misa en la capilla de Moisés.",
+    "url": "https://opusdei.org/es/article/viaje-del-venerable-alvaro-del-portillo-a-tierra-santa-marzo-1994-los-ultimos-dias-de-su-vida/"
+   },
+   "fuentes": [
+    {
+     "t": "Custodia de Tierra Santa: Mount Tabor",
+     "url": "https://custodia.org/en/sanctuaries/mount-tabor"
+    },
+    {
+     "t": "Wikipedia: Church of the Transfiguration",
+     "url": "https://en.wikipedia.org/wiki/Church_of_the_Transfiguration"
+    },
+    {
+     "t": "Commissariat of the Holy Land: Tabor 100",
+     "url": "https://myfranciscan.org/wp-content/uploads/2024/08/COMESEE-Tabor100.pdf"
+    },
+    {
+     "t": "opusdei.org: Viaje del beato Álvaro del Portillo a Tierra Santa (marzo de 1994)",
+     "url": "https://opusdei.org/es/article/viaje-del-venerable-alvaro-del-portillo-a-tierra-santa-marzo-1994-los-ultimos-dias-de-su-vida/"
+    }
+   ]
   },
   {
    "id": "mar-galilea",
    "region": "galilea",
    "nombre": "Mar de Galilea",
-   "ubicacion": "Lago de Genesaret o de Tiberíades"
+   "ubicacion": "Lago de Genesaret o de Tiberíades",
+   "que_paso": "A orillas de este lago Jesús llamó a sus primeros discípulos, pescadores; predicó desde una barca, calmó la tempestad y caminó sobre las aguas. Después de resucitar volvió a aparecerse aquí a sus discípulos.",
+   "referencias": "Mc 1,16-20 · Lc 5,1-11 · Mc 4,35-41 · Mt 14,22-33 · Jn 21,1-14",
+   "versiculo": {
+    "texto": "Pero al instante Jesús les habló: —Tened confianza, soy yo, no temáis.",
+    "ref": "Mt 14,27"
+   },
+   "historia": [
+    {
+     "a": "Antiguo Testamento",
+     "t": "Se lo llama mar de Kinéret (Nm 34,11). En el Evangelio aparece también como lago de Genesaret y mar de Tiberíades."
+    },
+    {
+     "a": "Época de Jesús",
+     "t": "La pesca es una de las principales fuentes de ingresos de pueblos como Cafarnaúm."
+    },
+    {
+     "a": "1986",
+     "t": "Tras años de sequía baja el nivel del agua y dos hermanos del kibutz Ginosar descubren en el barro una barca de pesca de hace unos 2.000 años."
+    },
+    {
+     "a": "2000",
+     "t": "La barca, ya restaurada, pasa a su sede definitiva en el Centro Yigal Allon, en Ginosar."
+    }
+   ],
+   "ver": [
+    {
+     "t": "El lago",
+     "d": "Unos 21 km de largo y 13 de ancho, a más de 200 metros bajo el nivel del mar: es el lago de agua dulce más bajo del mundo. Lo alimenta sobre todo el río Jordán."
+    },
+    {
+     "t": "La barca de Galilea",
+     "d": "En el kibutz Ginosar: una barca del siglo I como las que usaban Jesús y sus discípulos."
+    },
+    {
+     "t": "Los vientos",
+     "d": "Bajan con fuerza desde el Hermón por el valle del Jordán. Ayudan a entender las tempestades que cuenta el Evangelio."
+    },
+    {
+     "t": "Un rato en el agua",
+     "d": "Si podés, rezá un rato en una barca, mar adentro."
+    }
+   ],
+   "rezar": [
+    {
+     "texto": "“Duc in altum”. —¡Mar adentro! —Rechaza el pesimismo que te hace cobarde. “Et laxate retia vestra in capturam” —y echa tus redes para pescar.",
+     "fuente": "San Josemaría, Santo Rosario, 3º misterio de luz",
+     "url": "https://escriva.org/es/santo-rosario/19/"
+    }
+   ],
+   "practico": "El lago une casi todos los lugares de Galilea: Tabgha, el Primado, las Bienaventuranzas, Cafarnaúm y Magdala están en su orilla o muy cerca. El atardecer en la orilla norte vale la pena.",
+   "huella": {
+    "texto": "El 16 de marzo de 1994 rezó en la orilla, junto a Tabgha, sentado en un tronco de pino, de 17:40 a 18:10. Quiso alquilar una barca para rezar sobre el agua, pero no pudo.",
+    "url": "https://opusdei.org/es/article/viaje-del-venerable-alvaro-del-portillo-a-tierra-santa-marzo-1994-los-ultimos-dias-de-su-vida/"
+   },
+   "fuentes": [
+    {
+     "t": "Wikipedia: Sea of Galilee",
+     "url": "https://en.wikipedia.org/wiki/Sea_of_Galilee"
+    },
+    {
+     "t": "Ministerio de Exteriores de Israel: The Roman Boat from the Sea of Galilee",
+     "url": "https://embassies.gov.il/MFA/IsraelExperience/history/Pages/Archaeological Sites in Israel - The Roman Boat fr.aspx"
+    },
+    {
+     "t": "Smithsonian: Unearthing the World of Jesus",
+     "url": "https://www.smithsonianmag.com/history/unearthing-the-world-of-jesus-180957515/"
+    },
+    {
+     "t": "BibleWalks: Sea of Galilee",
+     "url": "https://biblewalks.com/?p=1388"
+    },
+    {
+     "t": "opusdei.org: Viaje del beato Álvaro del Portillo a Tierra Santa (marzo de 1994)",
+     "url": "https://opusdei.org/es/article/viaje-del-venerable-alvaro-del-portillo-a-tierra-santa-marzo-1994-los-ultimos-dias-de-su-vida/"
+    }
+   ]
   },
   {
    "id": "cafarnaum",
    "region": "galilea",
    "nombre": "Cafarnaúm",
-   "ubicacion": "Orilla norte del Mar de Galilea"
+   "ubicacion": "Orilla norte del Mar de Galilea",
+   "que_paso": "Fue «su ciudad» durante la vida pública. Aquí Jesús enseñó en la sinagoga, curó a la suegra de Pedro y al paralítico que bajaron por el techo, llamó a Mateo desde su mesa de recaudador y pronunció el discurso del Pan de Vida.",
+   "referencias": "Mt 9,1 · Mc 1,21-34 · Mc 2,1-14 · Jn 6,24-69",
+   "versiculo": {
+    "texto": "Le respondió Simón Pedro: —Señor, ¿a quién iremos? Tú tienes palabras de vida eterna.",
+    "ref": "Jn 6,68",
+    "nota": "Al final del discurso del Pan de Vida, que Jesús pronunció en la sinagoga de Cafarnaúm (Jn 6,59)."
+   },
+   "historia": [
+    {
+     "a": "Siglo II a. C.",
+     "t": "Se funda el pueblo. En tiempos de Jesús es una gran aldea judía de frontera, con aduana, sobre la vía imperial que iba a Damasco."
+    },
+    {
+     "a": "Siglo IV",
+     "t": "La peregrina Egeria describe la casa de Pedro convertida en iglesia, con sus muros originales todavía en pie."
+    },
+    {
+     "a": "Siglo V",
+     "t": "Sobre la casa se construye una iglesia octogonal. También se levanta la gran sinagoga de piedra blanca."
+    },
+    {
+     "a": "1838 · 1866",
+     "t": "Edward Robinson describe las ruinas de la sinagoga; Charles Wilson identifica el lugar como Cafarnaúm."
+    },
+    {
+     "a": "1894",
+     "t": "Los franciscanos compran buena parte del terreno."
+    },
+    {
+     "a": "1968–1986",
+     "t": "Los franciscanos Virgilio Corbo y Stanislao Loffreda dirigen diecinueve campañas de excavación."
+    }
+   ],
+   "ver": [
+    {
+     "t": "La casa de Pedro",
+     "d": "Se ven a la vez tres capas: las casas del siglo I, la iglesia doméstica del siglo IV y el octógono del siglo V. La iglesia moderna, suspendida encima, deja verlas desde arriba."
+    },
+    {
+     "t": "La sinagoga",
+     "d": "De piedra caliza blanca y decoración muy fina. No es la del tiempo de Jesús; en sus cimientos se ve una base de basalto distinta del resto del edificio."
+    },
+    {
+     "t": "Las casas de basalto",
+     "d": "Calles y patios del pueblo que conoció Jesús, hechos con la piedra negra de la zona."
+    },
+    {
+     "t": "La iglesia ortodoxa",
+     "d": "Al este de la sinagoga, con sus cúpulas rojas, está la iglesia ortodoxa griega."
+    }
+   ],
+   "practico": "Se visita en una hora. Está a pocos minutos de Tabgha y del Primado, y se pueden hacer los tres en la misma mañana.",
+   "huella": {
+    "texto": "El 16 de marzo de 1994 visitó la casa de Pedro y la sinagoga, rezó el Credo y se encomendó a san Josemaría.",
+    "url": "https://opusdei.org/es/article/viaje-del-venerable-alvaro-del-portillo-a-tierra-santa-marzo-1994-los-ultimos-dias-de-su-vida/"
+   },
+   "fuentes": [
+    {
+     "t": "Vatican News: Capernaum, the town of Jesus",
+     "url": "https://www.vaticannews.va/en/church/news/2026-08/following-in-jesus-footsteps-capernaum-the-town-of-jesus.html"
+    },
+    {
+     "t": "HUJI: Capernaum, House of St. Peter",
+     "url": "https://dig.corps-cmhl.huji.ac.il/rep_church_full/15904"
+    },
+    {
+     "t": "Jewish Virtual Library: Capernaum",
+     "url": "https://www.jewishvirtuallibrary.org/capernaum"
+    },
+    {
+     "t": "HMdb: Archaeological ruins of Capharnaum",
+     "url": "https://www.hmdb.org/m.asp?m=139434"
+    },
+    {
+     "t": "Wikipedia: Capernaum",
+     "url": "https://en.wikipedia.org/wiki/Capernaum"
+    },
+    {
+     "t": "opusdei.org: Viaje del beato Álvaro del Portillo a Tierra Santa (marzo de 1994)",
+     "url": "https://opusdei.org/es/article/viaje-del-venerable-alvaro-del-portillo-a-tierra-santa-marzo-1994-los-ultimos-dias-de-su-vida/"
+    }
+   ]
   },
   {
    "id": "tabgha",
    "region": "galilea",
    "nombre": "Tabgha: Multiplicación de los panes",
-   "ubicacion": "Orilla norte del Mar de Galilea"
+   "ubicacion": "Orilla norte del Mar de Galilea",
+   "que_paso": "La tradición sitúa aquí la multiplicación de los panes y los peces: con cinco panes de cebada y dos peces, Jesús dio de comer a una multitud de unos cinco mil hombres, y sobraron doce cestos.",
+   "referencias": "Mt 14,13-21 · Mc 6,30-44 · Lc 9,10-17 · Jn 6,1-15",
+   "versiculo": {
+    "texto": "Jesús tomó los panes y, después de dar gracias, los repartió a los que estaban sentados, e igualmente les dio cuantos peces quisieron.",
+    "ref": "Jn 6,11"
+   },
+   "historia": [
+    {
+     "a": "Nombre",
+     "t": "Tabgha viene del griego Heptapegon: «siete fuentes»."
+    },
+    {
+     "a": "Siglo IV",
+     "t": "Se construye la primera iglesia del lugar."
+    },
+    {
+     "a": "Siglo V",
+     "t": "Una nueva iglesia bizantina, con suelos de mosaico de los más finos de Tierra Santa."
+    },
+    {
+     "a": "1982",
+     "t": "Los benedictinos alemanes consagran la iglesia actual sobre los cimientos bizantinos."
+    },
+    {
+     "a": "2015",
+     "t": "Un incendio provocado daña gravemente parte del complejo."
+    }
+   ],
+   "ver": [
+    {
+     "t": "El mosaico de los panes y los peces",
+     "d": "Delante del altar: una cesta con panes y dos peces. Es una de las imágenes más conocidas de Tierra Santa."
+    },
+    {
+     "t": "La roca",
+     "d": "Bajo el altar, la piedra que la tradición asocia al milagro."
+    },
+    {
+     "t": "Los mosaicos de aves",
+     "d": "En los suelos bizantinos aparecen aves y plantas, de gran finura."
+    }
+   ],
+   "rezar": [
+    {
+     "texto": "Cuando le recibas, dile: Señor, espero en Ti; te adoro, te amo, auméntame la fe. Sé el apoyo de mi debilidad, Tú, que te has quedado en la Eucaristía, inerme, para remediar la flaqueza de las criaturas.",
+     "fuente": "San Josemaría, Forja, 832",
+     "url": "https://escriva.org/es/forja/832/"
+    }
+   ],
+   "practico": "La iglesia es de los benedictinos y suele cerrar los domingos: conviene confirmar el horario. La iglesia del Primado está a pocos pasos.",
+   "huella": {
+    "texto": "El 16 de marzo de 1994 dejó su cruz y su rosario sobre la piedra que está bajo el altar de la Multiplicación.",
+    "url": "https://opusdei.org/es/article/viaje-del-venerable-alvaro-del-portillo-a-tierra-santa-marzo-1994-los-ultimos-dias-de-su-vida/"
+   },
+   "fuentes": [
+    {
+     "t": "Seetheholyland: Tabgha",
+     "url": "https://www.seetheholyland.net/tabgha/"
+    },
+    {
+     "t": "Lonely Planet: Church of the Multiplication",
+     "url": "https://www.lonelyplanet.com/points-of-interest/church-of-the-multiplication-of-the-loaves-fishes/1445295"
+    },
+    {
+     "t": "Jewish Virtual Library: Tabgha",
+     "url": "https://jewishvirtuallibrary.org/history-wing/ancient-jewish-history/miscellaneous/tabgha"
+    },
+    {
+     "t": "Wikipedia: Church of the Multiplication",
+     "url": "https://en.wikipedia.org/wiki/Church_of_the_Multiplication"
+    },
+    {
+     "t": "opusdei.org: Viaje del beato Álvaro del Portillo a Tierra Santa (marzo de 1994)",
+     "url": "https://opusdei.org/es/article/viaje-del-venerable-alvaro-del-portillo-a-tierra-santa-marzo-1994-los-ultimos-dias-de-su-vida/"
+    }
+   ]
   },
   {
    "id": "primado",
    "region": "galilea",
    "nombre": "Primado de Pedro",
-   "ubicacion": "Tabgha, Mar de Galilea"
+   "ubicacion": "Tabgha, Mar de Galilea",
+   "que_paso": "Después de resucitar, Jesús se aparece a los discípulos a orillas del lago tras una noche de pesca sin fruto. Les prepara el desayuno sobre unas brasas y pregunta tres veces a Pedro si lo quiere. Después le confía el cuidado de sus ovejas.",
+   "referencias": "Jn 21,1-19",
+   "versiculo": {
+    "texto": "—Señor, tú lo sabes todo. Tú sabes que te quiero. Le dijo Jesús: —Apacienta mis ovejas.",
+    "ref": "Jn 21,17"
+   },
+   "historia": [
+    {
+     "a": "Siglo IV",
+     "t": "Ya hay aquí una iglesia; parte de sus restos se conservan en la actual."
+    },
+    {
+     "a": "Cruzados",
+     "t": "El lugar se conoce como Mensa Christi, la mesa de Cristo."
+    },
+    {
+     "a": "1263",
+     "t": "La iglesia, que resistió más que ninguna otra de la zona, es destruida."
+    },
+    {
+     "a": "1933",
+     "t": "Los franciscanos construyen la capilla actual, de basalto negro."
+    },
+    {
+     "a": "1964 · 2000",
+     "t": "La visitan los papas Pablo VI y Juan Pablo II."
+    }
+   ],
+   "ver": [
+    {
+     "t": "La Mensa Christi",
+     "d": "La roca de piedra caliza ante el altar, venerada como la mesa donde Jesús preparó el desayuno."
+    },
+    {
+     "t": "La orilla",
+     "d": "La capilla está en la playa de Tabgha, junto al agua: el mismo escenario del relato."
+    },
+    {
+     "t": "La escultura",
+     "d": "Junto a la capilla, Jesús confiando a Pedro sus ovejas."
+    }
+   ],
+   "rezar": [
+    {
+     "texto": "Domine, tu omnia nosti, tu scis quia amo te! —Señor, tú lo sabes todo, tú sabes que te quiero.",
+     "fuente": "Jaculatoria que repetía san Josemaría (Jn 21,17), según el Diccionario de san Josemaría",
+     "url": "https://opusdei.org/pt-br/article/jaculatorias/"
+    }
+   ],
+   "practico": "Está a pocos pasos de la iglesia de la Multiplicación. Buen sitio para leer Jn 21 sentado en la orilla.",
+   "fuentes": [
+    {
+     "t": "Wikipedia: Church of the Primacy of Saint Peter",
+     "url": "https://en.wikipedia.org/wiki/Church_of_the_Primacy_of_Saint_Peter"
+    },
+    {
+     "t": "Seetheholyland: Tabgha",
+     "url": "https://www.seetheholyland.net/tabgha/"
+    },
+    {
+     "t": "History Hit: Church of the Primacy of St. Peter",
+     "url": "https://www.historyhit.com/locations/church-of-the-primacy-of-st-peter/"
+    },
+    {
+     "t": "opusdei.org: Jaculatórias (Diccionario de san Josemaría)",
+     "url": "https://opusdei.org/pt-br/article/jaculatorias/"
+    }
+   ]
   },
   {
    "id": "bienaventuranzas",
    "region": "galilea",
    "nombre": "Monte de las Bienaventuranzas",
-   "ubicacion": "Sobre Tabgha, Mar de Galilea"
+   "ubicacion": "Sobre Tabgha, Mar de Galilea",
+   "que_paso": "En una colina sobre el lago, la tradición sitúa el Sermón de la Montaña: Jesús se sienta, se le acercan sus discípulos y les enseña las Bienaventuranzas.",
+   "referencias": "Mt 5,1-12 · Mt 5–7",
+   "versiculo": {
+    "texto": "Bienaventurados los limpios de corazón, porque verán a Dios. Bienaventurados los pacíficos, porque serán llamados hijos de Dios.",
+    "ref": "Mt 5,8-9"
+   },
+   "historia": [
+    {
+     "a": "1938",
+     "t": "Se construye la iglesia actual, obra de Antonio Barluzzi, en la cima de la colina."
+    },
+    {
+     "a": "Hoy",
+     "t": "La cuida la Asociación Nacional para Socorrer a los Misioneros Italianos (ANSMI)."
+    }
+   ],
+   "ver": [
+    {
+     "t": "El octógono",
+     "d": "La planta tiene ocho lados, uno por cada bienaventuranza."
+    },
+    {
+     "t": "La cúpula",
+     "d": "Estilo neobizantino: mármol en las paredes bajas y mosaico dorado en la cúpula."
+    },
+    {
+     "t": "La vista sobre el lago",
+     "d": "Desde los jardines se ve buena parte del Mar de Galilea: el mismo paisaje que tenían delante quienes escuchaban a Jesús."
+    }
+   ],
+   "rezar": [
+    {
+     "texto": "Tarea del cristiano: ahogar el mal en abundancia de bien.…",
+     "fuente": "San Josemaría, Surco, 864 · sobre «Bienaventurados los pacíficos»",
+     "url": "https://escriva.org/es/surco/864/"
+    }
+   ],
+   "practico": "Los jardines invitan a quedarse: buen lugar para leer despacio Mt 5–7 mirando el lago.",
+   "huella": {
+    "texto": "El 16 de marzo de 1994 rezó y celebró la Misa en el altar mayor, y después se quedó contemplando el lago.",
+    "url": "https://opusdei.org/es/article/viaje-del-venerable-alvaro-del-portillo-a-tierra-santa-marzo-1994-los-ultimos-dias-de-su-vida/"
+   },
+   "fuentes": [
+    {
+     "t": "Wikipedia: Church of the Beatitudes",
+     "url": "https://en.wikipedia.org/wiki/Church_of_the_Beatitudes"
+    },
+    {
+     "t": "Embajada de Israel: Pilgrimage",
+     "url": "https://embassies.gov.il/ABUJA/Pages/Pilgrimage.aspx"
+    },
+    {
+     "t": "opusdei.org: Las Bienaventuranzas (textos de san Josemaría)",
+     "url": "https://opusdei.org/es-es/article/las-bienaventuranzas/"
+    },
+    {
+     "t": "opusdei.org: Viaje del beato Álvaro del Portillo a Tierra Santa (marzo de 1994)",
+     "url": "https://opusdei.org/es/article/viaje-del-venerable-alvaro-del-portillo-a-tierra-santa-marzo-1994-los-ultimos-dias-de-su-vida/"
+    }
+   ]
   },
   {
    "id": "magdala",
    "region": "galilea",
    "nombre": "Magdala",
-   "ubicacion": "Orilla occidental del Mar de Galilea"
+   "ubicacion": "Orilla occidental del Mar de Galilea",
+   "que_paso": "Magdala es la ciudad de María Magdalena, que seguía a Jesús con los Doce y lo encontró resucitado junto al sepulcro. Jesús recorría Galilea enseñando en las sinagogas, y es muy probable que predicara en la de este pueblo.",
+   "referencias": "Lc 8,1-3 · Mt 4,23 · Jn 20,11-18",
+   "versiculo": {
+    "texto": "Le acompañaban los doce y algunas mujeres que habían sido libradas de espíritus malignos y de enfermedades: María, llamada Magdalena, de la que habían salido siete demonios…",
+    "ref": "Lc 8,1-2"
+   },
+   "historia": [
+    {
+     "a": "Siglo I",
+     "t": "Magdala es un pueblo judío de pescadores en la orilla occidental del lago, al pie del monte Arbel."
+    },
+    {
+     "a": "2009",
+     "t": "Al empezar las obras de un centro de peregrinos aparece una sinagoga de la época del Segundo Templo, una de las muy pocas conocidas de ese tiempo."
+    },
+    {
+     "a": "Hoy",
+     "t": "El parque arqueológico se visita junto con Duc in Altum, un centro de oración moderno con varias capillas."
+    }
+   ],
+   "ver": [
+    {
+     "t": "La sinagoga",
+     "d": "La sala principal tiene unos 120 m² y bancos de piedra junto a las paredes decoradas."
+    },
+    {
+     "t": "La piedra de Magdala",
+     "d": "Un bloque de piedra tallada hallado en la sinagoga, con una de las representaciones más antiguas de la menorá, el candelabro de siete brazos."
+    },
+    {
+     "t": "Duc in Altum",
+     "d": "El altar tiene forma de barca y, por el ventanal, parece flotar sobre el lago."
+    },
+    {
+     "t": "El atrio de las mujeres",
+     "d": "Un suelo de mosaico moderno que reproduce motivos de la sinagoga."
+    },
+    {
+     "t": "La capilla del Encuentro",
+     "d": "Construida sobre el pavimento del puerto del siglo I, con bancos que recuerdan los de la sinagoga."
+    }
+   ],
+   "rezar": [
+    {
+     "texto": "…Se apareció a su Madre Santísima. —Se apareció a María de Magdala, que está loca de amor. —Y a Pedro y a los demás Apóstoles.…",
+     "fuente": "San Josemaría, Santo Rosario, 1º misterio glorioso",
+     "url": "https://escriva.org/es/santo-rosario/11/"
+    }
+   ],
+   "practico": "Está a unos minutos del kibutz Ginosar: se puede combinar con la visita a la barca de Galilea.",
+   "fuentes": [
+    {
+     "t": "World History Encyclopedia: The Archaeological Excavations at Magdala",
+     "url": "https://worldhistory.org/article/1219"
+    },
+    {
+     "t": "Bible and Interpretation: Magdala's Stone of Contention",
+     "url": "https://bibleinterp.arizona.edu/articles/magdalas-stone-contention"
+    },
+    {
+     "t": "All Israel News: Oldest known menorah image marks Magdala synagogue",
+     "url": "https://allisraelnews.com/oldest-known-menorah-image-marks-magdala-synagogue"
+    },
+    {
+     "t": "Jerusalem Post: The spirit moved them",
+     "url": "https://www.jpost.com/metro/the-spirit-moved-them-378735"
+    }
+   ]
   },
   {
    "id": "cesarea",
    "region": "galilea",
    "nombre": "Cesarea de Filipo",
-   "ubicacion": "Banias, al pie del Monte Hermón"
+   "ubicacion": "Banias, al pie del Monte Hermón",
+   "que_paso": "En la región de Cesarea de Filipo, Jesús pregunta a sus discípulos quién dicen que es él. Pedro lo confiesa como el Cristo, el Hijo de Dios vivo, y Jesús le promete que sobre él edificará su Iglesia.",
+   "referencias": "Mt 16,13-20 · Mc 8,27-30",
+   "versiculo": {
+    "texto": "Respondió Simón Pedro: —Tú eres el Cristo, el Hijo de Dios vivo.",
+    "ref": "Mt 16,16"
+   },
+   "historia": [
+    {
+     "a": "Antes de Grecia",
+     "t": "El manantial era un santuario de Baal, al pie del Hermón."
+    },
+    {
+     "a": "Época helenística",
+     "t": "La cueva se dedica al dios Pan; de ahí el nombre de Paneas, hoy Banias."
+    },
+    {
+     "a": "Herodes el Grande",
+     "t": "Construye junto a la cueva un templo dedicado al emperador Augusto."
+    },
+    {
+     "a": "2–1 a. C.",
+     "t": "Su hijo Filipo el tetrarca funda aquí su capital y la llama Cesarea, en honor del César; se la conoce como Cesarea de Filipo."
+    },
+    {
+     "a": "61",
+     "t": "Agripa II la amplía y la rebautiza Neronias."
+    }
+   ],
+   "ver": [
+    {
+     "t": "La gruta de Pan",
+     "d": "Una gran cueva al pie de un acantilado, con nichos tallados para estatuas. Ante ella se alzaban los templos."
+    },
+    {
+     "t": "El manantial",
+     "d": "Da origen al río Banias, uno de los principales afluentes del Jordán. Los terremotos desplazaron la salida del agua más abajo."
+    },
+    {
+     "t": "El contraste",
+     "d": "Ante una roca llena de templos paganos, Pedro confiesa a Cristo y recibe el nombre de «piedra»."
+    }
+   ],
+   "rezar": [
+    {
+     "texto": "Tu más grande amor, tu mayor estima, tu más honda veneración, tu obediencia más rendida, tu mayor afecto ha de ser también para el Vice-Cristo en la tierra, para el Papa. Hemos de pensar los católicos que, después de Dios y de nuestra Madre la Virgen Santísima, en la jerarquía del amor y de la autoridad, viene el Santo Padre.",
+     "fuente": "San Josemaría, Forja, 135",
+     "url": "https://escriva.org/es/forja/135/"
+    }
+   ],
+   "practico": "Queda en el extremo norte, al pie del Hermón y lejos del lago: conviene reservarle medio día. Buen lugar para rezar por el Papa.",
+   "fuentes": [
+    {
+     "t": "Bible History Daily: Excavating Banias",
+     "url": "https://www.biblicalarchaeology.org/daily/ancient-cultures/ancient-israel/excavating-banias/"
+    },
+    {
+     "t": "Notre Dame: Caesarea Philippi",
+     "url": "https://faith.nd.edu/caesarea-philippi/"
+    },
+    {
+     "t": "Ministerio de Exteriores de Israel: Banyas, Cult Center of the God Pan",
+     "url": "https://embassies.gov.il/MFA/IsraelExperience/history/Pages/Archaeological Sites in Israel - Banyas- Cult Cent.aspx"
+    },
+    {
+     "t": "Wikipedia: Banias",
+     "url": "https://en.wikipedia.org/wiki/Banias"
+    }
+   ]
   }
  ]
 }
