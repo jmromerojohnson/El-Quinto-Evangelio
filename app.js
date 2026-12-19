@@ -538,7 +538,14 @@ load().then(() => {
   addEventListener("offline", syncUI);
   document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible") runSync(); });
   if ("serviceWorker" in navigator) {
-    navigator.serviceWorker.register("sw.js").then(() => navigator.serviceWorker.ready).then(() => {
+    // Cuando llega una versión nueva de la app, recarga una vez (salvo que esté escribiendo)
+    const hadCtrl = !!navigator.serviceWorker.controller;
+    navigator.serviceWorker.addEventListener("controllerchange", () => {
+      if (!hadCtrl || sessionStorage.getItem("qe.upd")) return;
+      if (document.activeElement?.id === "note") return;
+      sessionStorage.setItem("qe.upd", "1"); location.reload();
+    });
+    navigator.serviceWorker.register("sw.js", { updateViaCache: "none" }).then(() => navigator.serviceWorker.ready).then(() => {
       // Guarda las miniaturas en segundo plano para que la portada y la lista funcionen sin internet
       const go = () => allMed().forEach((u, k) => setTimeout(() => fetch(u).catch(() => {}), k * 40));
       ("requestIdleCallback" in window) ? requestIdleCallback(go) : setTimeout(go, 3000);

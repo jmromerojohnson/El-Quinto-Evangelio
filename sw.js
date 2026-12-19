@@ -1,5 +1,5 @@
 /* Service worker: la app funciona sin internet */
-const SHELL = "qe-shell-v5";
+const SHELL = "qe-shell-v6";
 const FOTOS = "qe-fotos";
 const SHELL_FILES = [
   "./", "index.html", "app.css", "app.js", "manifest.webmanifest",
@@ -11,7 +11,7 @@ const SHELL_FILES = [
 ];
 
 self.addEventListener("install", e => {
-  e.waitUntil(caches.open(SHELL).then(c => c.addAll(SHELL_FILES)).then(() => self.skipWaiting()));
+  e.waitUntil(caches.open(SHELL).then(c => c.addAll(SHELL_FILES.map(u => new Request(u, { cache: "reload" })))).then(() => self.skipWaiting()));
 });
 
 self.addEventListener("activate", e => {
@@ -39,7 +39,7 @@ self.addEventListener("fetch", e => {
 
   // Resto: red primero (para recibir actualizaciones) y, sin señal, lo guardado
   e.respondWith(
-    fetch(req).then(res => {
+    fetch(url.href, { cache: "no-cache", credentials: "same-origin" }).then(res => {
       if (res.ok) { const copy = res.clone(); caches.open(SHELL).then(c => c.put(req, copy)); }
       return res;
     }).catch(async () => (await caches.match(req, { ignoreSearch: true })) || (req.mode === "navigate" ? caches.match("index.html") : Response.error()))
