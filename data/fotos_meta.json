@@ -1,0 +1,2251 @@
+{
+ "santo-sepulcro": [
+  {
+   "f": "fotos/santo-sepulcro/01.jpg",
+   "m": "fotos/santo-sepulcro/01-m.jpg",
+   "titulo": "Jerusalem Holy Sepulchre BW 22.JPG",
+   "autor": "Berthold Werner",
+   "licencia": "CC BY-SA 3.0",
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Jerusalem_Holy_Sepulchre_BW_22.JPG",
+   "w": 1280,
+   "h": 1920
+  },
+  {
+   "f": "fotos/santo-sepulcro/02.jpg",
+   "m": "fotos/santo-sepulcro/02-m.jpg",
+   "titulo": "Jerusalem Holy Sepulchre BW 19.JPG",
+   "autor": "Berthold Werner",
+   "licencia": "CC BY-SA 3.0",
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Jerusalem_Holy_Sepulchre_BW_19.JPG",
+   "w": 1280,
+   "h": 1080
+  },
+  {
+   "f": "fotos/santo-sepulcro/03.jpg",
+   "m": "fotos/santo-sepulcro/03-m.jpg",
+   "titulo": "Church of the Holy Sepulchre, Jerusalem 2018 04.jpg",
+   "autor": "Montanabw",
+   "licencia": "CC BY-SA 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Church_of_the_Holy_Sepulchre,_Jerusalem_2018_04.jpg",
+   "w": 1280,
+   "h": 1707
+  },
+  {
+   "f": "fotos/santo-sepulcro/04.jpg",
+   "m": "fotos/santo-sepulcro/04-m.jpg",
+   "titulo": "Church of the Holy Sepulchre by Gerd Eichmann (cropped).jpg",
+   "autor": "Gerd Eichmann",
+   "licencia": "CC BY-SA 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Church_of_the_Holy_Sepulchre_by_Gerd_Eichmann_(cropped).jpg",
+   "w": 1280,
+   "h": 834
+  },
+  {
+   "f": "fotos/santo-sepulcro/05.jpg",
+   "m": "fotos/santo-sepulcro/05-m.jpg",
+   "titulo": "Holy Land 2016 P0928 Church of the Holy Sepulchre Aedicule exterior.jpg",
+   "autor": "Fallaner",
+   "licencia": "CC BY-SA 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Holy_Land_2016_P0928_Church_of_the_Holy_Sepulchre_Aedicule_exterior.jpg",
+   "w": 1280,
+   "h": 1920
+  },
+  {
+   "f": "fotos/santo-sepulcro/06.jpg",
+   "m": "fotos/santo-sepulcro/06-m.jpg",
+   "titulo": "Holy Land 2016 P0929 Church of the Holy Sepulchre Aedicule interior.jpg",
+   "autor": "Fallaner",
+   "licencia": "CC BY-SA 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Holy_Land_2016_P0929_Church_of_the_Holy_Sepulchre_Aedicule_interior.jpg",
+   "w": 1280,
+   "h": 853
+  },
+  {
+   "f": "fotos/santo-sepulcro/07.jpg",
+   "m": "fotos/santo-sepulcro/07-m.jpg",
+   "titulo": "Holy Land 2016 P1020 Church of the Holy Sepulchre Aedicule entrance.jpg",
+   "autor": "Fallaner",
+   "licencia": "CC BY-SA 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Holy_Land_2016_P1020_Church_of_the_Holy_Sepulchre_Aedicule_entrance.jpg",
+   "w": 1280,
+   "h": 1707
+  },
+  {
+   "f": "fotos/santo-sepulcro/08.jpg",
+   "m": "fotos/santo-sepulcro/08-m.jpg",
+   "titulo": "Holy Land 2016 P1022 Church of the Holy Sepulchre Aedicule entrance.jpg",
+   "autor": "Fallaner",
+   "licencia": "CC BY-SA 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Holy_Land_2016_P1022_Church_of_the_Holy_Sepulchre_Aedicule_entrance.jpg",
+   "w": 1280,
+   "h": 1707
+  },
+  {
+   "f": "fotos/santo-sepulcro/09.jpg",
+   "m": "fotos/santo-sepulcro/09-m.jpg",
+   "titulo": "Holy Land 2016 P0588 Adams Chapel Golgotha Stone.jpg",
+   "autor": "Fallaner",
+   "licencia": "CC BY-SA 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Holy_Land_2016_P0588_Adams_Chapel_Golgotha_Stone.jpg",
+   "w": 1280,
+   "h": 853
+  },
+  {
+   "f": "fotos/santo-sepulcro/10.jpg",
+   "m": "fotos/santo-sepulcro/10-m.jpg",
+   "titulo": "Golgotha, Church of the Holy Sepulchre, Jerusalem5.jpg",
+   "autor": "Diego Delso",
+   "licencia": "CC BY-SA 3.0",
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Golgotha,_Church_of_the_Holy_Sepulchre,_Jerusalem5.jpg",
+   "w": 1280,
+   "h": 1920
+  },
+  {
+   "f": "fotos/santo-sepulcro/11.jpg",
+   "m": "fotos/santo-sepulcro/11-m.jpg",
+   "titulo": "Church of the Holy Sepulchre (10804715034).jpg",
+   "autor": "Jorge Láscar from Australia",
+   "licencia": "CC BY 2.0",
+   "licencia_url": "https://creativecommons.org/licenses/by/2.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Church_of_the_Holy_Sepulchre_(10804715034).jpg",
+   "w": 1280,
+   "h": 850
+  }
+ ],
+ "via-dolorosa": [
+  {
+   "f": "fotos/via-dolorosa/01.jpg",
+   "m": "fotos/via-dolorosa/01-m.jpg",
+   "titulo": "Jerusalem-Via dolorosa-08-Seitentreppe-2010-gje.jpg",
+   "autor": "Gerd Eichmann",
+   "licencia": "CC BY-SA 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Jerusalem-Via_dolorosa-08-Seitentreppe-2010-gje.jpg",
+   "w": 1280,
+   "h": 1920
+  },
+  {
+   "f": "fotos/via-dolorosa/02.jpg",
+   "m": "fotos/via-dolorosa/02-m.jpg",
+   "titulo": "Via Dolorosa, Jerusalem, 01.jpg",
+   "autor": "Hoshvilim",
+   "licencia": "CC BY-SA 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Via_Dolorosa,_Jerusalem,_01.jpg",
+   "w": 1280,
+   "h": 1707
+  },
+  {
+   "f": "fotos/via-dolorosa/03.jpg",
+   "m": "fotos/via-dolorosa/03-m.jpg",
+   "titulo": "Via Dolorosa, Jerusalem 11.jpg",
+   "autor": "Hoshvilim",
+   "licencia": "CC BY-SA 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Via_Dolorosa,_Jerusalem_11.jpg",
+   "w": 1280,
+   "h": 960
+  },
+  {
+   "f": "fotos/via-dolorosa/04.jpg",
+   "m": "fotos/via-dolorosa/04-m.jpg",
+   "titulo": "Via Dolorosa Jerusalem (1).jpg",
+   "autor": "Radosław Botev",
+   "licencia": "CC BY 3.0 pl",
+   "licencia_url": "https://creativecommons.org/licenses/by/3.0/pl/deed.en",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Via_Dolorosa_Jerusalem_(1).jpg",
+   "w": 1280,
+   "h": 960
+  },
+  {
+   "f": "fotos/via-dolorosa/05.jpg",
+   "m": "fotos/via-dolorosa/05-m.jpg",
+   "titulo": "Chapel in 4th Station (Via Dolorosa).JPG",
+   "autor": "Anton 17",
+   "licencia": "CC BY-SA 3.0",
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Chapel_in_4th_Station_(Via_Dolorosa).JPG",
+   "w": 1280,
+   "h": 2003
+  },
+  {
+   "f": "fotos/via-dolorosa/06.jpg",
+   "m": "fotos/via-dolorosa/06-m.jpg",
+   "titulo": "The Ecce Homo arch, a triple-arched gateway, built by Hadrian, as an entrance to the eastern Forum of Aelia Capitolina, via Dolorosa, Jerusalem (15019732403).jpg",
+   "autor": "Carole Raddato from FRANKFURT, Germany",
+   "licencia": "CC BY-SA 2.0",
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:The_Ecce_Homo_arch,_a_triple-arched_gateway,_built_by_Hadrian,_as_an_entrance_to_the_eastern_Forum_of_Aelia_Capitolina,_via_Dolorosa,_Jerusalem_(15019732403).jpg",
+   "w": 1280,
+   "h": 1933
+  },
+  {
+   "f": "fotos/via-dolorosa/07.jpg",
+   "m": "fotos/via-dolorosa/07-m.jpg",
+   "titulo": "Jerusalem Ecce Homo bow BW 2010-09-24 11-01-31.jpg",
+   "autor": "Berthold Werner",
+   "licencia": "CC BY-SA 3.0",
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Jerusalem_Ecce_Homo_bow_BW_2010-09-24_11-01-31.jpg",
+   "w": 1280,
+   "h": 1912
+  },
+  {
+   "f": "fotos/via-dolorosa/08.jpg",
+   "m": "fotos/via-dolorosa/08-m.jpg",
+   "titulo": "Lithostrothos-unter-ecce-homo-konvent.jpg",
+   "autor": "Mboesch",
+   "licencia": "CC BY-SA 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Lithostrothos-unter-ecce-homo-konvent.jpg",
+   "w": 1280,
+   "h": 853
+  },
+  {
+   "f": "fotos/via-dolorosa/09.jpg",
+   "m": "fotos/via-dolorosa/09-m.jpg",
+   "titulo": "Holy Land 2019 (1) P156 Jerusalem Convent of the Sisters of Zion Museum Lithostrotos.jpg",
+   "autor": "Fallaner",
+   "licencia": "CC BY-SA 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Holy_Land_2019_(1)_P156_Jerusalem_Convent_of_the_Sisters_of_Zion_Museum_Lithostrotos.jpg",
+   "w": 1280,
+   "h": 960
+  }
+ ],
+ "cenaculo": [
+  {
+   "f": "fotos/cenaculo/01.jpg",
+   "m": "fotos/cenaculo/01-m.jpg",
+   "titulo": "The Cenacle (Jerusalem, Israël 2013) (8683269708).jpg",
+   "autor": "Paul Arps from The Netherlands",
+   "licencia": "CC BY 2.0",
+   "licencia_url": "https://creativecommons.org/licenses/by/2.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:The_Cenacle_(Jerusalem,_Isra%C3%ABl_2013)_(8683269708).jpg",
+   "w": 1200,
+   "h": 900
+  },
+  {
+   "f": "fotos/cenaculo/02.jpg",
+   "m": "fotos/cenaculo/02-m.jpg",
+   "titulo": "Abendmahlssahl Cenacle (Jerusalem) (03).jpg",
+   "autor": "Chris06",
+   "licencia": "CC BY-SA 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Abendmahlssahl_Cenacle_(Jerusalem)_(03).jpg",
+   "w": 1280,
+   "h": 960
+  },
+  {
+   "f": "fotos/cenaculo/03.jpg",
+   "m": "fotos/cenaculo/03-m.jpg",
+   "titulo": "PikiWiki Israel 73793 mount zion jerusalem.jpg",
+   "autor": "אושרה דיין",
+   "licencia": "CC BY 2.5",
+   "licencia_url": "https://creativecommons.org/licenses/by/2.5",
+   "fuente": "https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_73793_mount_zion_jerusalem.jpg",
+   "w": 1280,
+   "h": 815
+  },
+  {
+   "f": "fotos/cenaculo/04.jpg",
+   "m": "fotos/cenaculo/04-m.jpg",
+   "titulo": "108802 the last supper room - mount zion PikiWiki Israel.jpg",
+   "autor": "שלמה רודד",
+   "licencia": "CC BY 2.5",
+   "licencia_url": "https://creativecommons.org/licenses/by/2.5",
+   "fuente": "https://commons.wikimedia.org/wiki/File:108802_the_last_supper_room_-_mount_zion_PikiWiki_Israel.jpg",
+   "w": 1280,
+   "h": 960
+  },
+  {
+   "f": "fotos/cenaculo/05.jpg",
+   "m": "fotos/cenaculo/05-m.jpg",
+   "titulo": "108805 the last supper room - mount zion PikiWiki Israel.jpg",
+   "autor": "שלמה רודד",
+   "licencia": "CC BY 2.5",
+   "licencia_url": "https://creativecommons.org/licenses/by/2.5",
+   "fuente": "https://commons.wikimedia.org/wiki/File:108805_the_last_supper_room_-_mount_zion_PikiWiki_Israel.jpg",
+   "w": 1280,
+   "h": 960
+  }
+ ],
+ "dormicion": [
+  {
+   "f": "fotos/dormicion/01.jpg",
+   "m": "fotos/dormicion/01-m.jpg",
+   "titulo": "ISR-2015-Jerusalem-Dormition Abbey.jpg",
+   "autor": "Godot13",
+   "licencia": "CC BY-SA 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:ISR-2015-Jerusalem-Dormition_Abbey.jpg",
+   "w": 1280,
+   "h": 961
+  },
+  {
+   "f": "fotos/dormicion/02.jpg",
+   "m": "fotos/dormicion/02-m.jpg",
+   "titulo": "400.Abbey of Dormition of Virgin Mary.Jerusalem.jpg",
+   "autor": "Oleg Moro",
+   "licencia": "CC BY-SA 3.0",
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:400.Abbey_of_Dormition_of_Virgin_Mary.Jerusalem.jpg",
+   "w": 1280,
+   "h": 1924
+  },
+  {
+   "f": "fotos/dormicion/03.jpg",
+   "m": "fotos/dormicion/03-m.jpg",
+   "titulo": "Abbey of the Dormition כנסיית הדורמיציון.jpg",
+   "autor": "Amit Rush",
+   "licencia": "CC BY-SA 3.0",
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Abbey_of_the_Dormition_%D7%9B%D7%A0%D7%A1%D7%99%D7%99%D7%AA_%D7%94%D7%93%D7%95%D7%A8%D7%9E%D7%99%D7%A6%D7%99%D7%95%D7%9F.jpg",
+   "w": 1280,
+   "h": 1707
+  },
+  {
+   "f": "fotos/dormicion/04.jpg",
+   "m": "fotos/dormicion/04-m.jpg",
+   "titulo": "Dormition Abbey Jerusalem Israel-11 (33424533511).jpg",
+   "autor": "Gary Bembridge from London, UK",
+   "licencia": "CC BY 2.0",
+   "licencia_url": "https://creativecommons.org/licenses/by/2.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Dormition_Abbey_Jerusalem_Israel-11_(33424533511).jpg",
+   "w": 1280,
+   "h": 1920
+  },
+  {
+   "f": "fotos/dormicion/05.jpg",
+   "m": "fotos/dormicion/05-m.jpg",
+   "titulo": "ISRAEL, Jerusalem, Abbey of Dormition of Virgin Mary (Mount Zion); DI is 1-3000-802 (6).JPG",
+   "autor": "Britchi Mirela",
+   "licencia": "CC BY-SA 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:ISRAEL,_Jerusalem,_Abbey_of_Dormition_of_Virgin_Mary_(Mount_Zion);_DI_is_1-3000-802_(6).JPG",
+   "w": 1280,
+   "h": 960
+  },
+  {
+   "f": "fotos/dormicion/06.jpg",
+   "m": "fotos/dormicion/06-m.jpg",
+   "titulo": "Jerusalem-Dormitio-16-Kirche-Apsismosaik-2010-gje.jpg",
+   "autor": "Gerd Eichmann",
+   "licencia": "CC BY-SA 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Jerusalem-Dormitio-16-Kirche-Apsismosaik-2010-gje.jpg",
+   "w": 1280,
+   "h": 853
+  },
+  {
+   "f": "fotos/dormicion/07.jpg",
+   "m": "fotos/dormicion/07-m.jpg",
+   "titulo": "Dormition Church Hungarian Chapel.jpg",
+   "autor": "Ramirez HUN",
+   "licencia": "CC BY-SA 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Dormition_Church_Hungarian_Chapel.jpg",
+   "w": 1280,
+   "h": 1948
+  }
+ ],
+ "gallicantu": [
+  {
+   "f": "fotos/gallicantu/01.jpg",
+   "m": "fotos/gallicantu/01-m.jpg",
+   "titulo": "Gallicantu Peter's Church.JPG",
+   "autor": "Anton 17",
+   "licencia": "CC BY-SA 3.0",
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Gallicantu_Peter%27s_Church.JPG",
+   "w": 1280,
+   "h": 852
+  },
+  {
+   "f": "fotos/gallicantu/02.jpg",
+   "m": "fotos/gallicantu/02-m.jpg",
+   "titulo": "Engraved work at Gallicantu Peter's Church.JPG",
+   "autor": "Anton 17",
+   "licencia": "CC BY-SA 3.0",
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Engraved_work_at_Gallicantu_Peter%27s_Church.JPG",
+   "w": 1280,
+   "h": 803
+  },
+  {
+   "f": "fotos/gallicantu/03.jpg",
+   "m": "fotos/gallicantu/03-m.jpg",
+   "titulo": "Holy Land 2016 P0093 Saint Peter in Gallicantu crypt.jpg",
+   "autor": "Fallaner",
+   "licencia": "CC BY-SA 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Holy_Land_2016_P0093_Saint_Peter_in_Gallicantu_crypt.jpg",
+   "w": 1280,
+   "h": 853
+  },
+  {
+   "f": "fotos/gallicantu/04.jpg",
+   "m": "fotos/gallicantu/04-m.jpg",
+   "titulo": "Holy Land 2016 P0096 Saint Peter in Gallicantu archaeological site.jpg",
+   "autor": "Fallaner",
+   "licencia": "CC BY-SA 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Holy_Land_2016_P0096_Saint_Peter_in_Gallicantu_archaeological_site.jpg",
+   "w": 1280,
+   "h": 853
+  },
+  {
+   "f": "fotos/gallicantu/05.jpg",
+   "m": "fotos/gallicantu/05-m.jpg",
+   "titulo": "Saint Peter in Gallicantu (9198076449).jpg",
+   "autor": "someone10x",
+   "licencia": "CC BY 2.0",
+   "licencia_url": "https://creativecommons.org/licenses/by/2.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Saint_Peter_in_Gallicantu_(9198076449).jpg",
+   "w": 1280,
+   "h": 960
+  },
+  {
+   "f": "fotos/gallicantu/06.jpg",
+   "m": "fotos/gallicantu/06-m.jpg",
+   "titulo": "Engraved art work at Gallicantu Peter's Church.JPG",
+   "autor": "Anton 17",
+   "licencia": "CC BY-SA 3.0",
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Engraved_art_work_at_Gallicantu_Peter%27s_Church.JPG",
+   "w": 1280,
+   "h": 1536
+  },
+  {
+   "f": "fotos/gallicantu/07.jpg",
+   "m": "fotos/gallicantu/07-m.jpg",
+   "titulo": "Jerusalem Saint Peter in Gallicantu model of the Byzantine city.jpg",
+   "autor": "Utilisateur:Djampa - User:Djampa",
+   "licencia": "CC BY-SA 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Jerusalem_Saint_Peter_in_Gallicantu_model_of_the_Byzantine_city.jpg",
+   "w": 1280,
+   "h": 960
+  }
+ ],
+ "getsemani": [
+  {
+   "f": "fotos/getsemani/01.jpg",
+   "m": "fotos/getsemani/01-m.jpg",
+   "titulo": "Church of all Nations.jpg",
+   "autor": "Karsten Müller, User Etc. gamma on de.wikipedia",
+   "licencia": "Public domain",
+   "licencia_url": "",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Church_of_all_Nations.jpg",
+   "w": 1280,
+   "h": 960
+  },
+  {
+   "f": "fotos/getsemani/02.jpg",
+   "m": "fotos/getsemani/02-m.jpg",
+   "titulo": "Church of All Nations at Gethsemane, Jerusalem (side).JPG",
+   "autor": "Danny Lyulev",
+   "licencia": "CC BY-SA 3.0",
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Church_of_All_Nations_at_Gethsemane,_Jerusalem_(side).JPG",
+   "w": 1280,
+   "h": 1707
+  },
+  {
+   "f": "fotos/getsemani/03.jpg",
+   "m": "fotos/getsemani/03-m.jpg",
+   "titulo": "Clergy at Church of All Nations in Jerusalem -- 5 February 2011.jpg",
+   "autor": "jimmyweee",
+   "licencia": "CC BY 2.0",
+   "licencia_url": "https://creativecommons.org/licenses/by/2.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Clergy_at_Church_of_All_Nations_in_Jerusalem_--_5_February_2011.jpg",
+   "w": 1280,
+   "h": 853
+  },
+  {
+   "f": "fotos/getsemani/04.jpg",
+   "m": "fotos/getsemani/04-m.jpg",
+   "titulo": "Olive trees in the traditional garden of Gethsemane (6409564287).jpg",
+   "autor": "Ian Scott",
+   "licencia": "CC BY-SA 2.0",
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Olive_trees_in_the_traditional_garden_of_Gethsemane_(6409564287).jpg",
+   "w": 1280,
+   "h": 960
+  },
+  {
+   "f": "fotos/getsemani/05.jpg",
+   "m": "fotos/getsemani/05-m.jpg",
+   "titulo": "Olive trees in the traditional garden of Gethsemane (6409539051).jpg",
+   "autor": "Ian Scott",
+   "licencia": "CC BY-SA 2.0",
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Olive_trees_in_the_traditional_garden_of_Gethsemane_(6409539051).jpg",
+   "w": 1280,
+   "h": 960
+  },
+  {
+   "f": "fotos/getsemani/06.jpg",
+   "m": "fotos/getsemani/06-m.jpg",
+   "titulo": "Church of All Nations, Jerusalem 2010 5.jpg",
+   "autor": "Wknight94 talk",
+   "licencia": "CC BY-SA 3.0",
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Church_of_All_Nations,_Jerusalem_2010_5.jpg",
+   "w": 1280,
+   "h": 1920
+  },
+  {
+   "f": "fotos/getsemani/07.jpg",
+   "m": "fotos/getsemani/07-m.jpg",
+   "titulo": "Church of All Nations, Jerusalem 2010 6.jpg",
+   "autor": "Wknight94 talk",
+   "licencia": "CC BY-SA 3.0",
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Church_of_All_Nations,_Jerusalem_2010_6.jpg",
+   "w": 1280,
+   "h": 853
+  },
+  {
+   "f": "fotos/getsemani/08.jpg",
+   "m": "fotos/getsemani/08-m.jpg",
+   "titulo": "Gethsemane Jerusalem3052.JPG",
+   "autor": "Yoav Dothan",
+   "licencia": "Public domain",
+   "licencia_url": "",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Gethsemane_Jerusalem3052.JPG",
+   "w": 1280,
+   "h": 960
+  }
+ ],
+ "tumba-virgen": [
+  {
+   "f": "fotos/tumba-virgen/01.jpg",
+   "m": "fotos/tumba-virgen/01-m.jpg",
+   "titulo": "Holy Land 2016 P0142 Church of the Sepulchre of Saint Mary Twelfth-century facade.jpg",
+   "autor": "Fallaner",
+   "licencia": "CC BY-SA 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Holy_Land_2016_P0142_Church_of_the_Sepulchre_of_Saint_Mary_Twelfth-century_facade.jpg",
+   "w": 1280,
+   "h": 853
+  },
+  {
+   "f": "fotos/tumba-virgen/02.jpg",
+   "m": "fotos/tumba-virgen/02-m.jpg",
+   "titulo": "PikiWiki Israel 63120 church of the holy sepulcher mother jesus.jpg",
+   "autor": "ישראל זלר",
+   "licencia": "CC BY 2.5",
+   "licencia_url": "https://creativecommons.org/licenses/by/2.5",
+   "fuente": "https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_63120_church_of_the_holy_sepulcher_mother_jesus.jpg",
+   "w": 1280,
+   "h": 945
+  },
+  {
+   "f": "fotos/tumba-virgen/03.jpg",
+   "m": "fotos/tumba-virgen/03-m.jpg",
+   "titulo": "Stairs in the tomb of Virgin Mary.jpg",
+   "autor": "Jan Helebrant",
+   "licencia": "CC0",
+   "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Stairs_in_the_tomb_of_Virgin_Mary.jpg",
+   "w": 1280,
+   "h": 850
+  },
+  {
+   "f": "fotos/tumba-virgen/04.jpg",
+   "m": "fotos/tumba-virgen/04-m.jpg",
+   "titulo": "Kidron jerusalem (39).JPG",
+   "autor": "Sir kiss",
+   "licencia": "Public domain",
+   "licencia_url": "",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Kidron_jerusalem_(39).JPG",
+   "w": 1280,
+   "h": 851
+  }
+ ],
+ "dominus-flevit": [
+  {
+   "f": "fotos/dominus-flevit/01.jpg",
+   "m": "fotos/dominus-flevit/01-m.jpg",
+   "titulo": "Dominus Flevit Church - exterior view.jpg",
+   "autor": "Alon Alush",
+   "licencia": "CC BY-SA 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Dominus_Flevit_Church_-_exterior_view.jpg",
+   "w": 1280,
+   "h": 960
+  },
+  {
+   "f": "fotos/dominus-flevit/02.jpg",
+   "m": "fotos/dominus-flevit/02-m.jpg",
+   "titulo": "Jerusalem Dominus flevit BW 1.JPG",
+   "autor": "Berthold Werner",
+   "licencia": "Public domain",
+   "licencia_url": "",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Jerusalem_Dominus_flevit_BW_1.JPG",
+   "w": 1280,
+   "h": 1144
+  },
+  {
+   "f": "fotos/dominus-flevit/03.jpg",
+   "m": "fotos/dominus-flevit/03-m.jpg",
+   "titulo": "Jerusalem-Dominus-Flevit-KMOGH-2234.jpg",
+   "autor": "Bukvoed",
+   "licencia": "CC BY 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by/4.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Jerusalem-Dominus-Flevit-KMOGH-2234.jpg",
+   "w": 1280,
+   "h": 853
+  },
+  {
+   "f": "fotos/dominus-flevit/04.jpg",
+   "m": "fotos/dominus-flevit/04-m.jpg",
+   "titulo": "Jerusalem-Dominus-Flevit-KMOGH-2266.jpg",
+   "autor": "Bukvoed",
+   "licencia": "CC BY 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by/4.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Jerusalem-Dominus-Flevit-KMOGH-2266.jpg",
+   "w": 1280,
+   "h": 853
+  },
+  {
+   "f": "fotos/dominus-flevit/05.jpg",
+   "m": "fotos/dominus-flevit/05-m.jpg",
+   "titulo": "Holy Land 2018 (2) P079 Jerusalem Dominus Flevit Church window view.jpg",
+   "autor": "Fallaner",
+   "licencia": "CC BY-SA 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Holy_Land_2018_(2)_P079_Jerusalem_Dominus_Flevit_Church_window_view.jpg",
+   "w": 1280,
+   "h": 960
+  }
+ ],
+ "pater-noster": [
+  {
+   "f": "fotos/pater-noster/01.jpg",
+   "m": "fotos/pater-noster/01-m.jpg",
+   "titulo": "Eglise Pater Noster1.JPG",
+   "autor": "W. Robrecht",
+   "licencia": "CC BY-SA 3.0",
+   "licencia_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Eglise_Pater_Noster1.JPG",
+   "w": 1280,
+   "h": 960
+  },
+  {
+   "f": "fotos/pater-noster/02.jpg",
+   "m": "fotos/pater-noster/02-m.jpg",
+   "titulo": "2013-Aerial-Mount of Olives.jpg",
+   "autor": "Godot13",
+   "licencia": "CC BY-SA 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:2013-Aerial-Mount_of_Olives.jpg",
+   "w": 1280,
+   "h": 708
+  },
+  {
+   "f": "fotos/pater-noster/03.jpg",
+   "m": "fotos/pater-noster/03-m.jpg",
+   "titulo": "Chapel of the Ascension, Mount of Oliver, Jerusalem.jpg",
+   "autor": "Diego Delso",
+   "licencia": "CC BY-SA 3.0",
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Chapel_of_the_Ascension,_Mount_of_Oliver,_Jerusalem.jpg",
+   "w": 1280,
+   "h": 1925
+  },
+  {
+   "f": "fotos/pater-noster/04.jpg",
+   "m": "fotos/pater-noster/04-m.jpg",
+   "titulo": "Jerusalem-Chapel-of-Ascension-KMOGH-2123.jpg",
+   "autor": "Bukvoed",
+   "licencia": "CC BY 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by/4.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Jerusalem-Chapel-of-Ascension-KMOGH-2123.jpg",
+   "w": 1280,
+   "h": 853
+  },
+  {
+   "f": "fotos/pater-noster/05.jpg",
+   "m": "fotos/pater-noster/05-m.jpg",
+   "titulo": "Jerusalem-2013(2)-View of the Dome of the Rock & Temple Mount 02.jpg",
+   "autor": "Godot13",
+   "licencia": "CC BY-SA 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Jerusalem-2013(2)-View_of_the_Dome_of_the_Rock_%26_Temple_Mount_02.jpg",
+   "w": 1280,
+   "h": 705
+  },
+  {
+   "f": "fotos/pater-noster/06.jpg",
+   "m": "fotos/pater-noster/06-m.jpg",
+   "titulo": "East Jerusalem - Mount of Olives - 21 (4261518265) (cropped).jpg",
+   "autor": "Kyle Taylor from London, 84 Countries",
+   "licencia": "CC BY 2.0",
+   "licencia_url": "https://creativecommons.org/licenses/by/2.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:East_Jerusalem_-_Mount_of_Olives_-_21_(4261518265)_(cropped).jpg",
+   "w": 1280,
+   "h": 961
+  },
+  {
+   "f": "fotos/pater-noster/07.jpg",
+   "m": "fotos/pater-noster/07-m.jpg",
+   "titulo": "East Jerusalem - Mount of Olives - 21 (4261518265).jpg",
+   "autor": "Kyle Taylor from London, 84 Countries",
+   "licencia": "CC BY 2.0",
+   "licencia_url": "https://creativecommons.org/licenses/by/2.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:East_Jerusalem_-_Mount_of_Olives_-_21_(4261518265).jpg",
+   "w": 1280,
+   "h": 853
+  }
+ ],
+ "betesda": [
+  {
+   "f": "fotos/betesda/01.jpg",
+   "m": "fotos/betesda/01-m.jpg",
+   "titulo": "Holy Land 2016 P0690 Pool of Bethesda.jpg",
+   "autor": "Fallaner",
+   "licencia": "CC BY-SA 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Holy_Land_2016_P0690_Pool_of_Bethesda.jpg",
+   "w": 1280,
+   "h": 853
+  },
+  {
+   "f": "fotos/betesda/02.jpg",
+   "m": "fotos/betesda/02-m.jpg",
+   "titulo": "Bethesda Pool ruins 2266 (516913387).jpg",
+   "autor": "James Emery from Douglasville, United States",
+   "licencia": "CC BY 2.0",
+   "licencia_url": "https://creativecommons.org/licenses/by/2.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Bethesda_Pool_ruins_2266_(516913387).jpg",
+   "w": 1280,
+   "h": 1707
+  },
+  {
+   "f": "fotos/betesda/03.jpg",
+   "m": "fotos/betesda/03-m.jpg",
+   "titulo": "Jerusalem-Church-of-St-Anne-DZCA-1054.jpg",
+   "autor": "Bukvoed",
+   "licencia": "CC BY 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by/4.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Jerusalem-Church-of-St-Anne-DZCA-1054.jpg",
+   "w": 1280,
+   "h": 853
+  },
+  {
+   "f": "fotos/betesda/04.jpg",
+   "m": "fotos/betesda/04-m.jpg",
+   "titulo": "Jerusalem-Church-of-St-Anne-DZCA-1083.jpg",
+   "autor": "Bukvoed",
+   "licencia": "CC BY 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by/4.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Jerusalem-Church-of-St-Anne-DZCA-1083.jpg",
+   "w": 1280,
+   "h": 853
+  },
+  {
+   "f": "fotos/betesda/05.jpg",
+   "m": "fotos/betesda/05-m.jpg",
+   "titulo": "Church of Saint Anne, Jerusalem.jpg",
+   "autor": "Shmulikc1204",
+   "licencia": "CC BY-SA 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Church_of_Saint_Anne,_Jerusalem.jpg",
+   "w": 1280,
+   "h": 854
+  },
+  {
+   "f": "fotos/betesda/06.jpg",
+   "m": "fotos/betesda/06-m.jpg",
+   "titulo": "Holy Land 2016 P0674 Church of St Anne Statue of Saint Anne and child Mary.jpg",
+   "autor": "Fallaner",
+   "licencia": "CC BY-SA 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Holy_Land_2016_P0674_Church_of_St_Anne_Statue_of_Saint_Anne_and_child_Mary.jpg",
+   "w": 1280,
+   "h": 1920
+  },
+  {
+   "f": "fotos/betesda/07.jpg",
+   "m": "fotos/betesda/07-m.jpg",
+   "titulo": "Jerusalem St Anna BW 8.JPG",
+   "autor": "Berthold Werner",
+   "licencia": "CC BY-SA 3.0",
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Jerusalem_St_Anna_BW_8.JPG",
+   "w": 1280,
+   "h": 853
+  }
+ ],
+ "muro-occidental": [
+  {
+   "f": "fotos/muro-occidental/01.jpg",
+   "m": "fotos/muro-occidental/01-m.jpg",
+   "titulo": "16-03-30-Klagemauer Jerusalem RalfR-DSCF7673.jpg",
+   "autor": "Ralf Roletschek",
+   "licencia": "GFDL 1.2",
+   "licencia_url": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+   "fuente": "https://commons.wikimedia.org/wiki/File:16-03-30-Klagemauer_Jerusalem_RalfR-DSCF7673.jpg",
+   "w": 1280,
+   "h": 861
+  },
+  {
+   "f": "fotos/muro-occidental/02.jpg",
+   "m": "fotos/muro-occidental/02-m.jpg",
+   "titulo": "Western wall and its square, jerusalem.jpg",
+   "autor": "Someone35",
+   "licencia": "CC BY-SA 3.0",
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Western_wall_and_its_square,_jerusalem.jpg",
+   "w": 1280,
+   "h": 960
+  },
+  {
+   "f": "fotos/muro-occidental/03.jpg",
+   "m": "fotos/muro-occidental/03-m.jpg",
+   "titulo": "Jerusalem - 20190207-DSC 1601.jpg",
+   "autor": "Ilya Varlamov",
+   "licencia": "CC BY-SA 3.0",
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Jerusalem_-_20190207-DSC_1601.jpg",
+   "w": 1280,
+   "h": 853
+  },
+  {
+   "f": "fotos/muro-occidental/04.jpg",
+   "m": "fotos/muro-occidental/04-m.jpg",
+   "titulo": "16-03-30-Klagemauer Jerusalem RalfR-DSCF7687.jpg",
+   "autor": "Ralf Roletschek",
+   "licencia": "GFDL 1.2",
+   "licencia_url": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+   "fuente": "https://commons.wikimedia.org/wiki/File:16-03-30-Klagemauer_Jerusalem_RalfR-DSCF7687.jpg",
+   "w": 1280,
+   "h": 1741
+  },
+  {
+   "f": "fotos/muro-occidental/05.jpg",
+   "m": "fotos/muro-occidental/05-m.jpg",
+   "titulo": "16-03-30-Klagemauer Jerusalem RalfR-DSCF7682.jpg",
+   "autor": "Ralf Roletschek",
+   "licencia": "GFDL 1.2",
+   "licencia_url": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+   "fuente": "https://commons.wikimedia.org/wiki/File:16-03-30-Klagemauer_Jerusalem_RalfR-DSCF7682.jpg",
+   "w": 1280,
+   "h": 853
+  },
+  {
+   "f": "fotos/muro-occidental/06.jpg",
+   "m": "fotos/muro-occidental/06-m.jpg",
+   "titulo": "Jerusalem-2013-Temple Mount-Dome of the Rock & Chain 02.jpg",
+   "autor": "Godot13",
+   "licencia": "CC BY-SA 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Jerusalem-2013-Temple_Mount-Dome_of_the_Rock_%26_Chain_02.jpg",
+   "w": 1280,
+   "h": 1802
+  },
+  {
+   "f": "fotos/muro-occidental/07.jpg",
+   "m": "fotos/muro-occidental/07-m.jpg",
+   "titulo": "Jerusalem-2013(2)-View of the Dome of the Rock & Temple Mount 02.jpg",
+   "autor": "Godot13",
+   "licencia": "CC BY-SA 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Jerusalem-2013(2)-View_of_the_Dome_of_the_Rock_%26_Temple_Mount_02.jpg",
+   "w": 1280,
+   "h": 705
+  },
+  {
+   "f": "fotos/muro-occidental/08.jpg",
+   "m": "fotos/muro-occidental/08-m.jpg",
+   "titulo": "Dome of the Rock - The seventh-century structure is believed to be where the Prophet Muhammad (PBUH) ascended to heaven. The al-Aqsa Mosque and the Dome of Rock is 3rd most holy site for Muslims. (9).jpg",
+   "autor": "Mohammad Shad Siddiqui",
+   "licencia": "CC BY-SA 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Dome_of_the_Rock_-_The_seventh-century_structure_is_believed_to_be_where_the_Prophet_Muhammad_(PBUH)_ascended_to_heaven._The_al-Aqsa_Mosque_and_the_Dome_of_Rock_is_3rd_most_holy_site_for_Muslims._(9).jpg",
+   "w": 1280,
+   "h": 853
+  }
+ ],
+ "natividad": [
+  {
+   "f": "fotos/natividad/01.jpg",
+   "m": "fotos/natividad/01-m.jpg",
+   "titulo": "Church of the Nativity (7703592746).jpg",
+   "autor": "Neil Ward",
+   "licencia": "CC BY 2.0",
+   "licencia_url": "https://creativecommons.org/licenses/by/2.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Church_of_the_Nativity_(7703592746).jpg",
+   "w": 1280,
+   "h": 850
+  },
+  {
+   "f": "fotos/natividad/02.jpg",
+   "m": "fotos/natividad/02-m.jpg",
+   "titulo": "Church of the nativity 9.jpg",
+   "autor": "RaedHajj",
+   "licencia": "CC0",
+   "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Church_of_the_nativity_9.jpg",
+   "w": 1280,
+   "h": 1707
+  },
+  {
+   "f": "fotos/natividad/03.jpg",
+   "m": "fotos/natividad/03-m.jpg",
+   "titulo": "Grotto of the Nativity closeup.jpg",
+   "autor": "xiquinhosilva from Cacau",
+   "licencia": "CC BY 2.0",
+   "licencia_url": "https://creativecommons.org/licenses/by/2.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Grotto_of_the_Nativity_closeup.jpg",
+   "w": 1280,
+   "h": 876
+  },
+  {
+   "f": "fotos/natividad/04.jpg",
+   "m": "fotos/natividad/04-m.jpg",
+   "titulo": "Nativity Grotto Star.jpg",
+   "autor": "Mark87 at English Wikipedia",
+   "licencia": "Public domain",
+   "licencia_url": "",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Nativity_Grotto_Star.jpg",
+   "w": 1280,
+   "h": 960
+  },
+  {
+   "f": "fotos/natividad/05.jpg",
+   "m": "fotos/natividad/05-m.jpg",
+   "titulo": "Grotto of the Nativity Manger.jpg",
+   "autor": "https://www.flickr.com/photos/iz4aks/ iz4aks",
+   "licencia": "CC BY 2.0",
+   "licencia_url": "https://creativecommons.org/licenses/by/2.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Grotto_of_the_Nativity_Manger.jpg",
+   "w": 1280,
+   "h": 960
+  },
+  {
+   "f": "fotos/natividad/06.jpg",
+   "m": "fotos/natividad/06-m.jpg",
+   "titulo": "NativityChurch10.jpg",
+   "autor": "Darko Tepert Donatus",
+   "licencia": "CC BY-SA 2.5",
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/2.5",
+   "fuente": "https://commons.wikimedia.org/wiki/File:NativityChurch10.jpg",
+   "w": 1280,
+   "h": 960
+  },
+  {
+   "f": "fotos/natividad/07.jpg",
+   "m": "fotos/natividad/07-m.jpg",
+   "titulo": "Bethlehem, Cloister of Church of Saint Catherine (10).jpg",
+   "autor": "Chris06",
+   "licencia": "CC BY-SA 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Bethlehem,_Cloister_of_Church_of_Saint_Catherine_(10).jpg",
+   "w": 1280,
+   "h": 1707
+  },
+  {
+   "f": "fotos/natividad/08.jpg",
+   "m": "fotos/natividad/08-m.jpg",
+   "titulo": "Church of Saint Catherine of Alexandria at the Basilica of the Nativity, Bethlehem, Palestine2.jpg",
+   "autor": "Diego Delso",
+   "licencia": "CC BY-SA 3.0",
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Church_of_Saint_Catherine_of_Alexandria_at_the_Basilica_of_the_Nativity,_Bethlehem,_Palestine2.jpg",
+   "w": 1280,
+   "h": 1845
+  }
+ ],
+ "pastores": [
+  {
+   "f": "fotos/pastores/01.jpg",
+   "m": "fotos/pastores/01-m.jpg",
+   "titulo": "Beit-Sahour-Shepherds-Catholic-056.jpg",
+   "autor": "Bukvoed",
+   "licencia": "CC BY 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by/4.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Beit-Sahour-Shepherds-Catholic-056.jpg",
+   "w": 1280,
+   "h": 853
+  },
+  {
+   "f": "fotos/pastores/02.jpg",
+   "m": "fotos/pastores/02-m.jpg",
+   "titulo": "Beit-Sahour-Shepherds-Orthodox-40984.jpg",
+   "autor": "Bukvoed",
+   "licencia": "CC BY 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by/4.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Beit-Sahour-Shepherds-Orthodox-40984.jpg",
+   "w": 1280,
+   "h": 1920
+  },
+  {
+   "f": "fotos/pastores/03.jpg",
+   "m": "fotos/pastores/03-m.jpg",
+   "titulo": "Beit-Sahour-Shepherds-Orthodox-50044.jpg",
+   "autor": "Bukvoed",
+   "licencia": "CC BY 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by/4.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Beit-Sahour-Shepherds-Orthodox-50044.jpg",
+   "w": 1280,
+   "h": 853
+  },
+  {
+   "f": "fotos/pastores/04.jpg",
+   "m": "fotos/pastores/04-m.jpg",
+   "titulo": "Beit-Sahour-Shepherds-Orthodox-40988.jpg",
+   "autor": "Bukvoed",
+   "licencia": "CC BY 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by/4.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Beit-Sahour-Shepherds-Orthodox-40988.jpg",
+   "w": 1280,
+   "h": 1920
+  },
+  {
+   "f": "fotos/pastores/05.jpg",
+   "m": "fotos/pastores/05-m.jpg",
+   "titulo": "Beit-Sahour-Shepherds-Orthodox-40989.jpg",
+   "autor": "Bukvoed",
+   "licencia": "CC BY 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by/4.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Beit-Sahour-Shepherds-Orthodox-40989.jpg",
+   "w": 1280,
+   "h": 853
+  }
+ ],
+ "ein-karem": [
+  {
+   "f": "fotos/ein-karem/01.jpg",
+   "m": "fotos/ein-karem/01-m.jpg",
+   "titulo": "EIN KAREM CHURCH OF THE VISITATION.jpg",
+   "autor": "AVRAHAM GRAICER",
+   "licencia": "CC BY-SA 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:EIN_KAREM_CHURCH_OF_THE_VISITATION.jpg",
+   "w": 1280,
+   "h": 853
+  },
+  {
+   "f": "fotos/ein-karem/02.jpg",
+   "m": "fotos/ein-karem/02-m.jpg",
+   "titulo": "Church of the Visitation.jpg",
+   "autor": "Nettadi",
+   "licencia": "CC BY-SA 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Church_of_the_Visitation.jpg",
+   "w": 1280,
+   "h": 1707
+  },
+  {
+   "f": "fotos/ein-karem/03.jpg",
+   "m": "fotos/ein-karem/03-m.jpg",
+   "titulo": "Ein Karem- Visitation Church (HDR) (5569952303).jpg",
+   "autor": "Flavio~ from Mazkeret Batia, Israel",
+   "licencia": "CC BY 2.0",
+   "licencia_url": "https://creativecommons.org/licenses/by/2.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Ein_Karem-_Visitation_Church_(HDR)_(5569952303).jpg",
+   "w": 1280,
+   "h": 1701
+  },
+  {
+   "f": "fotos/ein-karem/04.jpg",
+   "m": "fotos/ein-karem/04-m.jpg",
+   "titulo": "Holy Land 2016 P0790 Ein Kerem Church of the Visitation Statue of Visitation Magnificat.jpg",
+   "autor": "Fallaner",
+   "licencia": "CC BY-SA 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Holy_Land_2016_P0790_Ein_Kerem_Church_of_the_Visitation_Statue_of_Visitation_Magnificat.jpg",
+   "w": 1280,
+   "h": 853
+  },
+  {
+   "f": "fotos/ein-karem/05.jpg",
+   "m": "fotos/ein-karem/05-m.jpg",
+   "titulo": "Church of the Visitation IMG 0627.JPG",
+   "autor": "Deror avi",
+   "licencia": "CC BY-SA 3.0",
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Church_of_the_Visitation_IMG_0627.JPG",
+   "w": 1280,
+   "h": 1707
+  },
+  {
+   "f": "fotos/ein-karem/06.jpg",
+   "m": "fotos/ein-karem/06-m.jpg",
+   "titulo": "Church of the Visitation IMG 0677.JPG",
+   "autor": "Deror avi",
+   "licencia": "CC BY-SA 3.0",
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Church_of_the_Visitation_IMG_0677.JPG",
+   "w": 1280,
+   "h": 1707
+  },
+  {
+   "f": "fotos/ein-karem/07.jpg",
+   "m": "fotos/ein-karem/07-m.jpg",
+   "titulo": "Ein Karem Churches.jpg",
+   "autor": "Almog",
+   "licencia": "Public domain",
+   "licencia_url": "",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Ein_Karem_Churches.jpg",
+   "w": 1280,
+   "h": 960
+  },
+  {
+   "f": "fotos/ein-karem/08.jpg",
+   "m": "fotos/ein-karem/08-m.jpg",
+   "titulo": "Ein Karem BW 8.jpg",
+   "autor": "Berthold Werner",
+   "licencia": "CC BY-SA 3.0",
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Ein_Karem_BW_8.jpg",
+   "w": 1280,
+   "h": 1280
+  },
+  {
+   "f": "fotos/ein-karem/09.jpg",
+   "m": "fotos/ein-karem/09-m.jpg",
+   "titulo": "Straatje in Ein Karem met trappen en drie wandelaars, Bestanddeelnr 255-0434.jpg",
+   "autor": "Willem van de Poll",
+   "licencia": "CC0",
+   "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Straatje_in_Ein_Karem_met_trappen_en_drie_wandelaars,_Bestanddeelnr_255-0434.jpg",
+   "w": 1280,
+   "h": 1272
+  }
+ ],
+ "betania": [
+  {
+   "f": "fotos/betania/01.jpg",
+   "m": "fotos/betania/01-m.jpg",
+   "titulo": "Graven, jongens, lazarus, Jordanië, Bestanddeelnr 254-6126.jpg",
+   "autor": "Willem van de Poll",
+   "licencia": "CC0",
+   "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Graven,_jongens,_lazarus,_Jordani%C3%AB,_Bestanddeelnr_254-6126.jpg",
+   "w": 1280,
+   "h": 1712
+  },
+  {
+   "f": "fotos/betania/02.jpg",
+   "m": "fotos/betania/02-m.jpg",
+   "titulo": "Tomb of Lazarus, Bethany, Holy Land, (i.e. West Bank)-LCCN2002724964.jpg",
+   "autor": "Desconocido",
+   "licencia": "Public domain",
+   "licencia_url": "",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Tomb_of_Lazarus,_Bethany,_Holy_Land,_(i.e._West_Bank)-LCCN2002724964.jpg",
+   "w": 1280,
+   "h": 951
+  },
+  {
+   "f": "fotos/betania/03.jpg",
+   "m": "fotos/betania/03-m.jpg",
+   "titulo": "Lazarus Tomb Bethany 2006 StLee.jpeg",
+   "autor": "Abraham",
+   "licencia": "CC BY 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by/4.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Lazarus_Tomb_Bethany_2006_StLee.jpeg",
+   "w": 1280,
+   "h": 853
+  },
+  {
+   "f": "fotos/betania/04.jpg",
+   "m": "fotos/betania/04-m.jpg",
+   "titulo": "Mount of Olives, Bethphage and Bethany. Bethany, Tomb of Lazarus. John 11-38 LOC matpc.22825.jpg",
+   "autor": "Matson Collection",
+   "licencia": "Public domain",
+   "licencia_url": "",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Mount_of_Olives,_Bethphage_and_Bethany._Bethany,_Tomb_of_Lazarus._John_11-38_LOC_matpc.22825.jpg",
+   "w": 1280,
+   "h": 1846
+  },
+  {
+   "f": "fotos/betania/05.jpg",
+   "m": "fotos/betania/05-m.jpg",
+   "titulo": "Interior of St. Lazarus Roman Catholic Church (al-Eizariya), 2019 (03).jpg",
+   "autor": "Bahnfrend",
+   "licencia": "CC BY-SA 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Interior_of_St._Lazarus_Roman_Catholic_Church_(al-Eizariya),_2019_(03).jpg",
+   "w": 1280,
+   "h": 853
+  },
+  {
+   "f": "fotos/betania/06.jpg",
+   "m": "fotos/betania/06-m.jpg",
+   "titulo": "Bethany Lazarus church.jpg",
+   "autor": "Utilisateur:Djampa - User:Djampa",
+   "licencia": "CC BY-SA 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Bethany_Lazarus_church.jpg",
+   "w": 1280,
+   "h": 816
+  }
+ ],
+ "emaus": [
+  {
+   "f": "fotos/emaus/01.jpg",
+   "m": "fotos/emaus/01-m.jpg",
+   "titulo": "Emmaus-Nicopolis-034.jpg",
+   "autor": "Bukvoed",
+   "licencia": "CC BY 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by/4.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Emmaus-Nicopolis-034.jpg",
+   "w": 1280,
+   "h": 705
+  },
+  {
+   "f": "fotos/emaus/02.jpg",
+   "m": "fotos/emaus/02-m.jpg",
+   "titulo": "Emmaus-Nicopolis-063.jpg",
+   "autor": "Bukvoed",
+   "licencia": "CC BY 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by/4.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Emmaus-Nicopolis-063.jpg",
+   "w": 1280,
+   "h": 1707
+  },
+  {
+   "f": "fotos/emaus/03.jpg",
+   "m": "fotos/emaus/03-m.jpg",
+   "titulo": "Emmaus-Nicopolis-084.jpg",
+   "autor": "Bukvoed",
+   "licencia": "CC BY 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by/4.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Emmaus-Nicopolis-084.jpg",
+   "w": 1280,
+   "h": 960
+  },
+  {
+   "f": "fotos/emaus/04.jpg",
+   "m": "fotos/emaus/04-m.jpg",
+   "titulo": "Emmaus-Nicopolis-075.jpg",
+   "autor": "Bukvoed",
+   "licencia": "CC BY 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by/4.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Emmaus-Nicopolis-075.jpg",
+   "w": 1280,
+   "h": 960
+  },
+  {
+   "f": "fotos/emaus/05.jpg",
+   "m": "fotos/emaus/05-m.jpg",
+   "titulo": "וCrusader Church in Abu Ghosh.jpg",
+   "autor": "avishai teicher User:Avi1111",
+   "licencia": "Public domain",
+   "licencia_url": "",
+   "fuente": "https://commons.wikimedia.org/wiki/File:%D7%95Crusader_Church_in_Abu_Ghosh.jpg",
+   "w": 1280,
+   "h": 960
+  },
+  {
+   "f": "fotos/emaus/06.jpg",
+   "m": "fotos/emaus/06-m.jpg",
+   "titulo": "Israel Abu Ghosh BW 7.JPG",
+   "autor": "Berthold Werner",
+   "licencia": "Public domain",
+   "licencia_url": "",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Israel_Abu_Ghosh_BW_7.JPG",
+   "w": 1280,
+   "h": 857
+  },
+  {
+   "f": "fotos/emaus/07.jpg",
+   "m": "fotos/emaus/07-m.jpg",
+   "titulo": "Crusader Church at Abou Gosh (Kirjath Jearim). Church from N.W. LOC matpc.21094.jpg",
+   "autor": "Matson Collection",
+   "licencia": "Public domain",
+   "licencia_url": "",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Crusader_Church_at_Abou_Gosh_(Kirjath_Jearim)._Church_from_N.W._LOC_matpc.21094.jpg",
+   "w": 1280,
+   "h": 957
+  },
+  {
+   "f": "fotos/emaus/08.jpg",
+   "m": "fotos/emaus/08-m.jpg",
+   "titulo": "Crusader church at Abou Gosh (Kirjath Jearim). Int(erior), northern aisle, closer with priest at altar (Bro. Bede) LOC matpc.14777.jpg",
+   "autor": "Matson Collection",
+   "licencia": "Public domain",
+   "licencia_url": "",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Crusader_church_at_Abou_Gosh_(Kirjath_Jearim)._Int(erior),_northern_aisle,_closer_with_priest_at_altar_(Bro._Bede)_LOC_matpc.14777.jpg",
+   "w": 1280,
+   "h": 1763
+  }
+ ],
+ "saxum": [
+  {
+   "f": "fotos/saxum/01.jpg",
+   "m": "fotos/saxum/01-m.jpg",
+   "titulo": "Abu Ghosh IMG 7582.jpg",
+   "autor": "סבתא דינה מקסטינה",
+   "licencia": "CC BY-SA 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Abu_Ghosh_IMG_7582.jpg",
+   "w": 1280,
+   "h": 1707
+  },
+  {
+   "f": "fotos/saxum/02.jpg",
+   "m": "fotos/saxum/02-m.jpg",
+   "titulo": "Benedictine monastery in Abu Ghosh Moran Yona Elian Collection 04.jpg",
+   "autor": "מורן יונה אליאן",
+   "licencia": "CC BY-SA 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Benedictine_monastery_in_Abu_Ghosh_Moran_Yona_Elian_Collection_04.jpg",
+   "w": 1280,
+   "h": 853
+  },
+  {
+   "f": "fotos/saxum/03.jpg",
+   "m": "fotos/saxum/03-m.jpg",
+   "titulo": "Benedictine monastery in Abu Ghosh Moran Yona Elian Collection 10.jpg",
+   "autor": "מורן יונה אליאן",
+   "licencia": "CC BY-SA 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Benedictine_monastery_in_Abu_Ghosh_Moran_Yona_Elian_Collection_10.jpg",
+   "w": 1280,
+   "h": 1920
+  },
+  {
+   "f": "fotos/saxum/04.jpg",
+   "m": "fotos/saxum/04-m.jpg",
+   "titulo": "Benedictine monastery in Abu Ghosh Moran Yona Elian Collection 06.jpg",
+   "autor": "מורן יונה אליאן",
+   "licencia": "CC BY-SA 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Benedictine_monastery_in_Abu_Ghosh_Moran_Yona_Elian_Collection_06.jpg",
+   "w": 1280,
+   "h": 853
+  },
+  {
+   "f": "fotos/saxum/05.jpg",
+   "m": "fotos/saxum/05-m.jpg",
+   "titulo": "Abu Ghosh (3756760924).jpg",
+   "autor": "Josh Evnin from Chicago, IL, USA",
+   "licencia": "CC BY-SA 2.0",
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Abu_Ghosh_(3756760924).jpg",
+   "w": 1280,
+   "h": 850
+  }
+ ],
+ "jerico": [
+  {
+   "f": "fotos/jerico/01.jpg",
+   "m": "fotos/jerico/01-m.jpg",
+   "titulo": "Monastery of the Temptation from Jericho wall ruins.jpg",
+   "autor": "Daniel Case",
+   "licencia": "CC BY-SA 3.0",
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Monastery_of_the_Temptation_from_Jericho_wall_ruins.jpg",
+   "w": 1280,
+   "h": 910
+  },
+  {
+   "f": "fotos/jerico/02.jpg",
+   "m": "fotos/jerico/02-m.jpg",
+   "titulo": "Palestine, Carantania, Temptation Mount (Jack camel) (2).jpg",
+   "autor": "Britchi Mirela",
+   "licencia": "CC BY-SA 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Palestine,_Carantania,_Temptation_Mount_(Jack_camel)_(2).jpg",
+   "w": 1280,
+   "h": 960
+  },
+  {
+   "f": "fotos/jerico/03.jpg",
+   "m": "fotos/jerico/03-m.jpg",
+   "titulo": "Jericho - Quarantal1.jpg",
+   "autor": "Tamar Hayardeni (Tamarah)",
+   "licencia": "CC BY 3.0",
+   "licencia_url": "https://creativecommons.org/licenses/by/3.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Jericho_-_Quarantal1.jpg",
+   "w": 1280,
+   "h": 869
+  },
+  {
+   "f": "fotos/jerico/04.jpg",
+   "m": "fotos/jerico/04-m.jpg",
+   "titulo": "Monastery of the Temptation (Jeriho).jpg",
+   "autor": "Dmitrij Rodionov, DR",
+   "licencia": "CC BY-SA 3.0",
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Monastery_of_the_Temptation_(Jeriho).jpg",
+   "w": 1280,
+   "h": 853
+  },
+  {
+   "f": "fotos/jerico/05.jpg",
+   "m": "fotos/jerico/05-m.jpg",
+   "titulo": "Monastery of the Temptation0724.jpg",
+   "autor": "יעקב",
+   "licencia": "CC BY-SA 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Monastery_of_the_Temptation0724.jpg",
+   "w": 1280,
+   "h": 720
+  },
+  {
+   "f": "fotos/jerico/06.jpg",
+   "m": "fotos/jerico/06-m.jpg",
+   "titulo": "Monasterio de la Tentación, Jericó, Palestina3.jpg",
+   "autor": "Diego Delso",
+   "licencia": "CC BY-SA 3.0",
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Monasterio_de_la_Tentaci%C3%B3n,_Jeric%C3%B3,_Palestina3.jpg",
+   "w": 1280,
+   "h": 733
+  },
+  {
+   "f": "fotos/jerico/07.jpg",
+   "m": "fotos/jerico/07-m.jpg",
+   "titulo": "Al-Auja Jericho 20201120 141302.jpg",
+   "autor": "عماد الدين المقدسي",
+   "licencia": "CC BY-SA 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Al-Auja_Jericho_20201120_141302.jpg",
+   "w": 1280,
+   "h": 720
+  },
+  {
+   "f": "fotos/jerico/08.jpg",
+   "m": "fotos/jerico/08-m.jpg",
+   "titulo": "Jericho - Hisham's Palace18.jpg",
+   "autor": "Tamar Hayardeni (Tamarah)",
+   "licencia": "CC BY 3.0",
+   "licencia_url": "https://creativecommons.org/licenses/by/3.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Jericho_-_Hisham%27s_Palace18.jpg",
+   "w": 1280,
+   "h": 960
+  }
+ ],
+ "bautismo": [
+  {
+   "f": "fotos/bautismo/01.jpg",
+   "m": "fotos/bautismo/01-m.jpg",
+   "titulo": "Qasr-el-Yahud-098.jpg",
+   "autor": "Bukvoed",
+   "licencia": "CC BY 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by/4.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Qasr-el-Yahud-098.jpg",
+   "w": 1280,
+   "h": 960
+  },
+  {
+   "f": "fotos/bautismo/02.jpg",
+   "m": "fotos/bautismo/02-m.jpg",
+   "titulo": "Qasr-el-Yahud-115.jpg",
+   "autor": "Bukvoed",
+   "licencia": "CC BY 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by/4.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Qasr-el-Yahud-115.jpg",
+   "w": 1280,
+   "h": 801
+  },
+  {
+   "f": "fotos/bautismo/03.jpg",
+   "m": "fotos/bautismo/03-m.jpg",
+   "titulo": "Qasr at Yahud 160526 05.jpg",
+   "autor": "Oren Rozen",
+   "licencia": "CC BY-SA 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Qasr_at_Yahud_160526_05.jpg",
+   "w": 1280,
+   "h": 853
+  },
+  {
+   "f": "fotos/bautismo/04.jpg",
+   "m": "fotos/bautismo/04-m.jpg",
+   "titulo": "Qasr at Yahud 160526 08.jpg",
+   "autor": "Oren Rozen",
+   "licencia": "CC BY-SA 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Qasr_at_Yahud_160526_08.jpg",
+   "w": 1280,
+   "h": 853
+  },
+  {
+   "f": "fotos/bautismo/05.jpg",
+   "m": "fotos/bautismo/05-m.jpg",
+   "titulo": "Qasr al-Yahud 160526 Romanian Monastery 07.jpg",
+   "autor": "Oren Rozen",
+   "licencia": "CC BY-SA 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Qasr_al-Yahud_160526_Romanian_Monastery_07.jpg",
+   "w": 1280,
+   "h": 1920
+  },
+  {
+   "f": "fotos/bautismo/06.jpg",
+   "m": "fotos/bautismo/06-m.jpg",
+   "titulo": "Holy Land 2016 P0576 Jordan River Kasr al-Jahud site of the baptism of Jesus.jpg",
+   "autor": "Fallaner",
+   "licencia": "CC BY-SA 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Holy_Land_2016_P0576_Jordan_River_Kasr_al-Jahud_site_of_the_baptism_of_Jesus.jpg",
+   "w": 1280,
+   "h": 853
+  },
+  {
+   "f": "fotos/bautismo/07.jpg",
+   "m": "fotos/bautismo/07-m.jpg",
+   "titulo": "Greek Orthodox icon at church near Baptism site of Christ at the Jordan river in Jordan.jpg",
+   "autor": "Hogshine",
+   "licencia": "CC0",
+   "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Greek_Orthodox_icon_at_church_near_Baptism_site_of_Christ_at_the_Jordan_river_in_Jordan.jpg",
+   "w": 1280,
+   "h": 2276
+  }
+ ],
+ "qumran": [
+  {
+   "f": "fotos/qumran/01.jpg",
+   "m": "fotos/qumran/01-m.jpg",
+   "titulo": "Qumran Caves.jpg",
+   "autor": "Grauesel",
+   "licencia": "CC BY-SA 3.0",
+   "licencia_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Qumran_Caves.jpg",
+   "w": 1072,
+   "h": 1620
+  },
+  {
+   "f": "fotos/qumran/02.jpg",
+   "m": "fotos/qumran/02-m.jpg",
+   "titulo": "Qumran Caves 04.jpg",
+   "autor": "SuperJew",
+   "licencia": "CC BY-SA 3.0",
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Qumran_Caves_04.jpg",
+   "w": 1280,
+   "h": 964
+  },
+  {
+   "f": "fotos/qumran/03.jpg",
+   "m": "fotos/qumran/03-m.jpg",
+   "titulo": "Caves of Qumran, 2019 (01).jpg",
+   "autor": "Bahnfrend",
+   "licencia": "CC BY-SA 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Caves_of_Qumran,_2019_(01).jpg",
+   "w": 1280,
+   "h": 854
+  },
+  {
+   "f": "fotos/qumran/04.jpg",
+   "m": "fotos/qumran/04-m.jpg",
+   "titulo": "QumranLivingQuarters.jpg",
+   "autor": "Wilson44691",
+   "licencia": "Public domain",
+   "licencia_url": "",
+   "fuente": "https://commons.wikimedia.org/wiki/File:QumranLivingQuarters.jpg",
+   "w": 1280,
+   "h": 960
+  },
+  {
+   "f": "fotos/qumran/05.jpg",
+   "m": "fotos/qumran/05-m.jpg",
+   "titulo": "Palestine 2 001. Qumran.jpg",
+   "autor": "Daniel Maleck Lewy, 2005,",
+   "licencia": "CC BY-SA 3.0",
+   "licencia_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Palestine_2_001._Qumran.jpg",
+   "w": 1280,
+   "h": 848
+  }
+ ],
+ "anunciacion": [
+  {
+   "f": "fotos/anunciacion/01.jpg",
+   "m": "fotos/anunciacion/01-m.jpg",
+   "titulo": "Nazareth Basilica of the Annunciation Israel 2010.jpg",
+   "autor": "Miłośnik Podróży",
+   "licencia": "CC BY-SA 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Nazareth_Basilica_of_the_Annunciation_Israel_2010.jpg",
+   "w": 1280,
+   "h": 960
+  },
+  {
+   "f": "fotos/anunciacion/02.jpg",
+   "m": "fotos/anunciacion/02-m.jpg",
+   "titulo": "Basilica of Annunciation - Nazareth - Statue of Mary (6) (36918696520).jpg",
+   "autor": "Larry Koester",
+   "licencia": "CC BY 2.0",
+   "licencia_url": "https://creativecommons.org/licenses/by/2.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Basilica_of_Annunciation_-_Nazareth_-_Statue_of_Mary_(6)_(36918696520).jpg",
+   "w": 1280,
+   "h": 1707
+  },
+  {
+   "f": "fotos/anunciacion/03.jpg",
+   "m": "fotos/anunciacion/03-m.jpg",
+   "titulo": "Nazareth west front of the Basilica Annunciation.jpg",
+   "autor": "Dobroš",
+   "licencia": "CC BY-SA 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Nazareth_west_front_of_the_Basilica_Annunciation.jpg",
+   "w": 1280,
+   "h": 960
+  },
+  {
+   "f": "fotos/anunciacion/04.jpg",
+   "m": "fotos/anunciacion/04-m.jpg",
+   "titulo": "Church of the Annunciation. (18088709761).jpg",
+   "autor": "young shanahan from Amman, Jordan",
+   "licencia": "CC BY 2.0",
+   "licencia_url": "https://creativecommons.org/licenses/by/2.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Church_of_the_Annunciation._(18088709761).jpg",
+   "w": 1280,
+   "h": 952
+  },
+  {
+   "f": "fotos/anunciacion/05.jpg",
+   "m": "fotos/anunciacion/05-m.jpg",
+   "titulo": "Nazareth. Israel-05322 - Grotto Altar (34259950081).jpg",
+   "autor": "Dennis G. Jarvis",
+   "licencia": "CC BY-SA 2.0",
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Nazareth._Israel-05322_-_Grotto_Altar_(34259950081).jpg",
+   "w": 1280,
+   "h": 1920
+  }
+ ],
+ "san-jose": [
+  {
+   "f": "fotos/san-jose/01.jpg",
+   "m": "fotos/san-jose/01-m.jpg",
+   "titulo": "Saint joseph church.jpg",
+   "autor": "Elaimon",
+   "licencia": "CC BY-SA 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Saint_joseph_church.jpg",
+   "w": 1280,
+   "h": 960
+  },
+  {
+   "f": "fotos/san-jose/02.jpg",
+   "m": "fotos/san-jose/02-m.jpg",
+   "titulo": "Holy Land 2016 P0289 Church of St. Joseph in Nazareth statue Saint Joseph and Jezus.jpg",
+   "autor": "Fallaner",
+   "licencia": "CC BY-SA 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Holy_Land_2016_P0289_Church_of_St._Joseph_in_Nazareth_statue_Saint_Joseph_and_Jezus.jpg",
+   "w": 1280,
+   "h": 1920
+  }
+ ],
+ "cana": [
+  {
+   "f": "fotos/cana/01.jpg",
+   "m": "fotos/cana/01-m.jpg",
+   "titulo": "Wedding Church at Cana - exterior (5) (36478598904).jpg",
+   "autor": "Larry Koester",
+   "licencia": "CC BY 2.0",
+   "licencia_url": "https://creativecommons.org/licenses/by/2.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Wedding_Church_at_Cana_-_exterior_(5)_(36478598904).jpg",
+   "w": 1280,
+   "h": 1101
+  },
+  {
+   "f": "fotos/cana/02.jpg",
+   "m": "fotos/cana/02-m.jpg",
+   "titulo": "Holy Land 2016 P0498 Cana the Wedding church altar.jpg",
+   "autor": "Fallaner",
+   "licencia": "CC BY-SA 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Holy_Land_2016_P0498_Cana_the_Wedding_church_altar.jpg",
+   "w": 1280,
+   "h": 1920
+  },
+  {
+   "f": "fotos/cana/03.jpg",
+   "m": "fotos/cana/03-m.jpg",
+   "titulo": "Holy Land 2016 P0499 Cana the Wedding church altar.jpg",
+   "autor": "Fallaner",
+   "licencia": "CC BY-SA 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Holy_Land_2016_P0499_Cana_the_Wedding_church_altar.jpg",
+   "w": 1280,
+   "h": 853
+  },
+  {
+   "f": "fotos/cana/04.jpg",
+   "m": "fotos/cana/04-m.jpg",
+   "titulo": "Church of Bartholomew (Kafr Kanna) (02).jpg",
+   "autor": "Chris06",
+   "licencia": "CC BY-SA 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Church_of_Bartholomew_(Kafr_Kanna)_(02).jpg",
+   "w": 1280,
+   "h": 1072
+  },
+  {
+   "f": "fotos/cana/05.jpg",
+   "m": "fotos/cana/05-m.jpg",
+   "titulo": "The Orthodox church (Kafr Kanna) (4).JPG",
+   "autor": "Avi1111 dr. avishai teicher",
+   "licencia": "CC BY-SA 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:The_Orthodox_church_(Kafr_Kanna)_(4).JPG",
+   "w": 1280,
+   "h": 960
+  },
+  {
+   "f": "fotos/cana/06.jpg",
+   "m": "fotos/cana/06-m.jpg",
+   "titulo": "Kafr Kanna BW 3.JPG",
+   "autor": "Berthold Werner",
+   "licencia": "Public domain",
+   "licencia_url": "",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Kafr_Kanna_BW_3.JPG",
+   "w": 1280,
+   "h": 1912
+  },
+  {
+   "f": "fotos/cana/07.jpg",
+   "m": "fotos/cana/07-m.jpg",
+   "titulo": "Wedding Church (Orthodox) Kafr Kanna (6).jpg",
+   "autor": "Chris06",
+   "licencia": "CC BY-SA 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Wedding_Church_(Orthodox)_Kafr_Kanna_(6).jpg",
+   "w": 1280,
+   "h": 1707
+  }
+ ],
+ "tabor": [
+  {
+   "f": "fotos/tabor/01.jpg",
+   "m": "fotos/tabor/01-m.jpg",
+   "titulo": "Mount of transfiguration is.JPG",
+   "autor": "No machine-readable author provided. Bantosh~commonswiki assumed (based on copyright claims).",
+   "licencia": "Public domain",
+   "licencia_url": "",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Mount_of_transfiguration_is.JPG",
+   "w": 1280,
+   "h": 960
+  },
+  {
+   "f": "fotos/tabor/02.jpg",
+   "m": "fotos/tabor/02-m.jpg",
+   "titulo": "Church of Transfiguration Mount Tabor200704.JPG",
+   "autor": "gugganij",
+   "licencia": "CC BY-SA 3.0",
+   "licencia_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Church_of_Transfiguration_Mount_Tabor200704.JPG",
+   "w": 1280,
+   "h": 1707
+  },
+  {
+   "f": "fotos/tabor/03.jpg",
+   "m": "fotos/tabor/03-m.jpg",
+   "titulo": "Church of the Transfiguration (Mount Tabor) (38485242536).jpg",
+   "autor": "Luiz Pantoja from São Paulo",
+   "licencia": "CC BY 2.0",
+   "licencia_url": "https://creativecommons.org/licenses/by/2.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Church_of_the_Transfiguration_(Mount_Tabor)_(38485242536).jpg",
+   "w": 1280,
+   "h": 848
+  },
+  {
+   "f": "fotos/tabor/04.jpg",
+   "m": "fotos/tabor/04-m.jpg",
+   "titulo": "Church of the Transfiguration (Mount Tabor) (11871818343).jpg",
+   "autor": "someone10x",
+   "licencia": "CC BY 2.0",
+   "licencia_url": "https://creativecommons.org/licenses/by/2.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Church_of_the_Transfiguration_(Mount_Tabor)_(11871818343).jpg",
+   "w": 1024,
+   "h": 768
+  },
+  {
+   "f": "fotos/tabor/05.jpg",
+   "m": "fotos/tabor/05-m.jpg",
+   "titulo": "Mount Tavor5.jpg",
+   "autor": "Risha Dagan",
+   "licencia": "CC BY-SA 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Mount_Tavor5.jpg",
+   "w": 1280,
+   "h": 797
+  }
+ ],
+ "cafarnaum": [
+  {
+   "f": "fotos/cafarnaum/01.jpg",
+   "m": "fotos/cafarnaum/01-m.jpg",
+   "titulo": "Capernaum synagogue by David Shankbone.jpg",
+   "autor": "David Shankbone",
+   "licencia": "CC BY-SA 3.0",
+   "licencia_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Capernaum_synagogue_by_David_Shankbone.jpg",
+   "w": 1280,
+   "h": 960
+  },
+  {
+   "f": "fotos/cafarnaum/02.jpg",
+   "m": "fotos/cafarnaum/02-m.jpg",
+   "titulo": "CAPHARNAUM ANCIENT SYNAGOGUE. SEA OF GALILEE 2011 (8).JPG",
+   "autor": "Proa 500",
+   "licencia": "CC BY-SA 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:CAPHARNAUM_ANCIENT_SYNAGOGUE._SEA_OF_GALILEE_2011_(8).JPG",
+   "w": 1280,
+   "h": 960
+  },
+  {
+   "f": "fotos/cafarnaum/03.jpg",
+   "m": "fotos/cafarnaum/03-m.jpg",
+   "titulo": "ISRAEL, Capernaum, The Town of Jesus, (ruins); ID is 16-1252-103.JPG",
+   "autor": "Britchi Mirela",
+   "licencia": "CC BY-SA 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:ISRAEL,_Capernaum,_The_Town_of_Jesus,_(ruins);_ID_is_16-1252-103.JPG",
+   "w": 1280,
+   "h": 960
+  },
+  {
+   "f": "fotos/cafarnaum/04.jpg",
+   "m": "fotos/cafarnaum/04-m.jpg",
+   "titulo": "ISRAEL, Capernaum, The Town of Jesus, Capernawn Byzantine Synagogue; 16-1252-103 (4).JPG",
+   "autor": "Britchi Mirela",
+   "licencia": "CC BY-SA 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:ISRAEL,_Capernaum,_The_Town_of_Jesus,_Capernawn_Byzantine_Synagogue;_16-1252-103_(4).JPG",
+   "w": 1280,
+   "h": 960
+  },
+  {
+   "f": "fotos/cafarnaum/05.jpg",
+   "m": "fotos/cafarnaum/05-m.jpg",
+   "titulo": "Capernaum byzantine synagogue, Israel, 2017 01.jpg",
+   "autor": "Benjamín Núñez González",
+   "licencia": "CC BY-SA 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Capernaum_byzantine_synagogue,_Israel,_2017_01.jpg",
+   "w": 1280,
+   "h": 960
+  },
+  {
+   "f": "fotos/cafarnaum/06.jpg",
+   "m": "fotos/cafarnaum/06-m.jpg",
+   "titulo": "Holy Land 2016 P0457 Capernaum ruins of Saint Peters House under Saint Peter Church.jpg",
+   "autor": "Fallaner",
+   "licencia": "CC BY-SA 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Holy_Land_2016_P0457_Capernaum_ruins_of_Saint_Peters_House_under_Saint_Peter_Church.jpg",
+   "w": 1280,
+   "h": 853
+  },
+  {
+   "f": "fotos/cafarnaum/07.jpg",
+   "m": "fotos/cafarnaum/07-m.jpg",
+   "titulo": "The House of Peter (25770296442).jpg",
+   "autor": "Konrad Summers from Santa Clarita (Valencia) , California, USA",
+   "licencia": "CC BY-SA 2.0",
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:The_House_of_Peter_(25770296442).jpg",
+   "w": 1280,
+   "h": 2276
+  },
+  {
+   "f": "fotos/cafarnaum/08.jpg",
+   "m": "fotos/cafarnaum/08-m.jpg",
+   "titulo": "Capernaum building 0944 (507837836).jpg",
+   "autor": "James Emery from Douglasville, United States",
+   "licencia": "CC BY 2.0",
+   "licencia_url": "https://creativecommons.org/licenses/by/2.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Capernaum_building_0944_(507837836).jpg",
+   "w": 1280,
+   "h": 960
+  },
+  {
+   "f": "fotos/cafarnaum/09.jpg",
+   "m": "fotos/cafarnaum/09-m.jpg",
+   "titulo": "Kafarnaum BW 7.JPG",
+   "autor": "Berthold Werner",
+   "licencia": "Public domain",
+   "licencia_url": "",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Kafarnaum_BW_7.JPG",
+   "w": 1280,
+   "h": 848
+  },
+  {
+   "f": "fotos/cafarnaum/10.jpg",
+   "m": "fotos/cafarnaum/10-m.jpg",
+   "titulo": "עתיקות- כפר נחום.jpg",
+   "autor": "יגאל דקל",
+   "licencia": "CC BY-SA 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:%D7%A2%D7%AA%D7%99%D7%A7%D7%95%D7%AA-_%D7%9B%D7%A4%D7%A8_%D7%A0%D7%97%D7%95%D7%9D.jpg",
+   "w": 1280,
+   "h": 831
+  }
+ ],
+ "tabgha": [
+  {
+   "f": "fotos/tabgha/01.jpg",
+   "m": "fotos/tabgha/01-m.jpg",
+   "titulo": "Tabgha Church Multiplication Israel.jpg",
+   "autor": "Grauesel",
+   "licencia": "CC BY-SA 3.0",
+   "licencia_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Tabgha_Church_Multiplication_Israel.jpg",
+   "w": 1280,
+   "h": 868
+  },
+  {
+   "f": "fotos/tabgha/02.jpg",
+   "m": "fotos/tabgha/02-m.jpg",
+   "titulo": "Tabgha - Church of the Multiplication 3.jpg",
+   "autor": "Croberto68",
+   "licencia": "Public domain",
+   "licencia_url": "",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Tabgha_-_Church_of_the_Multiplication_3.jpg",
+   "w": 1280,
+   "h": 960
+  },
+  {
+   "f": "fotos/tabgha/03.jpg",
+   "m": "fotos/tabgha/03-m.jpg",
+   "titulo": "Interior of the Church of the Multiplication in Tabgha by David Shankbone.jpg",
+   "autor": "David Shankbone",
+   "licencia": "CC BY-SA 3.0",
+   "licencia_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Interior_of_the_Church_of_the_Multiplication_in_Tabgha_by_David_Shankbone.jpg",
+   "w": 1280,
+   "h": 950
+  },
+  {
+   "f": "fotos/tabgha/04.jpg",
+   "m": "fotos/tabgha/04-m.jpg",
+   "titulo": "North-Tabgha-S-107.jpg",
+   "autor": "Bukvoed",
+   "licencia": "CC BY 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by/4.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:North-Tabgha-S-107.jpg",
+   "w": 1280,
+   "h": 960
+  },
+  {
+   "f": "fotos/tabgha/05.jpg",
+   "m": "fotos/tabgha/05-m.jpg",
+   "titulo": "Tabgha Church Mosaic Israel.jpg",
+   "autor": "Grauesel",
+   "licencia": "CC BY-SA 3.0",
+   "licencia_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Tabgha_Church_Mosaic_Israel.jpg",
+   "w": 1280,
+   "h": 794
+  }
+ ],
+ "primado": [
+  {
+   "f": "fotos/primado/01.jpg",
+   "m": "fotos/primado/01-m.jpg",
+   "titulo": "Primatskapelle 2010-09-16 07-28-19.jpg",
+   "autor": "Berthold Werner",
+   "licencia": "CC BY-SA 3.0",
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Primatskapelle_2010-09-16_07-28-19.jpg",
+   "w": 1280,
+   "h": 852
+  },
+  {
+   "f": "fotos/primado/02.jpg",
+   "m": "fotos/primado/02-m.jpg",
+   "titulo": "Holy Land 2016 P0378 Church of the Primacy of Saint Peter door.jpg",
+   "autor": "Fallaner",
+   "licencia": "CC BY-SA 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Holy_Land_2016_P0378_Church_of_the_Primacy_of_Saint_Peter_door.jpg",
+   "w": 1280,
+   "h": 1920
+  },
+  {
+   "f": "fotos/primado/03.jpg",
+   "m": "fotos/primado/03-m.jpg",
+   "titulo": "ISRAEL, Capernaum, Tabgha, Church of the Primacy of St. Peter; ID is 16-1252-103.JPG",
+   "autor": "Britchi Mirela",
+   "licencia": "CC BY-SA 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:ISRAEL,_Capernaum,_Tabgha,_Church_of_the_Primacy_of_St._Peter;_ID_is_16-1252-103.JPG",
+   "w": 1280,
+   "h": 960
+  },
+  {
+   "f": "fotos/primado/04.jpg",
+   "m": "fotos/primado/04-m.jpg",
+   "titulo": "Holy Land 2016 P0386 Church of the Primacy of Saint Peter altar and Mensa Christi.jpg",
+   "autor": "Fallaner",
+   "licencia": "CC BY-SA 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Holy_Land_2016_P0386_Church_of_the_Primacy_of_Saint_Peter_altar_and_Mensa_Christi.jpg",
+   "w": 1280,
+   "h": 853
+  },
+  {
+   "f": "fotos/primado/05.jpg",
+   "m": "fotos/primado/05-m.jpg",
+   "titulo": "Mensachristi 083.jpg",
+   "autor": "Ori~",
+   "licencia": "Attribution",
+   "licencia_url": "",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Mensachristi_083.jpg",
+   "w": 1280,
+   "h": 1707
+  },
+  {
+   "f": "fotos/primado/06.jpg",
+   "m": "fotos/primado/06-m.jpg",
+   "titulo": "ISRAEL, Capernaum, Tabgha, Church of the Primacy of St. Peter; ID is 16-1252-103 (interior 2)(Mensa Christi).JPG",
+   "autor": "Britchi Mirela",
+   "licencia": "CC BY-SA 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:ISRAEL,_Capernaum,_Tabgha,_Church_of_the_Primacy_of_St._Peter;_ID_is_16-1252-103_(interior_2)(Mensa_Christi).JPG",
+   "w": 1280,
+   "h": 960
+  }
+ ],
+ "bienaventuranzas": [
+  {
+   "f": "fotos/bienaventuranzas/01.jpg",
+   "m": "fotos/bienaventuranzas/01-m.jpg",
+   "titulo": "Church of beatitudes israel.jpg",
+   "autor": "No machine-readable author provided. Bantosh~commonswiki assumed (based on copyright claims).",
+   "licencia": "Public domain",
+   "licencia_url": "",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Church_of_beatitudes_israel.jpg",
+   "w": 1280,
+   "h": 1024
+  },
+  {
+   "f": "fotos/bienaventuranzas/02.jpg",
+   "m": "fotos/bienaventuranzas/02-m.jpg",
+   "titulo": "Holy Land 2016 P0340 Mount of Beatitudes Church of the Beatitudes Tabgha.jpg",
+   "autor": "Fallaner",
+   "licencia": "CC BY-SA 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Holy_Land_2016_P0340_Mount_of_Beatitudes_Church_of_the_Beatitudes_Tabgha.jpg",
+   "w": 1280,
+   "h": 853
+  },
+  {
+   "f": "fotos/bienaventuranzas/03.jpg",
+   "m": "fotos/bienaventuranzas/03-m.jpg",
+   "titulo": "Holy Land 2016 P0343 Mount of Beatitudes Church of the Beatitudes Tabgha main altar.jpg",
+   "autor": "Fallaner",
+   "licencia": "CC BY-SA 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Holy_Land_2016_P0343_Mount_of_Beatitudes_Church_of_the_Beatitudes_Tabgha_main_altar.jpg",
+   "w": 1280,
+   "h": 1920
+  },
+  {
+   "f": "fotos/bienaventuranzas/04.jpg",
+   "m": "fotos/bienaventuranzas/04-m.jpg",
+   "titulo": "ISRAEL, Mount of Beatitudes; Sea of Galilee.JPG",
+   "autor": "Britchi Mirela",
+   "licencia": "CC BY-SA 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:ISRAEL,_Mount_of_Beatitudes;_Sea_of_Galilee.JPG",
+   "w": 1280,
+   "h": 960
+  },
+  {
+   "f": "fotos/bienaventuranzas/05.jpg",
+   "m": "fotos/bienaventuranzas/05-m.jpg",
+   "titulo": "Sea of Galilee (2925955150).jpg",
+   "autor": "upyernoz from Haverford, USA",
+   "licencia": "CC BY 2.0",
+   "licencia_url": "https://creativecommons.org/licenses/by/2.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Sea_of_Galilee_(2925955150).jpg",
+   "w": 1280,
+   "h": 960
+  },
+  {
+   "f": "fotos/bienaventuranzas/06.jpg",
+   "m": "fotos/bienaventuranzas/06-m.jpg",
+   "titulo": "View of the Sea of Galilee from the Mount of the Beatitudes.jpg",
+   "autor": "Obendorf",
+   "licencia": "CC0",
+   "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "fuente": "https://commons.wikimedia.org/wiki/File:View_of_the_Sea_of_Galilee_from_the_Mount_of_the_Beatitudes.jpg",
+   "w": 1280,
+   "h": 960
+  },
+  {
+   "f": "fotos/bienaventuranzas/07.jpg",
+   "m": "fotos/bienaventuranzas/07-m.jpg",
+   "titulo": "View of Mount of Beatitudes and Tabgha Shoreline from Sea of Galilee Israel.jpg",
+   "autor": "ywpark2003 Prof. Yong Woo Park",
+   "licencia": "CC0",
+   "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "fuente": "https://commons.wikimedia.org/wiki/File:View_of_Mount_of_Beatitudes_and_Tabgha_Shoreline_from_Sea_of_Galilee_Israel.jpg",
+   "w": 1280,
+   "h": 960
+  }
+ ],
+ "magdala": [
+  {
+   "f": "fotos/magdala/01.jpg",
+   "m": "fotos/magdala/01-m.jpg",
+   "titulo": "Holy Land 2022 (1) P644 Magdala Duc In Altum chapel.jpg",
+   "autor": "Fallaner",
+   "licencia": "CC BY-SA 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Holy_Land_2022_(1)_P644_Magdala_Duc_In_Altum_chapel.jpg",
+   "w": 1280,
+   "h": 960
+  },
+  {
+   "f": "fotos/magdala/02.jpg",
+   "m": "fotos/magdala/02-m.jpg",
+   "titulo": "Duc in Altum (8).JPG",
+   "autor": "Ori~",
+   "licencia": "Attribution",
+   "licencia_url": "",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Duc_in_Altum_(8).JPG",
+   "w": 1280,
+   "h": 1714
+  },
+  {
+   "f": "fotos/magdala/03.jpg",
+   "m": "fotos/magdala/03-m.jpg",
+   "titulo": "Duc in Altum (2).JPG",
+   "autor": "Ori~",
+   "licencia": "Attribution",
+   "licencia_url": "",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Duc_in_Altum_(2).JPG",
+   "w": 1280,
+   "h": 956
+  },
+  {
+   "f": "fotos/magdala/04.jpg",
+   "m": "fotos/magdala/04-m.jpg",
+   "titulo": "Magdala-597.jpg",
+   "autor": "Bukvoed",
+   "licencia": "CC BY 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by/4.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Magdala-597.jpg",
+   "w": 1280,
+   "h": 853
+  },
+  {
+   "f": "fotos/magdala/05.jpg",
+   "m": "fotos/magdala/05-m.jpg",
+   "titulo": "Magdala-587.jpg",
+   "autor": "Bukvoed",
+   "licencia": "CC BY 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by/4.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Magdala-587.jpg",
+   "w": 1280,
+   "h": 962
+  },
+  {
+   "f": "fotos/magdala/06.jpg",
+   "m": "fotos/magdala/06-m.jpg",
+   "titulo": "By Ovedc - Magdala center (24).jpg",
+   "autor": "Ovedc",
+   "licencia": "CC BY-SA 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:By_Ovedc_-_Magdala_center_(24).jpg",
+   "w": 1280,
+   "h": 1707
+  },
+  {
+   "f": "fotos/magdala/07.jpg",
+   "m": "fotos/magdala/07-m.jpg",
+   "titulo": "By Ovedc - Magdala center (11).jpg",
+   "autor": "Ovedc",
+   "licencia": "CC BY-SA 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:By_Ovedc_-_Magdala_center_(11).jpg",
+   "w": 1280,
+   "h": 960
+  },
+  {
+   "f": "fotos/magdala/08.jpg",
+   "m": "fotos/magdala/08-m.jpg",
+   "titulo": "By Ovedc - Magdala (63).jpg",
+   "autor": "Ovedc",
+   "licencia": "CC BY-SA 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:By_Ovedc_-_Magdala_(63).jpg",
+   "w": 1280,
+   "h": 960
+  }
+ ],
+ "cesarea": [
+  {
+   "f": "fotos/cesarea/01.jpg",
+   "m": "fotos/cesarea/01-m.jpg",
+   "titulo": "Caesarea Philippi (5418947236).jpg",
+   "autor": "Bill Rice from Flat Rock, MI, USA",
+   "licencia": "CC BY 2.0",
+   "licencia_url": "https://creativecommons.org/licenses/by/2.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Caesarea_Philippi_(5418947236).jpg",
+   "w": 1280,
+   "h": 857
+  },
+  {
+   "f": "fotos/cesarea/02.jpg",
+   "m": "fotos/cesarea/02-m.jpg",
+   "titulo": "Banias Temple of Pan Capital 200704.JPG",
+   "autor": "gugganij",
+   "licencia": "CC BY-SA 3.0",
+   "licencia_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Banias_Temple_of_Pan_Capital_200704.JPG",
+   "w": 1280,
+   "h": 1707
+  },
+  {
+   "f": "fotos/cesarea/03.jpg",
+   "m": "fotos/cesarea/03-m.jpg",
+   "titulo": "Caesarea-phil-synagoge.JPG",
+   "autor": "Mboesch",
+   "licencia": "CC BY-SA 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Caesarea-phil-synagoge.JPG",
+   "w": 1280,
+   "h": 853
+  },
+  {
+   "f": "fotos/cesarea/04.jpg",
+   "m": "fotos/cesarea/04-m.jpg",
+   "titulo": "Holy Land 2022 (1) P595 Caesarea Philippi Temple of Pan.jpg",
+   "autor": "Fallaner",
+   "licencia": "CC BY-SA 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Holy_Land_2022_(1)_P595_Caesarea_Philippi_Temple_of_Pan.jpg",
+   "w": 1280,
+   "h": 960
+  },
+  {
+   "f": "fotos/cesarea/05.jpg",
+   "m": "fotos/cesarea/05-m.jpg",
+   "titulo": "Banias Spring Cliff Pan's Cave.JPG",
+   "autor": "gugganij",
+   "licencia": "CC BY-SA 3.0",
+   "licencia_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Banias_Spring_Cliff_Pan%27s_Cave.JPG",
+   "w": 1280,
+   "h": 960
+  }
+ ]
+}
