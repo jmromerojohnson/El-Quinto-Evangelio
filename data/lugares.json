@@ -936,37 +936,510 @@
    "id": "natividad",
    "region": "alrededores",
    "nombre": "Basílica de la Natividad",
-   "ubicacion": "Belén"
+   "ubicacion": "Belén",
+   "que_paso": "En una gruta de Belén nació Jesús. María lo envolvió en pañales y lo acostó en un pesebre, porque no había lugar para ellos en el alojamiento. Sobre esa gruta se levanta la basílica, considerada la iglesia en pie más antigua de Tierra Santa.",
+   "referencias": "Lc 2,1-20 · Mt 2,1-12",
+   "versiculo": {
+    "texto": "Dio a luz a su hijo primogénito; lo envolvió en pañales y lo recostó en un pesebre, porque no había lugar para ellos en el aposento.",
+    "ref": "Lc 2,7"
+   },
+   "historia": [
+    {
+     "a": "Hacia 326",
+     "t": "Constantino y su madre Santa Elena construyen la primera basílica sobre la gruta."
+    },
+    {
+     "a": "Siglo VI",
+     "t": "Tras un incendio, el emperador Justiniano la reconstruye más grande. Es, en lo esencial, la iglesia que se ve hoy."
+    },
+    {
+     "a": "614",
+     "t": "Los persas arrasan las iglesias de la región, pero respetan esta: según la tradición, porque en un mosaico vieron a los Magos vestidos como persas."
+    },
+    {
+     "a": "Época otomana",
+     "t": "La gran puerta se reduce a una abertura baja, la Puerta de la Humildad, para que no entraran a caballo."
+    },
+    {
+     "a": "1717 · 1847",
+     "t": "Los latinos colocan la estrella de plata en la gruta; su robo en 1847 encendió los conflictos que desembocaron en la guerra de Crimea."
+    },
+    {
+     "a": "2012 · 2013",
+     "t": "La UNESCO la declara Patrimonio de la Humanidad, en peligro por su deterioro. Al año siguiente comienza una gran restauración de techos y mosaicos."
+    }
+   ],
+   "ver": [
+    {
+     "t": "La Puerta de la Humildad",
+     "d": "Hay que agacharse para entrar."
+    },
+    {
+     "t": "El mosaico de Constantino",
+     "d": "Bajo unas trampillas de madera en la nave se ve el suelo del siglo IV, descubierto en 1934."
+    },
+    {
+     "t": "La Gruta",
+     "d": "La estrella de plata de catorce puntas marca el lugar del nacimiento; enfrente, la capilla del Pesebre."
+    },
+    {
+     "t": "Los mosaicos restaurados",
+     "d": "En lo alto de la nave, mosaicos cruzados recuperados en la restauración, entre ellos un ángel oculto durante siglos bajo el yeso."
+    },
+    {
+     "t": "Iglesia de Santa Catalina",
+     "d": "Pegada a la basílica, la iglesia de los franciscanos; debajo están las grutas donde vivió San Jerónimo mientras traducía la Biblia."
+    }
+   ],
+   "rezar": [
+    {
+     "texto": "Jesús nació en una gruta de Belén, dice la Escritura, \"porque no hubo lugar para ellos en el mesón\". —No me aparto de la verdad teológica, si te digo que Jesús está buscando todavía posada en tu corazón.",
+     "fuente": "San Josemaría, Forja, 274",
+     "url": "https://escriva.org/es/forja/274/"
+    },
+    {
+     "texto": "¡Qué hermoso es el Niño... y qué corta la decena!",
+     "fuente": "San Josemaría, Santo Rosario, 3º misterio gozoso",
+     "url": "https://escriva.org/es/santo-rosario/3/"
+    }
+   ],
+   "practico": "Belén está en Cisjordania: hay que pasar un control y llevar pasaporte; conviene ir con guía o grupo. Para bajar a la Gruta suele haber fila: lo mejor es llegar temprano. Los domingos la Gruta abre recién a las 11.30.",
+   "huella": {
+    "texto": "El 19 de marzo de 1994, fiesta de San José, concelebró la Misa en un altar de la Gruta, predicó la homilía y besó la estrella que marca el lugar del nacimiento.",
+    "url": "https://opusdei.org/es/article/viaje-del-venerable-alvaro-del-portillo-a-tierra-santa-marzo-1994-los-ultimos-dias-de-su-vida/"
+   },
+   "fuentes": [
+    {
+     "t": "Seetheholyland: Church of the Nativity",
+     "url": "https://www.seetheholyland.net/tag/unesco/"
+    },
+    {
+     "t": "Bible History Daily: Church of the Nativity",
+     "url": "https://www.biblicalarchaeology.org/daily/bas-onsite/church-of-the-nativity/"
+    },
+    {
+     "t": "National Geographic: el ángel redescubierto",
+     "url": "https://www.nationalgeographic.com/history/article/church-of-nativity-bethlehem-restoration-mosaics-angel"
+    },
+    {
+     "t": "Wikipedia: Church of the Nativity",
+     "url": "https://en.wikipedia.org/wiki/Church_of_the_Nativity"
+    },
+    {
+     "t": "Aleteia: Basílica de la Natividad",
+     "url": "https://aleteia.org/2024/12/27/bethlehems-basilica-of-the-nativity-a-portal-to-the-birth-of-christ"
+    },
+    {
+     "t": "opusdei.org: Viaje del beato Álvaro del Portillo a Tierra Santa (marzo de 1994)",
+     "url": "https://opusdei.org/es/article/viaje-del-venerable-alvaro-del-portillo-a-tierra-santa-marzo-1994-los-ultimos-dias-de-su-vida/"
+    }
+   ]
   },
   {
    "id": "pastores",
    "region": "alrededores",
    "nombre": "Campo de los Pastores",
-   "ubicacion": "Beit Sahour, junto a Belén"
+   "ubicacion": "Beit Sahour, junto a Belén",
+   "que_paso": "En los campos cercanos a Belén, unos pastores que vigilaban de noche su rebaño recibieron del ángel el primer anuncio del nacimiento de Jesús, y fueron deprisa a verlo. Beit Sahour, el pueblo donde se recuerda la escena, significa casa de la vigilia nocturna.",
+   "referencias": "Lc 2,8-20",
+   "versiculo": {
+    "texto": "No temáis. Mirad, voy a anunciaros una gran alegría, que lo será para todo el pueblo: hoy os ha nacido, en la ciudad de David, el Salvador, que es el Cristo, el Señor.",
+    "ref": "Lc 2,10-11"
+   },
+   "historia": [
+    {
+     "a": "Siglo I",
+     "t": "Las excavaciones franciscanas de Virgilio Corbo hallaron cuevas habitadas en época de Herodes y prensas de aceite."
+    },
+    {
+     "a": "Siglo IV",
+     "t": "Se levanta una iglesia con monasterio: el lugar ya se veneraba como el Campo de los Pastores."
+    },
+    {
+     "a": "Siglo V",
+     "t": "En el sitio ortodoxo, a unos 400 metros, se construye otra iglesia con suelos de mosaico."
+    },
+    {
+     "a": "1953–1954",
+     "t": "Antonio Barluzzi construye para los franciscanos la capilla actual, con forma de tienda de pastores."
+    }
+   ],
+   "ver": [
+    {
+     "t": "La capilla de los Ángeles",
+     "d": "Cinco ábsides que imitan una tienda nómada y las palabras del ángel en letras doradas."
+    },
+    {
+     "t": "El altar de Canadá",
+     "d": "El altar central, dedicado en 1954, lleva una hoja de arce tallada sostenida por pastores de bronce."
+    },
+    {
+     "t": "Las cuevas",
+     "d": "Grutas como las que usaban los pastores; una de ellas está preparada como capilla."
+    },
+    {
+     "t": "Las ruinas bizantinas",
+     "d": "Restos de la iglesia y el monasterio antiguos, junto a la capilla."
+    }
+   ],
+   "rezar": [
+    {
+     "texto": "Nuestro Señor se dirige a todos los hombres, para que vengan a su encuentro, para que sean santos. No llama sólo a los Reyes Magos, que eran sabios y poderosos; antes había enviado a los pastores de Belén, no ya una estrella, sino uno de sus ángeles.",
+     "fuente": "San Josemaría, Es Cristo que pasa, 33",
+     "url": "https://escriva.org/es/es-cristo-que-pasa/33/"
+    }
+   ],
+   "practico": "Hay dos santuarios cercanos, uno católico (franciscano) y otro ortodoxo griego, de cúpula roja. Al atardecer, con el campo a la vista, es el mejor momento para leer Lc 2.",
+   "huella": {
+    "texto": "El 19 de marzo de 1994 rezó en el Campo de los Pastores y visitó las cuevas antes de ir a la Basílica de la Natividad.",
+    "url": "https://opusdei.org/es/article/viaje-del-venerable-alvaro-del-portillo-a-tierra-santa-marzo-1994-los-ultimos-dias-de-su-vida/"
+   },
+   "fuentes": [
+    {
+     "t": "Seetheholyland: Shepherds' Field",
+     "url": "https://www.seetheholyland.net/tag/birth-of-jesus/"
+    },
+    {
+     "t": "Wikipedia: Chapel of the Shepherds' Field",
+     "url": "https://en.wikipedia.org/wiki/Chapel_of_the_Shepherds%27_Field"
+    },
+    {
+     "t": "B.C. Catholic: la capilla canadiense del Campo de los Pastores",
+     "url": "https://bccatholic.ca/voices/j-p-sonnen/canadian-chapel-at-shepherds-field-honours-nation-s-benefactors"
+    },
+    {
+     "t": "Visit Palestine: Shepherds' Field",
+     "url": "https://visitpalestine.ps/?p=2265"
+    },
+    {
+     "t": "opusdei.org: Viaje del beato Álvaro del Portillo a Tierra Santa (marzo de 1994)",
+     "url": "https://opusdei.org/es/article/viaje-del-venerable-alvaro-del-portillo-a-tierra-santa-marzo-1994-los-ultimos-dias-de-su-vida/"
+    }
+   ]
   },
   {
    "id": "ein-karem",
    "region": "alrededores",
    "nombre": "Ein Karem",
-   "ubicacion": "Al oeste de Jerusalén"
+   "ubicacion": "Al oeste de Jerusalén",
+   "que_paso": "Embarazada de Jesús, María fue a visitar a su pariente Isabel a un pueblo de Judea. Al oír su saludo, el niño saltó de gozo en el seno de Isabel, y María rezó el Magníficat. La tradición ubica aquí la casa de Zacarías e Isabel y el nacimiento de Juan el Bautista.",
+   "referencias": "Lc 1,39-56 · Lc 1,57-80",
+   "versiculo": {
+    "texto": "Engrandece mi alma al Señor, y se alegra mi espíritu en Dios mi Salvador.",
+    "ref": "Lc 1,46-47"
+   },
+   "historia": [
+    {
+     "a": "Época bizantina",
+     "t": "Una gruta con un pequeño manantial, donde hoy está la Visitación, se convierte en lugar de culto."
+    },
+    {
+     "a": "Cruzados",
+     "t": "Levantan las dos iglesias que preceden a las actuales: la de la Visitación y la de San Juan, construida sobre la gruta del nacimiento."
+    },
+    {
+     "a": "1621 · 1679",
+     "t": "Los franciscanos compran primero el lugar del nacimiento de San Juan y después el de la Visitación."
+    },
+    {
+     "a": "1955",
+     "t": "Antonio Barluzzi termina la actual iglesia de la Visitación, de dos niveles."
+    }
+   ],
+   "ver": [
+    {
+     "t": "El Magníficat en 42 idiomas",
+     "d": "Placas de cerámica en el patio de la Visitación. Buscá la del castellano."
+    },
+    {
+     "t": "La roca escondida",
+     "d": "En la iglesia inferior, la piedra donde, según la tradición, Isabel ocultó al pequeño Juan de la matanza de Herodes."
+    },
+    {
+     "t": "La fachada",
+     "d": "Un gran mosaico de la Visitación."
+    },
+    {
+     "t": "San Juan Bautista",
+     "d": "Al otro lado del pueblo, la iglesia franciscana del siglo XVII; se baja a la gruta donde se recuerda su nacimiento."
+    },
+    {
+     "t": "La fuente de María",
+     "d": "En el centro del pueblo, el manantial donde la tradición sitúa el encuentro de las dos primas."
+    }
+   ],
+   "rezar": [
+    {
+     "texto": "El Bautista nonnato se estremece... (Luc., I, 41.) —La humildad de María se vierte en el Magníficat... —Y tú y yo, que somos —que éramos— unos soberbios, prometemos que seremos humildes.",
+     "fuente": "San Josemaría, Santo Rosario, 2º misterio gozoso",
+     "url": "https://escriva.org/es/santo-rosario/2/"
+    }
+   ],
+   "practico": "La Visitación queda en la ladera: se sube por una escalinata desde la calle principal. Conviene llevar agua y calzado cómodo.",
+   "huella": {
+    "texto": "El 20 de marzo de 1994 rezó en la iglesia de la Visitación y pasó por la de San Juan Bautista.",
+    "url": "https://opusdei.org/es/article/viaje-del-venerable-alvaro-del-portillo-a-tierra-santa-marzo-1994-los-ultimos-dias-de-su-vida/"
+   },
+   "fuentes": [
+    {
+     "t": "Wikipedia: Church of the Visitation",
+     "url": "https://en.wikipedia.org/wiki/Church_of_the_Visitation"
+    },
+    {
+     "t": "Wikipedia: Church of Saint John the Baptist, Ein Karem",
+     "url": "https://en.wikipedia.org/wiki/Church_of_Saint_John_the_Baptist,_Ein_Karem"
+    },
+    {
+     "t": "Sacred Destinations: Church of the Visitation",
+     "url": "https://www.sacred-destinations.com/israel/jerusalem-church-of-visitation"
+    },
+    {
+     "t": "Marie de Nazareth: Ain Karem",
+     "url": "https://mariedenazareth.com/en/marian-encyclopedia/mary-fills-the-world/the-holy-land/sanctuaires-marials-de-judee/ain-karem-the-visitation-and-the-birth-of-saint-john-the-baptist"
+    },
+    {
+     "t": "opusdei.org: Viaje del beato Álvaro del Portillo a Tierra Santa (marzo de 1994)",
+     "url": "https://opusdei.org/es/article/viaje-del-venerable-alvaro-del-portillo-a-tierra-santa-marzo-1994-los-ultimos-dias-de-su-vida/"
+    }
+   ]
   },
   {
    "id": "betania",
    "region": "alrededores",
    "nombre": "Betania",
-   "ubicacion": "Al-Eizariya, al este del Monte de los Olivos"
+   "ubicacion": "Al-Eizariya, al este del Monte de los Olivos",
+   "que_paso": "En Betania vivían Marta, María y Lázaro, los amigos de Jesús, que se alojaba en su casa. Aquí lloró ante la tumba de Lázaro y lo resucitó después de cuatro días. El nombre árabe del pueblo, al-Eizariya, significa lugar de Lázaro.",
+   "referencias": "Jn 11,1-44 · Lc 10,38-42 · Jn 12,1-11",
+   "versiculo": {
+    "texto": "Yo soy la Resurrección y la Vida —le dijo Jesús—; el que cree en mí, aunque hubiera muerto, vivirá.",
+    "ref": "Jn 11,25"
+   },
+   "historia": [
+    {
+     "a": "333",
+     "t": "El Peregrino de Burdeos ya menciona la cripta donde se veneraba la tumba de Lázaro."
+    },
+    {
+     "a": "Hacia 1144",
+     "t": "La reina Melisenda funda un convento benedictino, construye una iglesia sobre la tumba y lo fortifica con una torre."
+    },
+    {
+     "a": "Siglo XVI",
+     "t": "Los otomanos convierten la iglesia en mezquita y sellan la entrada; los franciscanos excavan en la roca la entrada que se usa hoy."
+    },
+    {
+     "a": "1954",
+     "t": "Antonio Barluzzi construye la iglesia franciscana de San Lázaro sobre los restos de la basílica del siglo IV."
+    }
+   ],
+   "ver": [
+    {
+     "t": "La tumba de Lázaro",
+     "d": "Se baja por 27 escalones irregulares tallados en la roca hasta la cámara funeraria."
+    },
+    {
+     "t": "El vestíbulo",
+     "d": "La tradición dice que Jesús estaba de pie aquí cuando llamó a Lázaro desde el sepulcro."
+    },
+    {
+     "t": "Iglesia de San Lázaro",
+     "d": "Mosaicos con las escenas de Betania: Marta y María con Jesús, y la resurrección de Lázaro."
+    },
+    {
+     "t": "El suelo antiguo",
+     "d": "En el atrio se conservan partes del mosaico de las iglesias anteriores."
+    }
+   ],
+   "rezar": [
+    {
+     "texto": "Jesús es tu amigo. —El Amigo. —Con corazón de carne, como el tuyo. —Con ojos, de mirar amabilísimo, que lloraron por Lázaro... Y tanto como a Lázaro, te quiere a ti.",
+     "fuente": "San Josemaría, Camino, 422",
+     "url": "https://escriva.org/es/camino/422/"
+    },
+    {
+     "texto": "Es verdad que a nuestro Sagrario le llamo siempre Betania... —Hazte amigo de los amigos del Maestro: Lázaro, Marta, María. —Y después ya no me preguntarás por qué llamo Betania a nuestro Sagrario.",
+     "fuente": "San Josemaría, Camino, 322",
+     "url": "https://escriva.org/es/camino/322/"
+    }
+   ],
+   "practico": "Betania está en Cisjordania; conviene ir con guía o con un grupo organizado. Entre la iglesia católica y la ortodoxa se levanta la mezquita: son tres edificios uno al lado del otro.",
+   "huella": {
+    "texto": "El 20 de marzo de 1994 rezó en la iglesia levantada sobre la casa de los tres hermanos y vio la tumba de Lázaro desde fuera.",
+    "url": "https://opusdei.org/es/article/viaje-del-venerable-alvaro-del-portillo-a-tierra-santa-marzo-1994-los-ultimos-dias-de-su-vida/"
+   },
+   "fuentes": [
+    {
+     "t": "Seetheholyland: Bethany",
+     "url": "https://www.seetheholyland.net/tag/mount-of-olives/page/2/"
+    },
+    {
+     "t": "Pro Terra Sancta: la tumba de Lázaro",
+     "url": "https://www.proterrasancta.org/en/news/the-tomb-of-lazarus-in-bethany"
+    },
+    {
+     "t": "Sacred Destinations: Tomb of Lazarus",
+     "url": "https://www.sacred-destinations.com/israel/jerusalem-bethany-lazarus"
+    },
+    {
+     "t": "Wikipedia: Tomb of Lazarus",
+     "url": "https://en.wikipedia.org/wiki/Tomb_of_Lazarus"
+    },
+    {
+     "t": "opusdei.org: Viaje del beato Álvaro del Portillo a Tierra Santa (marzo de 1994)",
+     "url": "https://opusdei.org/es/article/viaje-del-venerable-alvaro-del-portillo-a-tierra-santa-marzo-1994-los-ultimos-dias-de-su-vida/"
+    }
+   ]
   },
   {
    "id": "emaus",
    "region": "alrededores",
    "nombre": "Emaús",
-   "ubicacion": "Emaús Nicópolis y Abu Ghosh"
+   "ubicacion": "Emaús Nicópolis y Abu Ghosh",
+   "que_paso": "El domingo de Resurrección, dos discípulos que volvían desanimados de Jerusalén se encontraron con Jesús en el camino sin reconocerlo. Le pidieron que se quedara con ellos y lo reconocieron al partir el pan. No se sabe con certeza dónde estaba Emaús: la tradición propone tres lugares, y dos de ellos se visitan.",
+   "referencias": "Lc 24,13-35",
+   "versiculo": [
+    {
+     "texto": "Quédate con nosotros, porque se hace tarde y está ya anocheciendo.",
+     "ref": "Lc 24,29"
+    },
+    {
+     "texto": "¿No es verdad que ardía nuestro corazón dentro de nosotros, mientras nos hablaba por el camino y nos explicaba las Escrituras?",
+     "ref": "Lc 24,32"
+    }
+   ],
+   "historia": [
+    {
+     "a": "Hacia 220",
+     "t": "El emperador Heliogábalo da a Emaús rango de ciudad y la rebautiza Nicópolis."
+    },
+    {
+     "a": "Siglo IV",
+     "t": "Eusebio de Cesarea identifica Emaús con Nicópolis; allí se levanta una gran basílica bizantina con mosaicos."
+    },
+    {
+     "a": "Hacia 1140",
+     "t": "Los cruzados, con la tradición de Nicópolis perdida, sitúan Emaús en Abu Ghosh, mucho más cerca de Jerusalén, y los Hospitalarios construyen allí una iglesia."
+    },
+    {
+     "a": "1995–2001",
+     "t": "Se restauran los frescos cruzados de Abu Ghosh, pintados al estilo bizantino."
+    }
+   ],
+   "ver": [
+    {
+     "t": "Emaús Nicópolis",
+     "d": "Cerca de Latrún, a unos 30 km de Jerusalén: ruinas de la basílica bizantina con una iglesia cruzada construida dentro. La atiende la Comunidad de las Bienaventuranzas."
+    },
+    {
+     "t": "Iglesia cruzada de Abu Ghosh",
+     "d": "A unos 11 km de Jerusalén, hoy parte del monasterio benedictino: una de las iglesias cruzadas mejor conservadas, con sus frescos."
+    },
+    {
+     "t": "La cripta y el manantial",
+     "d": "Bajo la iglesia de Abu Ghosh, el agua sobre la que una legión romana construyó un fuerte y una cisterna en el siglo II."
+    },
+    {
+     "t": "Qubeibeh",
+     "d": "El tercer candidato, de los franciscanos, en Cisjordania."
+    }
+   ],
+   "rezar": [
+    {
+     "texto": "Porque Jesús les saluda con ademán de continuar adelante. No se impone nunca, este Señor Nuestro. Quiere que le llamemos libremente, desde que hemos entrevisto la pureza del Amor, que nos ha metido en el alma.",
+     "fuente": "San Josemaría, Amigos de Dios, 313-314",
+     "url": "https://escriva.org/es/amigos-de-dios/314/"
+    }
+   ],
+   "practico": "Abu Ghosh queda junto a Saxum: se puede ir caminando. Cada Nochebuena la iglesia se llena de cristianos, judíos y musulmanes.",
+   "fuentes": [
+    {
+     "t": "Seetheholyland: Emmaus",
+     "url": "https://seetheholyland.net/emmaus/"
+    },
+    {
+     "t": "Wikipedia: Benedictine monastery in Abu Ghosh",
+     "url": "https://en.wikipedia.org/wiki/Benedictine_monastery_in_Abu_Ghosh"
+    },
+    {
+     "t": "Times of Israel: Monks in Zion",
+     "url": "https://www.timesofisrael.com/monks-in-zion-life-at-the-church-of-the-resurrection-abu-ghosh/"
+    },
+    {
+     "t": "opusdei.org: Comentario al Evangelio, camino de Emaús",
+     "url": "https://opusdei.org/es/gospel/evangelio-tercer-domingo-pascua-ciclo-a/"
+    }
+   ]
   },
   {
    "id": "saxum",
    "region": "alrededores",
    "nombre": "Saxum",
-   "ubicacion": "Cerca de Abu Ghosh"
+   "ubicacion": "Cerca de Abu Ghosh",
+   "que_paso": "No es un lugar del Evangelio: es la base de este viaje. Saxum es una iniciativa de fieles y cooperadores del Opus Dei en Abu Ghosh, a unos 13 km al oeste de Jerusalén, para ayudar a los peregrinos a entender la historia de la salvación. Abu Ghosh es, además, uno de los lugares que la tradición identifica con Emaús.",
+   "referencias": "Saxum, en latín, significa roca",
+   "historia": [
+    {
+     "a": "1994",
+     "t": "La idea nace con la peregrinación del beato Álvaro del Portillo a Tierra Santa, que retoma un deseo de San Josemaría."
+    },
+    {
+     "a": "Desde 1995",
+     "t": "Fieles y cooperadores del Opus Dei de todo el mundo financian el proyecto con sus donativos."
+    },
+    {
+     "a": "7 de febrero de 2019",
+     "t": "Se inaugura el Saxum Visitor Center, con el ministro de Turismo de Israel y el obispo auxiliar de Jerusalén, Mons. Giacinto Marcuzzo."
+    },
+    {
+     "a": "1 de marzo de 2019",
+     "t": "Lo bendice Mons. Pierbattista Pizzaballa, entonces administrador apostólico del Patriarcado Latino."
+    }
+   ],
+   "ver": [
+    {
+     "t": "El nombre",
+     "d": "Saxum era el apodo que San Josemaría le dio al beato Álvaro por su carácter fuerte y fiel."
+    },
+    {
+     "t": "El recorrido multimedia",
+     "d": "Geografía, historia y escenas bíblicas de Tierra Santa, para ubicar cada lugar antes de visitarlo."
+    },
+    {
+     "t": "El Conference Center",
+     "d": "Convivencias y retiros predicados por sacerdotes del Opus Dei."
+    },
+    {
+     "t": "Abu Ghosh",
+     "d": "A pocos minutos, la iglesia cruzada de Emaús (ver Emaús)."
+    }
+   ],
+   "practico": "Para reservar visitas o pedir información: info@saxum.org. Es el mejor punto de partida para ubicar el mapa de Tierra Santa antes de salir a los santuarios.",
+   "huella": {
+    "texto": "Saxum nació de su peregrinación de marzo de 1994: quiso que existiera un lugar que acogiera y ayudara a los peregrinos en la tierra de Jesús.",
+    "url": "https://opusdei.org/pt-br/article/centro-multimidia-inaugurado-em-jerusalem/"
+   },
+   "fuentes": [
+    {
+     "t": "opusdei.org: Saxum Visitor Center, la puerta de ingreso a Tierra Santa",
+     "url": "https://opusdei.org/es/article/saxum-visitor-center-tierra-santa/"
+    },
+    {
+     "t": "opusdei.org: Opening of the Saxum Visitor Center",
+     "url": "https://www.opusdei.org/en-us/article/saxum-visitor-center/"
+    },
+    {
+     "t": "opusdei.org: Centro multimídia inaugurado em Jerusalém",
+     "url": "https://opusdei.org/pt-br/article/centro-multimidia-inaugurado-em-jerusalem/"
+    },
+    {
+     "t": "opusdei.org: Comienzan las actividades de Saxum Foundation",
+     "url": "https://opusdei.org/es/article/comienzan-las-actividades-de-la-saxum-foundation-en-tierra-santa/"
+    },
+    {
+     "t": "Saxum",
+     "url": "https://saxum.org/es/about-saxum/saxum-visitor-center/"
+    }
+   ]
   },
   {
    "id": "jerico",
