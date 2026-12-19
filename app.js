@@ -106,7 +106,7 @@ function applyDoc(doc) {
 function refreshView() {
   if (document.activeElement?.id === "note" || !lb.hidden) return;
   const y = window.scrollY, h = current;
-  if (h === "nuevo" || h.startsWith("editar/")) return;
+  if (h === "nuevo" || h === "bitacora" || h.startsWith("editar/")) return;
   if (h.startsWith("m-") && !BY[h]) { location.replace("#lugares"); return; }
   if (!h) renderHome(); else if (h === "lugares") renderList(); else if (h === "notas") renderNotes(); else if (BY[h]) renderPlace(h);
   requestAnimationFrame(() => window.scrollTo(0, y));
@@ -364,6 +364,7 @@ const I = {
   plus: '<svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>',
   x: '<svg viewBox="0 0 24 24"><path d="M7 7l10 10M17 7 7 17"/></svg>',
   edit: '<svg viewBox="0 0 24 24"><path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13.5 6.5l4 4"/></svg>',
+  book: '<svg viewBox="0 0 24 24"><path d="M5 4.5h10.5A3.5 3.5 0 0 1 19 8v11.5H8.5A3.5 3.5 0 0 1 5 16z"/><path d="M5 16a3.5 3.5 0 0 1 3.5-3.5H19M9 8h6"/></svg>',
   list: '<svg viewBox="0 0 24 24"><path d="M10 6.5h10M10 12h10M10 17.5h10"/><circle cx="5" cy="6.5" r="1.2"/><circle cx="5" cy="12" r="1.2"/><circle cx="5" cy="17.5" r="1.2"/></svg>',
   cal: '<svg viewBox="0 0 24 24"><rect x="4" y="5.5" width="16" height="14.5" rx="2"/><path d="M4 10h16M8.5 3.5v4M15.5 3.5v4"/></svg>',
   copy: '<svg viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h3"/></svg>',
@@ -396,11 +397,12 @@ function route() {
   else if (h === "notas") { renderNotes(); tab = "notas"; }
   else if (BY[h]) { renderPlace(h); tab = "lugares"; }
   else if (h === "nuevo") { renderForm(); tab = "lugares"; }
+  else if (h === "bitacora") { renderLog(); tab = "notas"; }
   else if (h.startsWith("editar/") && BY[h.slice(7)]?.mine) { renderForm(h.slice(7)); tab = "lugares"; }
   else { location.replace("#"); return; }
   document.querySelectorAll(".tabs a").forEach(a => a.classList.toggle("on", a.dataset.tab === tab));
   syncUI();
-  const y = BY[h] || h === "nuevo" || h.startsWith("editar/") ? 0 : (scrollMemo[h] || 0);
+  const y = BY[h] || h === "nuevo" || h === "bitacora" || h.startsWith("editar/") ? 0 : (scrollMemo[h] || 0);
   requestAnimationFrame(() => window.scrollTo(0, y));
 }
 
@@ -635,6 +637,7 @@ function renderNotes() {
   view.innerHTML = `<div class="wrap">
     <header class="top"><p class="eyebrow">Cuaderno del peregrino</p><h1>Mis notas</h1></header>
     ${syncBox()}
+    <a class="logcard" href="#bitacora">${I.book}<div><b>Bitácora del viaje</b><small>Un PDF con tus lugares, notas y fotos, ordenados por fecha de visita.</small></div>${I.next}</a>
     ${ids.length ? `<div class="actions" style="margin:6px 0 16px">
         <button class="btn" id="cp">${I.copy}<span>Copiar todas</span></button>
         <button class="btn" id="tx">${I.down}<span>Descargar .txt</span></button></div>
@@ -652,6 +655,82 @@ function renderNotes() {
     a.href = URL.createObjectURL(new Blob([allNotesText()], { type: "text/plain;charset=utf-8" }));
     a.download = `Notas Tierra Santa ${today()}.txt`; a.click();
     setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+  };
+}
+
+/* ---------- Bitácora (se imprime o guarda como PDF) ---------- */
+const longDate = s => { const [y, m, d] = s.slice(0, 10).split("-").map(Number); const t = new Date(y, m - 1, d).toLocaleDateString("es-CL", { weekday: "long", day: "numeric", month: "long", year: "numeric" }); return t.charAt(0).toUpperCase() + t.slice(1); };
+const dayNum = (s, first) => Math.round((Date.UTC(...s.split("-").map((v, i) => i === 1 ? v - 1 : +v)) - Date.UTC(...first.split("-").map((v, i) => i === 1 ? v - 1 : +v))) / 864e5) + 1;
+function logEntries() {
+  const has = id => visited[id] || notes[id]?.t?.trim() || placePhotos(id).length;
+  const ids = ORDER.filter(has);
+  const dated = ids.filter(id => visited[id]).sort((a, b) => visited[a].localeCompare(visited[b]) || ORDER.indexOf(a) - ORDER.indexOf(b));
+  return { dated, undated: ids.filter(id => !visited[id]) };
+}
+function renderLog() {
+  const o = { verse: true, undated: true, guide: true, name: "", ...store.get("logopts", {}) };
+  const { dated, undated } = logEntries();
+  const list = dated.concat(o.undated ? undated : []);
+  const first = dated[0] && visited[dated[0]], last = dated.length && visited[dated[dated.length - 1]];
+  const heroMeta = Object.values(FOTOS).flat().find(f => f.f === HERO);
+  const credits = [];
+  const entry = id => {
+    const p = BY[id], v = [].concat(p.versiculo || [])[0], ph = placePhotos(id).slice(0, 6), g = !ph.length && o.guide ? cover(id) : null;
+    if (g) credits.push(`${p.nombre}: ${g.autor}${g.licencia ? " (" + g.licencia + ")" : ""}, Wikimedia Commons`);
+    return `<article class="lg-e">
+      ${visited[id] ? `<div class="lg-d"><b>Día ${dayNum(visited[id], first)}</b> · ${esc(longDate(visited[id]))}</div>` : ""}
+      <h2>${esc(p.nombre)}</h2>
+      <div class="lg-l">${esc([region(p.region), p.ubicacion].filter(Boolean).join(" · "))}</div>
+      ${o.verse && v ? `<blockquote class="lg-v">${esc(v.texto)}<cite>${esc(v.ref)}</cite></blockquote>` : ""}
+      ${p.mine && p.desc ? `<p class="lg-desc">${esc(p.desc)}</p>` : ""}
+      ${notes[id]?.t?.trim() ? `<div class="lg-n rt">${noteHTML(notes[id])}</div>` : ""}
+      ${ph.length ? `<div class="lg-ph n${Math.min(ph.length, 3)}">${ph.map(pid => `<img data-full="${pid}" alt="">`).join("")}</div>`
+        : g ? `<div class="lg-ph n1 guide"><img src="${esc(g.m)}" alt=""></div>` : ""}
+    </article>`;
+  };
+  const body = list.map((id, k) => (k === dated.length && k ? `<h2 class="lg-sep">Otros lugares</h2>` : "") + entry(id)).join("");
+  view.innerHTML = `<div class="lg-bar"><div class="wrap">
+      <button class="back-s" id="lgBack" aria-label="Volver">${I.back}</button>
+      <div class="lg-opts">
+        <label class="fld"><span>Nombre en la portada</span><input id="lgName" value="${esc(o.name)}" placeholder="Tu nombre" maxlength="80"></label>
+        <label class="chk"><input type="checkbox" id="lgVerse" ${o.verse ? "checked" : ""}> Incluir el versículo de cada lugar</label>
+        <label class="chk"><input type="checkbox" id="lgGuide" ${o.guide ? "checked" : ""}> Usar una foto de la guía si el lugar no tiene fotos mías</label>
+        <label class="chk"><input type="checkbox" id="lgUnd" ${o.undated ? "checked" : ""}> Incluir lugares con notas o fotos pero sin fecha de visita</label>
+      </div>
+      <button class="btn pri" id="lgPrint" ${list.length ? "" : "disabled"}>${I.down}<span>Guardar como PDF</span></button>
+      <p class="mute lg-hint">Se abre la ventana de imprimir: elegí <b>«Guardar como PDF»</b> como destino (en iPhone, tocá Compartir → Guardar en Archivos).</p>
+    </div></div>
+    <div class="lg-doc">
+      <section class="lg-cover">
+        <img src="${HERO}" alt="">
+        <div class="lg-ct">
+          <p class="lg-k">Bitácora del peregrino</p>
+          <h1>Tierra Santa</h1>
+          ${o.name ? `<p class="lg-name">${esc(o.name)}</p>` : ""}
+          <p class="lg-meta">${first ? (first === last ? esc(fmtDate(first)) : `Del ${esc(fmtDate(first))} al ${esc(fmtDate(last))}`) + " · " : ""}${list.length} ${list.length === 1 ? "lugar" : "lugares"}</p>
+        </div>
+      </section>
+      ${list.length ? body : `<p class="lg-empty">Todavía no hay lugares visitados, notas ni fotos. Cuando marques lugares como visitados, van a aparecer acá, ordenados por fecha.</p>`}
+      <section class="lg-end">
+        <p class="lg-q">«Estoy contentísimo de haber hecho este viaje; lo considero una caricia del Señor».</p>
+        <p class="lg-qa">Beato Álvaro del Portillo, al volver de Tierra Santa, marzo de 1994</p>
+        <div class="lg-cr"><b>Créditos de las fotos de la guía</b><br>Portada: ${esc(heroMeta ? `${heroMeta.autor}${heroMeta.licencia ? " (" + heroMeta.licencia + ")" : ""}, Wikimedia Commons` : "Wikimedia Commons")}${credits.map(c => "<br>" + esc(c)).join("")}</div>
+      </section>
+    </div>`;
+  view.querySelectorAll("img[data-full]").forEach(im => photoURL(im.dataset.full, "f").then(u => { if (u) im.src = u; else im.remove(); }));
+  const save = () => { store.set("logopts", { name: $("#lgName").value.trim(), verse: $("#lgVerse").checked, guide: $("#lgGuide").checked, undated: $("#lgUnd").checked }); };
+  ["lgVerse", "lgGuide", "lgUnd"].forEach(k => $("#" + k).onchange = () => { save(); const y = scrollY; renderLog(); scrollTo(0, y); });
+  $("#lgName").onchange = () => { save(); const y = scrollY; renderLog(); scrollTo(0, y); };
+  $("#lgBack").onclick = () => { if (sessionStorage.getItem("qe.nav")) history.back(); else location.hash = "notas"; };
+  $("#lgPrint").onclick = async () => {
+    save();
+    const b = $("#lgPrint"); b.disabled = true; b.querySelector("span").textContent = "Preparando…";
+    const imgs = [...view.querySelectorAll(".lg-doc img")];
+    imgs.forEach(im => { im.loading = "eager"; });
+    await Promise.all(imgs.map(im => im.complete && im.naturalWidth ? 0 : new Promise(r => { im.onload = im.onerror = r; setTimeout(r, 8000); })));
+    const t = document.title; document.title = `Bitácora Tierra Santa${o.name ? " - " + o.name : ""}`;
+    window.print();
+    document.title = t; b.disabled = false; b.querySelector("span").textContent = "Guardar como PDF";
   };
 }
 
