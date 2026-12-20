@@ -145,7 +145,7 @@ async function runSync(fromTap) {
 }
 async function connectDrive() {
   try { await getToken(true); }
-  catch (e) { toast(e.message === "gis" ? "Cargando Google… probá de nuevo en un segundo" : "No se pudo conectar con Google"); return; }
+  catch (e) { toast(e.message === "gis" ? "Cargando Google… prueba de nuevo en un segundo" : "No se pudo conectar con Google"); return; }
   store.set("gconn", true); store.set("gdirty", true);
   await runSync(true);
   if (!sync.err) toast("Conectado: tus notas se guardan en tu Drive");
@@ -159,9 +159,9 @@ function disconnectDrive() {
 function syncStatus() {
   if (sync.busy) return "Sincronizando…";
   if (!navigator.onLine) return "Sin conexión: se sincroniza cuando vuelva la señal.";
-  if (sync.err) return "No se pudo sincronizar. Probá de nuevo.";
+  if (sync.err) return "No se pudo sincronizar. Prueba de nuevo.";
   const last = store.get("glast", null);
-  if (!syncTok()) return (store.get("gdirty", false) ? "Hay cambios sin sincronizar. " : "") + "Tocá «Sincronizar ahora» para traer y guardar tus cambios.";
+  if (!syncTok()) return (store.get("gdirty", false) ? "Hay cambios sin sincronizar. " : "") + "Toca «Sincronizar ahora» para traer y guardar tus cambios.";
   if (store.get("gdirty", false)) return "Cambios pendientes…";
   if (!last) return "Conectado a Google Drive.";
   const d = new Date(last), hoy = d.toDateString() === new Date().toDateString();
@@ -179,7 +179,7 @@ function syncBox() {
   if (!GOOGLE_CLIENT_ID) return "";
   if (!syncOn()) return `<section class="syncbox">
       <h2>Tus notas en todos tus dispositivos</h2>
-      <p>Conectá tu cuenta de Google y las notas y los lugares visitados se guardan en tu Google Drive. Así los ves igual en el celular, el tablet y el computador. Nadie más tiene acceso.</p>
+      <p>Conecta tu cuenta de Google y las notas y los lugares visitados se guardan en tu Google Drive. Así los ves igual en el celular, el tablet y el computador. Nadie más tiene acceso.</p>
       <button class="btn pri" id="syncConn">${I.cloud}<span>Conectar con Google Drive</span></button></section>`;
   return `<section class="syncbox on">
       <div class="row">${I.cloud}<div><b>Google Drive</b><div class="st" id="syncSt">${esc(syncStatus())}</div></div></div>
@@ -256,7 +256,7 @@ function myPhotosBlock(id) {
   return `<section class="block myph"><h2>Mis fotos</h2>
     <div class="mpgrid">${ids.map((pid, k) => `<div class="mp"><button class="mpo" data-k="${k}" aria-label="Ver foto ${k + 1}"><img data-pid="${pid}" alt=""></button><button class="mpx" data-pid="${pid}" aria-label="Borrar foto">${I.x}</button></div>`).join("")}
       <label class="mpadd">${I.plus}<span>Agregar fotos</span><input type="file" accept="image/*" multiple id="mpin" class="vh"></label></div>
-    <div class="st">${syncOn() ? "Se guardan en este teléfono y en tu Google Drive." : "Se guardan en este teléfono. Conectá Google Drive (en Notas) para tenerlas también en tu Drive."}</div>
+    <div class="st">${syncOn() ? "Se guardan en este teléfono y en tu Google Drive." : "Se guardan en este teléfono. Conecta Google Drive (en Notas) para tenerlas también en tu Drive."}</div>
   </section>`;
 }
 function bindMyPhotos(id) {
@@ -320,14 +320,14 @@ function renderForm(id) {
     <p class="mute" style="margin-top:0">${x ? "" : "Para un santuario, una iglesia o cualquier sitio que no esté en la guía. Después vas a poder agregarle notas y fotos."}</p>
     <label class="fld"><span>Nombre del lugar *</span><input id="fn" maxlength="120" value="${esc(x?.n || "")}" placeholder="Ej.: Iglesia de San Pedro en Jope" autocomplete="off"></label>
     <label class="fld"><span>Dónde queda</span><input id="fl" maxlength="160" value="${esc(x?.l || "")}" placeholder="Ciudad, zona o dirección" autocomplete="off"></label>
-    <label class="fld"><span>Qué es / qué pasó acá</span><textarea id="fd" rows="7" placeholder="Lo que sepas del lugar: qué se recuerda ahí, por qué es importante, quién te lo mostró…">${esc(x?.d || "")}</textarea></label>
+    <label class="fld"><span>Qué es / qué pasó aquí</span><textarea id="fd" rows="7" placeholder="Lo que sepas del lugar: qué se recuerda ahí, por qué es importante, quién te lo mostró…">${esc(x?.d || "")}</textarea></label>
     ${x ? "" : `<label class="fld"><span>Fecha de la visita</span><input type="date" id="fv" value="${today()}"></label>`}
     <div class="actions"><button class="btn pri" id="fsave">${I.check}<span>Guardar lugar</span></button><a class="btn" href="${x ? "#" + id : "#lugares"}">Cancelar</a></div>
     ${x ? `<button class="lnk danger" id="fdel">Borrar este lugar</button>` : ""}
   </div>`;
   if (!x) setTimeout(() => $("#fn").focus(), 50);
   $("#fsave").onclick = () => {
-    const n = $("#fn").value.trim(); if (!n) { $("#fn").focus(); toast("Poné al menos el nombre del lugar"); return; }
+    const n = $("#fn").value.trim(); if (!n) { $("#fn").focus(); toast("Pon al menos el nombre del lugar"); return; }
     const now = new Date().toISOString(), l = $("#fl").value.trim(), d = $("#fd").value.trim();
     let mid = id;
     if (x) mine[id] = { ...x, n, l, d, u: now };
@@ -435,12 +435,12 @@ function renderHome() {
     </div></div>
     ${DATA.regiones.map(r => {
       const ids = ORDER.filter(id => BY[id].region === r.id), m = r.id === "mis";
-      return `<section class="sec"><div class="sec-h"><h2>${esc(r.nombre)}</h2><span>${m && !ids.length ? "Agregá los tuyos" : ids.length + (ids.length === 1 ? " lugar" : " lugares")}</span></div>
+      return `<section class="sec"><div class="sec-h"><h2>${esc(r.nombre)}</h2><span>${m && !ids.length ? "Agrega los tuyos" : ids.length + (ids.length === 1 ? " lugar" : " lugares")}</span></div>
         <div class="rail">${ids.map(card).join("")}${m ? `<a class="card add" href="#nuevo"><div class="t">${I.plus}<h3>Agregar un lugar</h3><small>Un sitio que no esté en la guía</small></div></a>` : ""}</div></section>`;
     }).join("")}
     <section class="travel">
       <h2>Para el viaje</h2>
-      <p>En los santuarios la señal suele fallar. Descargá todas las fotos en alta calidad para tener la guía completa sin internet.</p>
+      <p>En los santuarios la señal suele fallar. Descarga todas las fotos en alta calidad para tener la guía completa sin internet.</p>
       <button class="btn pri" id="dl">${I.down}<span>Descargar fotos (≈70 MB)</span></button>
       <div class="dl-bar" id="dlBar" hidden><i></i></div>
       <p class="mute" id="dlMsg" style="margin:10px 0 0;font-size:14px"></p>
@@ -509,17 +509,17 @@ function renderPlace(id) {
     </header>
     <div class="layout"><div>
     ${full ? `
-      <section class="block"><h2>Qué pasó acá</h2>
+      <section class="block"><h2>Qué pasó aquí</h2>
         <p>${esc(p.que_paso)}</p>
         <p class="refs">${esc(p.referencias)}</p>
         ${[].concat(p.versiculo || []).map(v => `<div class="verse"><q>${esc(v.texto)}</q><cite>${esc(v.ref)}</cite>${v.nota ? `<small>${esc(v.nota)}</small>` : ""}</div>`).join("")}
       </section>
       ${p.historia ? `<section class="block"><h2>Historia</h2><ol class="tl">${p.historia.map(h => `<li><b>${esc(h.a)}</b><span>${esc(h.t)}</span></li>`).join("")}</ol></section>` : ""}
       ${p.ver ? `<section class="block"><h2>Qué no perderse</h2><div class="see">${p.ver.map(v => `<div><h3>${esc(v.t)}</h3><p>${esc(v.d)}</p></div>`).join("")}</div></section>` : ""}
-      ${p.rezar ? `<section class="block"><h2>Para rezar acá</h2><div class="pray">${p.rezar.map(r => `<figure><blockquote>${esc(r.texto)}</blockquote><figcaption>${r.url ? `<a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.fuente)}</a>` : esc(r.fuente)}</figcaption></figure>`).join("")}</div></section>` : ""}
+      ${p.rezar ? `<section class="block"><h2>Para rezar aquí</h2><div class="pray">${p.rezar.map(r => `<figure><blockquote>${esc(r.texto)}</blockquote><figcaption>${r.url ? `<a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.fuente)}</a>` : esc(r.fuente)}</figcaption></figure>`).join("")}</div></section>` : ""}
       ${p.huella ? `<section class="block"><h2>Tras los pasos del beato Álvaro</h2><div class="trace"><p>${esc(p.huella.texto)}</p>${p.huella.url ? `<a href="${esc(p.huella.url)}" target="_blank" rel="noopener">Fuente: opusdei.org</a>` : ""}</div></section>` : ""}
       ${p.practico ? `<section class="block"><h2>Consejo práctico</h2><div class="tip">${I.tip}<p>${esc(p.practico)}</p></div></section>` : ""}
-    ` : p.mine ? `<section class="block"><h2>Qué es este lugar</h2>${p.desc ? `<p class="desc">${esc(p.desc)}</p>` : `<p class="mute">Todavía no escribiste nada. Tocá «Editar» para contar qué es este lugar.</p>`}</section>` : `<div class="soon"><h2>Texto en preparación</h2><p style="margin:0">Pronto: qué pasó acá, historia, qué no perderse y una oración para este lugar.</p></div>`}
+    ` : p.mine ? `<section class="block"><h2>Qué es este lugar</h2>${p.desc ? `<p class="desc">${esc(p.desc)}</p>` : `<p class="mute">Todavía no escribiste nada. Toca «Editar» para contar qué es este lugar.</p>`}</section>` : `<div class="soon"><h2>Texto en preparación</h2><p style="margin:0">Pronto: qué pasó aquí, historia, qué no perderse y una oración para este lugar.</p></div>`}
     </div><aside class="aside">
       ${myPhotosBlock(id)}
       <section class="block notes"><h2>Mis notas</h2>
@@ -568,7 +568,7 @@ function renderPlace(id) {
     const b = e.currentTarget; b.classList.toggle("on", !!visited[id]);
     b.querySelector("span").textContent = visited[id] ? "Visitado" : "Marcar como visitado";
     $("#vdl").hidden = !visited[id]; $("#vdate").value = visited[id] || "";
-    if (visited[id]) toast("¡Un lugar más en el camino! Podés cambiar la fecha.");
+    if (visited[id]) toast("¡Un lugar más en el camino! Puedes cambiar la fecha.");
   };
   $("#vdate").onclick = e => { try { e.target.showPicker(); } catch {} };
   $("#vdate").onchange = e => {
@@ -645,7 +645,7 @@ function renderNotes() {
         <div class="d">${notes[id]?.t?.trim() && notes[id].u ? "Última edición: " + esc(fmtDate(notes[id].u)) : ""}${visited[id] ? " · Visitado el " + esc(fmtDate(visited[id])) : ""}</div>
         ${notes[id]?.t?.trim() ? `<div class="rt">${noteHTML(notes[id])}</div>` : ""}
         ${placePhotos(id).length ? `<a class="nph" href="#${id}">${placePhotos(id).slice(0, 4).map(pid => `<i><img data-pid="${pid}" alt=""></i>`).join("")}${placePhotos(id).length > 4 ? `<b>+${placePhotos(id).length - 4}</b>` : ""}</a>` : ""}</article>`).join("")}</div>`
-    : `<p class="empty">Todavía no hay notas.<br>Entrá a cualquier lugar y escribí en "Mis notas": queda guardado acá.</p>`}
+    : `<p class="empty">Todavía no hay notas.<br>Entra a cualquier lugar y escribe en "Mis notas": queda guardado aquí.</p>`}
   </div>`;
   bindSyncBox(); fillThumbs(view);
   if (!ids.length) return;
@@ -697,7 +697,7 @@ function renderLog() {
 
       </div>
       <button class="btn pri" id="lgPrint" ${list.length ? "" : "disabled"}>${I.down}<span>Guardar como PDF</span></button>
-      <p class="mute lg-hint">Se abre la ventana de imprimir: elegí <b>«Guardar como PDF»</b> como destino (en iPhone, tocá Compartir → Guardar en Archivos).</p>
+      <p class="mute lg-hint">Se abre la ventana de imprimir: elige <b>«Guardar como PDF»</b> como destino (en iPhone, toca Compartir → Guardar en Archivos).</p>
     </div></div>
     <div class="lg-doc">
       <section class="lg-cover">
@@ -709,7 +709,7 @@ function renderLog() {
           <p class="lg-meta">${first ? (first === last ? esc(fmtDate(first)) : `Del ${esc(fmtDate(first))} al ${esc(fmtDate(last))}`) + " · " : ""}${list.length} ${list.length === 1 ? "lugar" : "lugares"}</p>
         </div>
       </section>
-      ${list.length ? body : `<p class="lg-empty">Todavía no hay lugares visitados, notas ni fotos. Cuando marques lugares como visitados, van a aparecer acá, ordenados por fecha.</p>`}
+      ${list.length ? body : `<p class="lg-empty">Todavía no hay lugares visitados, notas ni fotos. Cuando marques lugares como visitados, van a aparecer aquí, ordenados por fecha.</p>`}
       <section class="lg-end">
         <p class="lg-q">«Estoy contentísimo de haber hecho este viaje; lo considero una caricia del Señor».</p>
         <p class="lg-qa">Beato Álvaro del Portillo, al volver de Tierra Santa, marzo de 1994</p>
@@ -773,14 +773,14 @@ async function checkOffline() {
   } catch {}
 }
 async function downloadAll() {
-  if (!("caches" in window) || !navigator.serviceWorker?.controller) { toast("Abrí la app una vez más y volvé a intentar"); return; }
+  if (!("caches" in window) || !navigator.serviceWorker?.controller) { toast("Abre la app una vez más y vuelve a intentar"); return; }
   const b = $("#dl"), bar = $("#dlBar"), msg = $("#dlMsg"), list = allFull();
   b.disabled = true; bar.hidden = false;
   let done = 0, fail = 0;
   const step = async u => { try { const r = await fetch(u); if (!r.ok) fail++; } catch { fail++; } done++; bar.firstElementChild.style.width = (done / list.length * 100) + "%"; msg.textContent = `Descargando… ${done} de ${list.length}`; };
   const queue = list.slice(); const workers = Array.from({ length: 4 }, async () => { while (queue.length) await step(queue.shift()); });
   await Promise.all(workers);
-  msg.textContent = fail ? `Quedaron ${fail} fotos sin descargar. Probá de nuevo con mejor señal.` : "Listo: todas las fotos están guardadas en este teléfono.";
+  msg.textContent = fail ? `Quedaron ${fail} fotos sin descargar. Prueba de nuevo con mejor señal.` : "Listo: todas las fotos están guardadas en este teléfono.";
   b.querySelector("span").textContent = fail ? "Reintentar" : "Fotos descargadas"; b.disabled = !fail;
   if (navigator.storage?.persist) navigator.storage.persist();
 }
@@ -808,5 +808,5 @@ load().then(() => {
       ("requestIdleCallback" in window) ? requestIdleCallback(go) : setTimeout(go, 3000);
     }).catch(() => {});
   }
-}).catch(() => { view.innerHTML = `<div class="wrap"><p class="empty">No se pudo cargar la guía. Revisá la conexión y recargá.</p></div>`; });
+}).catch(() => { view.innerHTML = `<div class="wrap"><p class="empty">No se pudo cargar la guía. Revisa la conexión y recarga.</p></div>`; });
 })();

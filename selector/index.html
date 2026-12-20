@@ -68,7 +68,7 @@ main{max-width:1240px;margin:auto;padding:16px}
 <body>
 <header>
   <h1>Selector de fotos</h1>
-  <p>Para cada lugar, marcá con ✓ entre 4 y 6 fotos. La primera que marques será la portada. Tocá una foto para verla grande. Lo que elijas queda guardado en este navegador; al terminar, copiá la selección y pegásela a Claude.</p>
+  <p>Para cada lugar, marca con ✓ entre 4 y 6 fotos. La primera que marques será la portada. Toca una foto para verla grande. Lo que elijas queda guardado en este navegador; al terminar, copia la selección y pegásela a Claude.</p>
 </header>
 
 <div class="bar"><div class="bar-in">
@@ -96,7 +96,7 @@ main{max-width:1240px;margin:auto;padding:16px}
 
 <section class="out">
   <h3>Tu selección</h3>
-  <p style="color:var(--mute);margin:0 0 8px">Cuando termines (o cuando quieras avanzar por partes), copiá esto y pegáselo a Claude.</p>
+  <p style="color:var(--mute);margin:0 0 8px">Cuando termines (o cuando quieras avanzar por partes), copia esto y pégaselo a Claude.</p>
   <textarea id="json" readonly aria-label="Selección en formato de texto"></textarea>
   <div class="row"><button class="btn pri" id="copy">Copiar selección</button><span id="copied" class="ok"></span></div>
 </section>
@@ -190,9 +190,9 @@ async function search(q,more){
     items=items.concat(got);
     got.forEach(x=>meta[x.t]={th:x.th,a:x.a,l:x.l});saveMeta();
     renderGrid();
-    $("msg").textContent=items.length?"":"No encontré fotos con esa búsqueda. Probá con otra.";
+    $("msg").textContent=items.length?"":"No encontré fotos con esa búsqueda. Prueba con otra.";
     $("more").hidden=!cont;
-  }catch(e){$("msg").textContent="No pude conectar con Wikimedia. Revisá tu conexión y volvé a intentar.";}
+  }catch(e){$("msg").textContent="No pude conectar con Wikimedia. Revisa tu conexión y vuelve a intentar.";}
   loading=false;
 }
 
@@ -243,7 +243,7 @@ $("lbprev").onclick=()=>openLb(lbIdx-1);$("lbnext").onclick=()=>openLb(lbIdx+1);
 $("lbpick").onclick=()=>{toggle(items[lbIdx].t);openLb(lbIdx)};
 $("lbcover").onclick=()=>{const m=mine(),t=items[lbIdx].t;m.splice(m.indexOf(t),1);m.unshift(t);save();renderGrid();renderChosen();openLb(lbIdx)};
 addEventListener("keydown",e=>{if(!$("lb").classList.contains("open"))return;if(e.key==="Escape")$("lbclose").click();if(e.key==="ArrowLeft")$("lbprev").click();if(e.key==="ArrowRight")$("lbnext").click()});
-$("copy").onclick=async()=>{try{await navigator.clipboard.writeText($("json").value);$("copied").textContent="Copiado. Pegáselo a Claude."}catch(e){$("json").select();$("copied").textContent="Seleccioné el texto: copialo a mano."}};
+$("copy").onclick=async()=>{try{await navigator.clipboard.writeText($("json").value);$("copied").textContent="Copiado. Pégaselo a Claude."}catch(e){$("json").select();$("copied").textContent="Seleccioné el texto: cópialo a mano."}};
 
 renderOut();
 let start=0;try{const s=localStorage.getItem(KEY+"-cur");const k=LIST.findIndex(p=>p.id===s);if(k>-1)start=k}catch(e){}
